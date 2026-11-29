@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年11月28日",
+  "publishDate": "2026年11月29日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "10万左右外观辨识度高的新能源车怎么选？4款高颜值车型实测+FAQ - 新浪网",
+      "title": "锐胜M8新能源图片藏着什么？19.98万起的7座MPV值得看吗？+FAQ -…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "‘Come right now’: How a crisis centre i…",
+      "title": "Tribunal rejects Argentina’s bid to hal…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "12:37",
-          "title": "10万左右外观辨识度高的新能源车怎么选？4款高颜值车型实测+FAQ - 新浪网",
-          "summary": "10万左右外观辨识度高的新能源车怎么选？4款高颜值车型实测+FAQ 新浪网",
+          "time": "11:36",
+          "title": "锐胜M8新能源图片藏着什么？19.98万起的7座MPV值得看吗？+FAQ - 新浪网",
+          "summary": "锐胜M8新能源图片藏着什么？19.98万起的7座MPV值得看吗？+FAQ 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pR1I2LXBmY3h5MzY3SGh0MVpPS0tVYjctTWhfbHFNWGRVMHZRU2pWYm0teElMcFoxWmk0aWZHRHltb1Z2ZUduSi1BeV9yM3FtYUtsX0RFOW4zclB3cEJF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nY3BrSjEtNzB1bWhSeWU2S1pnT2gtNjd4M1FsYnEzWE5UcXhrcHlHMmgzSjZHNWVPZDVwVlhpbGxfbmZ5c0FpWU1hcWJhbzZLZ2s5YklzUjVSU0h0UmJV?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "12:35",
-          "title": "【视频】把自己的比亚迪新能源小车卖了，虽然赚钱了，但是竟然有点舍不得 - 汽车之家",
-          "summary": "【视频】把自己的比亚迪新能源小车卖了，虽然赚钱了，但是竟然有点舍不得 汽车之家",
+          "time": "11:36",
+          "title": "锐胜M8新能源值得买吗？3个维度说清优缺点+FAQ|单车导购|中高级车导购|新能源|北京汽车制造厂|北汽制造_新浪新闻 - 新浪网",
+          "summary": "锐胜M8新能源值得买吗？3个维度说清优缺点+FAQ|单车导购|中高级车导购|新能源|北京汽车制造厂|北汽制造_新浪新闻 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtbmg0WUdFdUFna2xfemxRLXhSWWMtVkJDLVNkUm5YRVhGSU9EX1NqU2l0RGpqSTQxaDd6eXZZUjhfVGJzVjJ5X3NQcnhWcVpnZWlkZGdTZ3ZBZmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HRDN4WW1md1Vaa0hfWWJMSkI1SkxhSXB1QjRGb2tUWkpQWER0MFZTTVNYT3ZwTkNkRGtULWo5T3RubW9SYlJBNzhXRXIyZV9ybElJbFRqNnFINmlyTUl3?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】MG“All in新能源” 中国市场27年起停产纯燃油车 - 汽车之家",
+          "text": "全家六口出游，长城H10和坦克300L新能源谁更靠谱？ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxZjVhSXhaQ2ZqSFJmQ1lQVUVna0ZabVlEQXVpakRoeEJfamdER0tMdThDNlBQdFpudFROMWVjN05WZ2pWdDJCMXFWVDBCVkc0R3U5VnlReXdtU0l1NmdLVHltSTVLQUZQNmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lQnNKRDVCRXZxa21CT3NlTHBsMUE0VXdGQTVIOVZ3cXFUdmhFVzFJcXFucHJRUkkyaU5wcUNQX3B3TGdZRVN2d3RmYnZLcGZ6V1lvV05sUmxSZGs?oc=5"
         },
         {
-          "text": "瑞风E3新能源9座价格到底多少？2026款落地价与配置全解析+FAQ - 新浪网",
+          "text": "又一品牌宣布 ALL in 新能源，明年停产燃油车！ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNSzNQcmpJX0FfazctcEJKTmp5VWZlVUU0bFp4UlZmS2hYLUhubUFVdDd3ZXc0ZFc3LWF2YUJjc3UzVzBHWmVicnFuMUFrTS00X0lTdXNIR0dkaFQ1eXln?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2OGgtMFBDTjJEMFdHYzJaN3hvSW93a1FvTnlrd1VWckNQeXdqRkF0WkZpdGlDdmNfVlA4WjB3elZpV0stU2FuLVJJZ0d4enQ0dXNwSGJRbUNVRkk?oc=5"
         },
         {
-          "text": "菱智新能源怎么样？3个维度说透创业回本逻辑+FAQ - 新浪网",
+          "text": "【视频】2026广州车展：不知道买啥新能源车的来大众这，十几台，随便挑！ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FQlowMVRaS3hyMGM2dW5FWXNDMXFxRklCaGxzazYzbWpKX0dOV2d0U3Jfd0tSc0VYTER4SzA3MU1jbURtUnpaR05VS256M21wUnZVTXh0VlZvMi1odGdJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ac3U3eEpwTmtveHRzR3hpVkVocmowaDc2d1pkZzl3cDhyNmFSNjRaTG1CUWdxcU9wbmhPSHRFQ2xkRF9TUHJTbEVKUjBuWDNHTFFobUI4dXR1bU5JVmZER1g5MFROMkt3X1ln?oc=5"
         },
         {
-          "text": "菱智新能源配置参数怎么选？9座纯电14万营运值不值？3个维度说清+FAQ - 新浪网",
+          "text": "【视频】广州车展大事件！MG全面转向新能源#MG宣布停产燃油车#MG07 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1a3lKNHZybm01MlprT3JVaUVXVFh0WmJQd2NlbkFWdmQtN09DbGpyUVRIZnBSY3VxMGRkakJPXzgwVXhDemNZejRHQmsyX3V4N3ZsaGJoamhSU2FPMkxz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MWHF1MjRjci1LNDVXSUZfX1c5UW1Gek43TzhKWEg2RTN5dkN6QnlvcXdYTGNYbFhQd0RZZ3lXc1d4M1BKa1hIQndaeTVXYnh3OWMxblhiTVAyRjA?oc=5"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-          "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
+          "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+          "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Li…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168878"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Maritime trade stagnates amid geopolitical uncertainty",
-          "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climat…",
+          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168884"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
         }
       ],
       "briefs": [
         {
-          "text": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
+          "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination st…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168883"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
         },
         {
-          "text": "Türk warns of widening risk of atrocity crimes against Palestinians",
+          "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, K…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168879"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
         },
         {
-          "text": "Governments and experts gather in Nairobi to tackle the global housing crisis",
+          "text": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168873"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168888"
         },
         {
-          "text": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but whe…",
+          "text": "Putting survivors at the centre of gender-based violence services",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168875"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168885"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-          "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
+          "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+          "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Li…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168878"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Maritime trade stagnates amid geopolitical uncertainty",
-          "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climat…",
+          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168884"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
         }
       ],
       "briefs": [
         {
-          "text": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
+          "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination st…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168883"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
         },
         {
-          "text": "Türk warns of widening risk of atrocity crimes against Palestinians",
+          "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, K…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168879"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
         },
         {
-          "text": "Governments and experts gather in Nairobi to tackle the global housing crisis",
+          "text": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168873"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168888"
         },
         {
-          "text": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but whe…",
+          "text": "Putting survivors at the centre of gender-based violence services",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168875"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168885"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "04:05",
-          "title": "锦和商管（603682.SH）新增一起对外投资，被投资公司为上海锦佚企业管理有限公司_公司新闻 - 证券之星",
-          "summary": "锦和商管（603682.SH）新增一起对外投资，被投资公司为上海锦佚企业管理有限公司_公司新闻 证券之星",
+          "time": "07:18",
+          "title": "这些“小钱”，为什么会让企业管理者们焦虑？｜品牌新事 - Sohu",
+          "summary": "这些“小钱”，为什么会让企业管理者们焦虑？｜品牌新事 Sohu",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYTRFZWNSOE1ZV2wwcEFfQnJaZkVYLXRtbkJ2TFlfZEFBQWhzZkc5MXRMQW84QURLdmdwQy1uRm9tTEc4M1R4dnQxR2M1dHJCSllqNHA5MVZGWHB6WExkeGhPSlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdnR2LThXXzhaZEJwRVVNOEg0LWZ2aUwzVGNwanpHWEwtNURwX0xoTDQxaF95b21ZcUZHc3hBMGxaeUpUNnUxRm9RRWxOTVF4bHl4WlpqQlBjR3J0UEd2c1JKT2Y0eDhQY0ZlUFBzRlA5blVCRTdlVXJQZDhZZXYzUFJVWWcya0JHNXAxSg?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "21:30",
-          "title": "浙江交科：股份回购需结合公司战略规划、项目投资、资金计划以及盈利能力等多方面因素综合研判 - 证券之星",
-          "summary": "浙江交科：股份回购需结合公司战略规划、项目投资、资金计划以及盈利能力等多方面因素综合研判 证券之星",
+          "time": "12:50",
+          "title": "全国卫生产业企业管理协会精准医疗分会主委、上海市口腔医学研究所所长陈万涛：打通精准医疗成果转化的“全链条”，做好健康中国建设的关键一环｜聚焦2026华夏大健康 - Sohu",
+          "summary": "全国卫生产业企业管理协会精准医疗分会主委、上海市口腔医学研究所所长陈万涛：打通精准医疗成果转化的“全链条”，做好健康中国建设的关键一环｜聚焦2026华夏大健康 Sohu",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGR1M4ZENBOXhkVHBLblBXZE5VOFlWY1FFRXJlYWtsUDVweTlsbkFDbG9IZWFxXzFSeUlPZFpfQndpRVc1UUFnYVA5Rlc5MmZSUTBhb0NEbDM2UDFEcktTYg?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUpRRUJrNkVHeFhQRVF4ZXhFakhaV2lZUVJ1bEtLSjE4RzdzTTNtdlh2aE9VMnE4OXZ5Y3hoeWZHWXEtYkUtZlMxcXl5cmFIU01yTU15M3JsZlBHdnlpR0d1QXduZ2liVDBSNmJ5RERDZGF1SUNMMERMY3VLa2Y1dnBFUUtoWDlz?oc=5"
         }
       ],
       "briefs": [
+        {
+          "text": "锦和商管（603682.SH）新增一起对外投资，被投资公司为上海锦佚企业管理有限公司_公司新闻 - 证券之星",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYTRFZWNSOE1ZV2wwcEFfQnJaZkVYLXRtbkJ2TFlfZEFBQWhzZkc5MXRMQW84QURLdmdwQy1uRm9tTEc4M1R4dnQxR2M1dHJCSllqNHA5MVZGWHB6WExkeGhPSlk?oc=5"
+        },
         {
           "text": "江苏一机器人企业，获汽车零部件上市企业战略投资！ - Sohu",
           "source": "Google News 商业分析",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLW1pVlVBWVZUcFFUZmhXTUpHUWxTVnJLYkVxd2U2MjZvT1FFZmRmZG0zZklzMVpmckgweEZFYU15cEpyUThhenpwVDJ4aWZpcFNVNHJtODRGM0NqaGNpLXJ3UDVIOF9lZkV0RzlIVVAtNm0yLVVCU0E4aGlrTWtQc3NwOFRYXzNHYmxtSQ?oc=5"
         },
         {
-          "text": "亚联机械：公司管理层始终勤勉履职_公司新闻 - 证券之星",
+          "text": "亚联机械：公司管理层始终勤勉履职 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DcFVxXzRyRUlTdHFMeTZyZjNiWTJVZ3FZelllQ1FCeERJM2hnWFYxS2hEazJKUlhJWFZLaURQdDZpYVVzTWdrWFItVE5DNU1DMzlEOHRLTkEzOWtlTEdZSQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaeEdoM05MeU1tRXE3UFBfWjV3cGNWdlI4bkV5cFdLeURGTmdjcHJkLWQ3SFBjcTRpVGJPTU9hd1F6UjZQalNrSUVtS09JdFIxWVA2cWJWemluVVdJQXVjeA?oc=5"
         },
         {
-          "text": "中国信达、协鑫能科在浙江成立新企业管理公司 注册资本约7亿 - Sohu",
+          "text": "低水平企业管理者的表现 - 财富号",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2NJeUZwWjJQbVdGakhMWWd5MTN2UFV2SnpDbU82eXlGY3ViV1RPVnhib0xrTjFrR18zTFNCOURveHJRM1VNZ0k5S3BCc2l3c1VTRE1rSTRxaHgybUR0Njk1R1Q2ZkcwTWdNOS1ZMFg5OUR2NVd4ajV5TE0tVmZvdHR5RWxtNndwMHU4VQ?oc=5"
-        },
-        {
-          "text": "易瑞生物：公司管理层已将降本增效作为持续性经营工作 - 东方财富网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zTGlDZHkxN3EyZGY4dzFHNXlJOTZkZFlHMllDandBUHFXLXIxeFQ0d2ZQMW11TE9Ndlh3d2J0STR3U191dDRFbDRhT0ZGM1lYUGVqNkNlV3djaUZtcjhOTUI0VS1rUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVWREdHZ4azRXYVM5MF8ydUhmUGRreV8tZ25vMFBMQldJdjBuYVFRdVR4aTdZeU1YbGVoekxMTlo0dXVnNzlCTGJsaHZRTmZjTm5aQ3J6MFZ6SzQxOE40U3NFaEtTajk0bDcw?oc=5"
         }
       ]
     }
