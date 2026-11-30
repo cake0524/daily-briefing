@@ -1,19 +1,19 @@
 window.dailyBrief = {
-  "publishDate": "2026年11月29日",
+  "publishDate": "2026年11月30日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "锐胜M8新能源图片藏着什么？19.98万起的7座MPV值得看吗？+FAQ -…",
+      "title": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑 - Sohu",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "Scientists identify two ages when child…",
+      "title": "Scientists uncover hidden fingerprints…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
       "topic": "国际局势",
-      "title": "Tribunal rejects Argentina’s bid to hal…",
+      "title": "UN relief chief ‘outraged’ by killing o…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:36",
-          "title": "锐胜M8新能源图片藏着什么？19.98万起的7座MPV值得看吗？+FAQ - 新浪网",
-          "summary": "锐胜M8新能源图片藏着什么？19.98万起的7座MPV值得看吗？+FAQ 新浪网",
+          "time": "12:05",
+          "title": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑 - Sohu",
+          "summary": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑 Sohu",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nY3BrSjEtNzB1bWhSeWU2S1pnT2gtNjd4M1FsYnEzWE5UcXhrcHlHMmgzSjZHNWVPZDVwVlhpbGxfbmZ5c0FpWU1hcWJhbzZLZ2s5YklzUjVSU0h0UmJV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3g3Ni1qQmUwcDRtSjI1aDNsZ0ozZktEOWpKajBqak5INXR1OG9YTjc0NkVyVXlpaGRjX1Z2QVdDTnVPZ2J6OWhvYVU2aHc2NDNKdHlZQThxbkNkck9NZU4tdk5jMlFYWGZzcWY0ZXh0blhZcGdkMGZFTkM4Sk1Fc0pqdTg0by1h?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:36",
-          "title": "锐胜M8新能源值得买吗？3个维度说清优缺点+FAQ|单车导购|中高级车导购|新能源|北京汽车制造厂|北汽制造_新浪新闻 - 新浪网",
-          "summary": "锐胜M8新能源值得买吗？3个维度说清优缺点+FAQ|单车导购|中高级车导购|新能源|北京汽车制造厂|北汽制造_新浪新闻 新浪网",
+          "time": "12:00",
+          "title": "万里扬：公司重点发展重卡新能源传/驱动系列产品_公司新闻 - 证券之星",
+          "summary": "万里扬：公司重点发展重卡新能源传/驱动系列产品_公司新闻 证券之星",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HRDN4WW1md1Vaa0hfWWJMSkI1SkxhSXB1QjRGb2tUWkpQWER0MFZTTVNYT3ZwTkNkRGtULWo5T3RubW9SYlJBNzhXRXIyZV9ybElJbFRqNnFINmlyTUl3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wenZKbVg2UUFHNVd0SjdYVVY4V3VBN3lwOFlqeXhKUmFKMnZiYjMwTzZrd2lld0Rta1ppb0gwNVBpMHM4ajIxUThxNzE1VjZ0LXpOVEpxd1JHSWpFN2pnVzRn?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "全家六口出游，长城H10和坦克300L新能源谁更靠谱？ - 汽车之家",
+          "text": "【视频】广州车展｜百万预算不选国产新能源？这台美式旗舰豪华SUV 凭什么 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lQnNKRDVCRXZxa21CT3NlTHBsMUE0VXdGQTVIOVZ3cXFUdmhFVzFJcXFucHJRUkkyaU5wcUNQX3B3TGdZRVN2d3RmYnZLcGZ6V1lvV05sUmxSZGs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54dkpPREZISnluZC0weThVMWJwOEQwcE5mMC1kdzlZX3pBVmNTR0xnYndfbF96M2hlZmdleDMyMUZ0alA3bDczdTdCaHNuOUZCUG1nTG5jb04tamRabEpXdDVvcDl0YjdjOVZR?oc=5"
         },
         {
-          "text": "又一品牌宣布 ALL in 新能源，明年停产燃油车！ - 汽车之家",
+          "text": "山东 攀高逐强锻造产业体系韧性 - 手机新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2OGgtMFBDTjJEMFdHYzJaN3hvSW93a1FvTnlrd1VWckNQeXdqRkF0WkZpdGlDdmNfVlA4WjB3elZpV0stU2FuLVJJZ0d4enQ0dXNwSGJRbUNVRkk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ec0tzZWZ5Y1hCTjlLTUx5Q3pCYnh6ZEYzbEpEbklqOEpSN3NSRExzSC1XMUgzcWxJVl9ZU251UUY4Q1ktczcySUZKcVJyWEpSXzF1TXhEUUZhdENmNGFfSEx1ZjJPV1dTM0RiOTJfZXJBdEQtX0c5VmV6ZmdOUQ?oc=5"
         },
         {
-          "text": "【视频】2026广州车展：不知道买啥新能源车的来大众这，十几台，随便挑！ - 汽车之家",
+          "text": "北交所午评：北证专精特新上涨5.80%，专用设备制造业上涨家数居首 - 东方财富",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ac3U3eEpwTmtveHRzR3hpVkVocmowaDc2d1pkZzl3cDhyNmFSNjRaTG1CUWdxcU9wbmhPSHRFQ2xkRF9TUHJTbEVKUjBuWDNHTFFobUI4dXR1bU5JVmZER1g5MFROMkt3X1ln?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wZVFxYUoyMlVNZFdHd3ktY0FGbTNYbWVGc2VCMnp0QkI2LWJoWnlGbU1ISlVXM01kb0FSWC1LY2RTR2V3SGVISG9JZGU0aG5mTGd4TUQxdTZFeUxGSXFQOFVRYXc1Zw?oc=5"
         },
         {
-          "text": "【视频】广州车展大事件！MG全面转向新能源#MG宣布停产燃油车#MG07 - 汽车之家",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MWHF1MjRjci1LNDVXSUZfX1c5UW1Gek43TzhKWEg2RTN5dkN6QnlvcXdYTGNYbFhQd0RZZ3lXc1d4M1BKa1hIQndaeTVXYnh3OWMxblhiTVAyRjA?oc=5"
+          "text": "中国—东盟自贸区3.0版如何赋能区域数字经济增长？ - 中国新闻网",
+          "source": "Google News 工业投资",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vcEx6amZYZDl4cUtCbGdtblprUS1nVUszMjVLYmtlU0RaVDZTSlFlMHdRazV1QV9jZ2FXU3hhQ0RkbWU2TW5lNWYwNlpEZExxZ21CcnN2djZXWndsVGR4TFFvbzc4a29FY2U3ZU5ZeS1ZZw?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "19:26",
+          "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+          "summary": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "11:56",
           "title": "Scientists identify two ages when children may be most vulnerable to screen time",
           "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "11:22",
-          "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-          "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light t…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "Harvard’s tiny UV light chip could help shrink quantum computers",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm"
+        },
         {
           "text": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "A simple metal is hiding a strange new form of magnetism",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm"
-        },
-        {
-          "text": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm"
         }
       ]
     },
@@ -123,23 +123,33 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-          "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Li…",
+          "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+          "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médeci…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-          "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of…",
+          "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+          "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
         }
       ],
       "briefs": [
+        {
+          "text": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Mal…",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+        },
+        {
+          "text": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+        },
         {
           "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination st…",
           "source": "United Nations News",
@@ -149,16 +159,6 @@ window.dailyBrief = {
           "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, K…",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
-        },
-        {
-          "text": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168888"
-        },
-        {
-          "text": "Putting survivors at the centre of gender-based violence services",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168885"
         }
       ]
     },
@@ -267,23 +267,33 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-          "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Li…",
+          "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+          "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médeci…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-          "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of…",
+          "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+          "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
         }
       ],
       "briefs": [
+        {
+          "text": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Mal…",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+        },
+        {
+          "text": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+        },
         {
           "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination st…",
           "source": "UN News",
@@ -293,16 +303,6 @@ window.dailyBrief = {
           "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, K…",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
-        },
-        {
-          "text": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168888"
-        },
-        {
-          "text": "Putting survivors at the centre of gender-based violence services",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168885"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "07:18",
-          "title": "这些“小钱”，为什么会让企业管理者们焦虑？｜品牌新事 - Sohu",
-          "summary": "这些“小钱”，为什么会让企业管理者们焦虑？｜品牌新事 Sohu",
+          "time": "11:00",
+          "title": "MiniMax在上海成立新企业管理公司，注册资本1000万-36氪 - 36kr",
+          "summary": "MiniMax在上海成立新企业管理公司，注册资本1000万-36氪 36kr",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdnR2LThXXzhaZEJwRVVNOEg0LWZ2aUwzVGNwanpHWEwtNURwX0xoTDQxaF95b21ZcUZHc3hBMGxaeUpUNnUxRm9RRWxOTVF4bHl4WlpqQlBjR3J0UEd2c1JKT2Y0eDhQY0ZlUFBzRlA5blVCRTdlVXJQZDhZZXYzUFJVWWcya0JHNXAxSg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50V3J6M0JwUGJlYmh2dTZLZUdlaW1WdzVpcjk0emZDbU1TTWRFaE1lUzdxRkdsajc1bGNDU0dUTG53XzU2WFpsb29YOGtkZmdad0lRU0ZBZU4?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "12:50",
-          "title": "全国卫生产业企业管理协会精准医疗分会主委、上海市口腔医学研究所所长陈万涛：打通精准医疗成果转化的“全链条”，做好健康中国建设的关键一环｜聚焦2026华夏大健康 - Sohu",
-          "summary": "全国卫生产业企业管理协会精准医疗分会主委、上海市口腔医学研究所所长陈万涛：打通精准医疗成果转化的“全链条”，做好健康中国建设的关键一环｜聚焦2026华夏大健康 Sohu",
+          "time": "23:08",
+          "title": "基准科技公司与城市更新公司战略合作签约暨合资公司揭牌 - ARCHINA",
+          "summary": "基准科技公司与城市更新公司战略合作签约暨合资公司揭牌 ARCHINA",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUpRRUJrNkVHeFhQRVF4ZXhFakhaV2lZUVJ1bEtLSjE4RzdzTTNtdlh2aE9VMnE4OXZ5Y3hoeWZHWXEtYkUtZlMxcXl5cmFIU01yTU15M3JsZlBHdnlpR0d1QXduZ2liVDBSNmJ5RERDZGF1SUNMMERMY3VLa2Y1dnBFUUtoWDlz?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblE2T0ZiZXZXeTRWajBZb01sZkZRSzgtejFQZkdnX0NfcEpjNDlfLXJhd1Z3czlfeEV2djY0R3FxbTJxenkxdWRaTzZ3ak9yekwtcVZmamVDYXBTTkdOOWdqT1pCSWpGdGZTOHRZYlluZnpEeTl4S0NpY0Y3VGVJS0QxUk0xRF9DZzhvLU5QMElyMDFf?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "锦和商管（603682.SH）新增一起对外投资，被投资公司为上海锦佚企业管理有限公司_公司新闻 - 证券之星",
+          "text": "全国卫生产业企业管理协会精准医疗分会主委、上海市口腔医学研究所所长陈万涛：打通精准医疗成果转化的“全链条”，做好健康中国建设的关键一环｜聚焦2026华夏大健康…",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYTRFZWNSOE1ZV2wwcEFfQnJaZkVYLXRtbkJ2TFlfZEFBQWhzZkc5MXRMQW84QURLdmdwQy1uRm9tTEc4M1R4dnQxR2M1dHJCSllqNHA5MVZGWHB6WExkeGhPSlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUpRRUJrNkVHeFhQRVF4ZXhFakhaV2lZUVJ1bEtLSjE4RzdzTTNtdlh2aE9VMnE4OXZ5Y3hoeWZHWXEtYkUtZlMxcXl5cmFIU01yTU15M3JsZlBHdnlpR0d1QXduZ2liVDBSNmJ5RERDZGF1SUNMMERMY3VLa2Y1dnBFUUtoWDlz?oc=5"
         },
         {
-          "text": "江苏一机器人企业，获汽车零部件上市企业战略投资！ - Sohu",
+          "text": "巴斯夫“制胜有道”企业战略取得显著进展 - ByDrug",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLW1pVlVBWVZUcFFUZmhXTUpHUWxTVnJLYkVxd2U2MjZvT1FFZmRmZG0zZklzMVpmckgweEZFYU15cEpyUThhenpwVDJ4aWZpcFNVNHJtODRGM0NqaGNpLXJ3UDVIOF9lZkV0RzlIVVAtNm0yLVVCU0E4aGlrTWtQc3NwOFRYXzNHYmxtSQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96VjJCbDZWZnF4dDJ3M1dWS1FVai1aZ2JoRXlaNVRuZGxWNG9XckR5UW9XUnFxOTBiekdoakN5TVRHeGZTeFFlc3EwemdicHlGU2I3Vm9EQ0ZWTENnV2VCS28tM3o0dU5xRERUU1p4dkNPUXZKQXZobGs0cnFxdw?oc=5"
         },
         {
-          "text": "亚联机械：公司管理层始终勤勉履职 - 证券之星",
+          "text": "永升服务(01995)附属拟2.99亿元收购沈阳卓裕企业管理100%股权-证券之星 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaeEdoM05MeU1tRXE3UFBfWjV3cGNWdlI4bkV5cFdLeURGTmdjcHJkLWQ3SFBjcTRpVGJPTU9hd1F6UjZQalNrSUVtS09JdFIxWVA2cWJWemluVVdJQXVjeA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BbHBjREZSNk9FeFRLY1cxcEdPaDZrWlhrOVhrdGFNZC15U0RhbURiNkR4OHpxal8tQVVkRVRXWG9MV3dzNXdWQ3VpWjN0VVh6YVBCX1l1dHhORWROUkE?oc=5"
         },
         {
-          "text": "低水平企业管理者的表现 - 财富号",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVWREdHZ4azRXYVM5MF8ydUhmUGRreV8tZ25vMFBMQldJdjBuYVFRdVR4aTdZeU1YbGVoekxMTlo0dXVnNzlCTGJsaHZRTmZjTm5aQ3J6MFZ6SzQxOE40U3NFaEtTajk0bDcw?oc=5"
+          "text": "7 Major Supply Chain Trends in 2027 - Coursera",
+          "source": "Google News 全球商业",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTNGNoY0dfMFV5Q1VKdnVocjNhOGMxZXNBXzJnZ0UyQmZXbGxuekxnZXNmTGphYUhzODhCbkhKUThqR3pvTm1nX0pXUUVudmFTRlZSUUxUaHp3d3dNdWlha0dWUQ?oc=5"
         }
       ]
     }
