@@ -1,14 +1,14 @@
 window.dailyBrief = {
-  "publishDate": "2026年11月30日",
+  "publishDate": "2026年12月1日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑 - Sohu",
+      "title": "环比五连涨 单月再创年内新高 上汽集团1-11月销量突破400 万辆 - 盖世…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "Scientists uncover hidden fingerprints…",
+      "title": "Princeton scientists build a computer w…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "12:05",
-          "title": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑 - Sohu",
-          "summary": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑 Sohu",
+          "time": "19:47",
+          "title": "环比五连涨 单月再创年内新高 上汽集团1-11月销量突破400 万辆 - 盖世汽车",
+          "summary": "环比五连涨 单月再创年内新高 上汽集团1-11月销量突破400 万辆 盖世汽车",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3g3Ni1qQmUwcDRtSjI1aDNsZ0ozZktEOWpKajBqak5INXR1OG9YTjc0NkVyVXlpaGRjX1Z2QVdDTnVPZ2J6OWhvYVU2aHc2NDNKdHlZQThxbkNkck9NZU4tdk5jMlFYWGZzcWY0ZXh0blhZcGdkMGZFTkM4Sk1Fc0pqdTg0by1h?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9icEdaM0NGeTUtQWNxMU1VZXU1dmFqRk9JUnpqWGdOSkt4UHM3RGZPcldKbE53bXBvNHEycmRCQ0lPSEdiV19KSmxvYnd3VlJB?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "12:00",
-          "title": "万里扬：公司重点发展重卡新能源传/驱动系列产品_公司新闻 - 证券之星",
-          "summary": "万里扬：公司重点发展重卡新能源传/驱动系列产品_公司新闻 证券之星",
+          "time": "19:35",
+          "title": "比亚迪11月新能源汽车销量50.02万辆，纯电同比增长、插混下降 - 凤凰网",
+          "summary": "比亚迪11月新能源汽车销量50.02万辆，纯电同比增长、插混下降 凤凰网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wenZKbVg2UUFHNVd0SjdYVVY4V3VBN3lwOFlqeXhKUmFKMnZiYjMwTzZrd2lld0Rta1ppb0gwNVBpMHM4ajIxUThxNzE1VjZ0LXpOVEpxd1JHSWpFN2pnVzRn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15aUtYNTVSRkYyRm05ZnFpdFM4eXpPQUNoU3QyQUJzSWVYMEsxcWhsRGliVlFWa0MzOEdQN3A4WlhnZ1ZFSVhPUg?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】广州车展｜百万预算不选国产新能源？这台美式旗舰豪华SUV 凭什么 - 汽车之家",
+          "text": "长城汽车最新公告：11月新能源车销售5.42万台 - Sohu",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54dkpPREZISnluZC0weThVMWJwOEQwcE5mMC1kdzlZX3pBVmNTR0xnYndfbF96M2hlZmdleDMyMUZ0alA3bDczdTdCaHNuOUZCUG1nTG5jb04tamRabEpXdDVvcDl0YjdjOVZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWWRRVmh3SDVtbV83RHdZNEJaUkRia0pmWDZIWUxPQ3hkZV8yeWplQjFIYkpWaUdrVTJuaTdjS0RpZVJtcWFVSG8wc1VUYXZYUzhwR1piMG9WNDdZazI0ZzNSU0VDcEV1TV96c2hodEFnYmNXYnRmdFBpX2FYcTEwMTNGSGRQQnZu?oc=5"
         },
         {
-          "text": "山东 攀高逐强锻造产业体系韧性 - 手机新浪网",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ec0tzZWZ5Y1hCTjlLTUx5Q3pCYnh6ZEYzbEpEbklqOEpSN3NSRExzSC1XMUgzcWxJVl9ZU251UUY4Q1ktczcySUZKcVJyWEpSXzF1TXhEUUZhdENmNGFfSEx1ZjJPV1dTM0RiOTJfZXJBdEQtX0c5VmV6ZmdOUQ?oc=5"
+          "text": "赛力斯11月新能源汽车销量24093辆 高端产品持续热销 - 中华网",
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaFZITERCTXVyTVIwU0NMcEVWeC16d3g5OUExNWlLRF9yWUZ5MnhiZUFZMXZWQTlFTE5KWm41SGZyOEVabEF4S1lMUnctMW84M0xhOVcxdmluUmRPdnNhR1FRaFJwODNuZWxTbnc1YlY?oc=5"
         },
         {
-          "text": "北交所午评：北证专精特新上涨5.80%，专用设备制造业上涨家数居首 - 东方财富",
+          "text": "“漳州港造”新能源车驶入悉尼机场 - 中新网福建",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wZVFxYUoyMlVNZFdHd3ktY0FGbTNYbWVGc2VCMnp0QkI2LWJoWnlGbU1ISlVXM01kb0FSWC1LY2RTR2V3SGVISG9JZGU0aG5mTGd4TUQxdTZFeUxGSXFQOFVRYXc1Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1saXFDR0FNR3JSTlRIdTVwcHdJX2doRk01SHFBVHp5b1FHYmNULVRjQjZsa3MtMHhlb2RTaGVTelB4REg4NGxnZEZCQWtFYkhLbDlVMUpSR3ZlazY5ZmxQNUJ5UDBFMEpGOUxGOFJuYUJJUQ?oc=5"
         },
         {
-          "text": "中国—东盟自贸区3.0版如何赋能区域数字经济增长？ - 中国新闻网",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vcEx6amZYZDl4cUtCbGdtblprUS1nVUszMjVLYmtlU0RaVDZTSlFlMHdRazV1QV9jZ2FXU3hhQ0RkbWU2TW5lNWYwNlpEZExxZ21CcnN2djZXWndsVGR4TFFvbzc4a29FY2U3ZU5ZeS1ZZw?oc=5"
+          "text": "黃仁勳事件衝擊企業信心 11月製造業PMI降至58.6% - 大紀元",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FOTZKVnV0OUlTaE1fREdiLXNqbENOYlpCNGtNa2tDUVg5b3NhZjRtNm9LLWRMOG1pZmdfS3FITFc1ZEdlRWpON1BVRGJzMjA2MDBDZW1XOXJBLV9lS25NYtIBZkFVX3lxTE5jTlY2MHpmSzI2eWFUS0N2NWhuUjVZMmNIQmppSkM3Y1FzbUYxUGdmT1NZNDZXTmR3Q0FiSUF6dF9sVWVsby1IX0l6MXlsQkd2SzBhaVpqM3FJLVROa2Q0WkJqS2pWdw?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "08:06",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to creat…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "19:26",
           "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
           "summary": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "11:56",
-          "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-          "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "Scientists identify two ages when children may be most vulnerable to screen time",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
+        },
         {
           "text": "Harvard’s tiny UV light chip could help shrink quantum computers",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "Physicists just sent an unblockable message through a brick wall using gravity",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm"
-        },
-        {
-          "text": "A simple metal is hiding a strange new form of magnetism",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "18:00",
-          "title": "AI is straining America’s open records systems",
-          "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handle…",
+          "time": "18:25",
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algor…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
         },
         {
           "priority": "重点看点 02",
-          "time": "21:00",
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of bi…",
+          "time": "02:19",
+          "title": "AI has helped crack the No. 1 problem in math. What now?",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in you…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
         }
       ],
       "briefs": [
         {
-          "text": "Searching for distant planets with Astra",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+          "text": "Here’s what you need to know about AI’s potential threat to encryption",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
         },
         {
-          "text": "How Intentful uses dots to make more time for growth",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intentful-dots"
+          "text": "Greater Zurich: A frontier lab for physical AI",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
         },
         {
-          "text": "How iFood scales coding agents across 15,000 repositories",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/ifood"
+          "text": "AI learns from us. How can we learn from AI?",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
         },
         {
-          "text": "Clay helps sales teams win with Codex and ChatGPT",
+          "text": "Netomi unlocks the agentic web for the enterprise",
           "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+          "url": "https://openai.com/business/customer-stories/netomi-2026"
         }
       ]
     },
@@ -219,42 +219,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "16:01",
-          "title": "Blog Review: Nov. 25",
-          "summary": "PCIe SVC; co-packaged optics; liquid-cooled data center model; LUT-GEMM; automotive traceability. The post Bl…",
+          "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+          "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization;…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/blog-review-nov-25-3/"
+          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:01",
-          "title": "Chip Industry Technical Paper Roundup: Nov. 25",
-          "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU s…",
+          "time": "05:57",
+          "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+          "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DT…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/"
+          "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/"
         }
       ],
       "briefs": [
         {
-          "text": "Why AI Struggles To Reuse Chip Designs",
+          "text": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/"
+          "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/"
         },
         {
-          "text": "AI Vs. High-Level Synthesis",
+          "text": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/ai-vs-high-level-synthesis/"
+          "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/"
         },
         {
-          "text": "AI Can Read The Code, But Can It Understand The Chip?",
+          "text": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT,…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/"
+          "url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/"
         },
         {
-          "text": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+          "text": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Net…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/"
+          "url": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:00",
-          "title": "MiniMax在上海成立新企业管理公司，注册资本1000万-36氪 - 36kr",
-          "summary": "MiniMax在上海成立新企业管理公司，注册资本1000万-36氪 36kr",
+          "time": "18:43",
+          "title": "华凯易佰（300592）股东泗阳芒励多企业管理合伙企业(有限合伙)质押183万股，占总股本0.47% - Sohu",
+          "summary": "华凯易佰（300592）股东泗阳芒励多企业管理合伙企业(有限合伙)质押183万股，占总股本0.47% Sohu",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50V3J6M0JwUGJlYmh2dTZLZUdlaW1WdzVpcjk0emZDbU1TTWRFaE1lUzdxRkdsajc1bGNDU0dUTG53XzU2WFpsb29YOGtkZmdad0lRU0ZBZU4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEZSUnZ2OHJtN3VndjJGM09WQlUzcWVvVWJIaHpxY000THUtc18tMHEzdWt3c1BXZk9pck1odkZQTVFaU3RGcEc0clMwMlU3U0VaRkdndThkU0JDRlp2VDdpUDN2d0oxSXdJVUVNRWYxQTh6ZU9yQVlJNTJwUkxadkpNT2V6MEVO?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "23:08",
-          "title": "基准科技公司与城市更新公司战略合作签约暨合资公司揭牌 - ARCHINA",
-          "summary": "基准科技公司与城市更新公司战略合作签约暨合资公司揭牌 ARCHINA",
+          "time": "18:30",
+          "title": "锦浪科技：公司管理层始终高度重视全体股东利益_公司新闻 - 证券之星",
+          "summary": "锦浪科技：公司管理层始终高度重视全体股东利益_公司新闻 证券之星",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblE2T0ZiZXZXeTRWajBZb01sZkZRSzgtejFQZkdnX0NfcEpjNDlfLXJhd1Z3czlfeEV2djY0R3FxbTJxenkxdWRaTzZ3ak9yekwtcVZmamVDYXBTTkdOOWdqT1pCSWpGdGZTOHRZYlluZnpEeTl4S0NpY0Y3VGVJS0QxUk0xRF9DZzhvLU5QMElyMDFf?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82Ti0zTGE1RFNwbWJiU0Q2UVRRVmZiYUVycFZGUkdWX0hadVQyYXcydVotSUZpRkR3dGs0UDRJSTN4ZGJMYXBaTzRRQ2s0WDJjLVNlQmRyMHFwU0ZvTDh4aE93?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "全国卫生产业企业管理协会精准医疗分会主委、上海市口腔医学研究所所长陈万涛：打通精准医疗成果转化的“全链条”，做好健康中国建设的关键一环｜聚焦2026华夏大健康…",
+          "text": "Mofis 用 AI 帮企业管理国内外多家云账单 - 36氪",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUpRRUJrNkVHeFhQRVF4ZXhFakhaV2lZUVJ1bEtLSjE4RzdzTTNtdlh2aE9VMnE4OXZ5Y3hoeWZHWXEtYkUtZlMxcXl5cmFIU01yTU15M3JsZlBHdnlpR0d1QXduZ2liVDBSNmJ5RERDZGF1SUNMMERMY3VLa2Y1dnBFUUtoWDlz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTRktwX1Mxb1hDNE9LdFBpdkluLXY1WTgwblY5YUdsSGxrWVpfUFlfbzZJT1VvNDRsQzdjOGhwS3dNc1BHaHJaanlEcw?oc=5"
         },
         {
-          "text": "巴斯夫“制胜有道”企业战略取得显著进展 - ByDrug",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96VjJCbDZWZnF4dDJ3M1dWS1FVai1aZ2JoRXlaNVRuZGxWNG9XckR5UW9XUnFxOTBiekdoakN5TVRHeGZTeFFlc3EwemdicHlGU2I3Vm9EQ0ZWTENnV2VCS28tM3o0dU5xRERUU1p4dkNPUXZKQXZobGs0cnFxdw?oc=5"
-        },
-        {
-          "text": "永升服务(01995)附属拟2.99亿元收购沈阳卓裕企业管理100%股权-证券之星 - 证券之星",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BbHBjREZSNk9FeFRLY1cxcEdPaDZrWlhrOVhrdGFNZC15U0RhbURiNkR4OHpxal8tQVVkRVRXWG9MV3dzNXdWQ3VpWjN0VVh6YVBCX1l1dHhORWROUkE?oc=5"
-        },
-        {
-          "text": "7 Major Supply Chain Trends in 2027 - Coursera",
+          "text": "SRA launches Corporate Strategy consultation as it plans ‘regulatory and profes…",
           "source": "Google News 全球商业",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTNGNoY0dfMFV5Q1VKdnVocjNhOGMxZXNBXzJnZ0UyQmZXbGxuekxnZXNmTGphYUhzODhCbkhKUThqR3pvTm1nX0pXUUVudmFTRlZSUUxUaHp3d3dNdWlha0dWUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmhPN05KQ01rdmxvRWx5QWsxYXdfUXR6VzFURGk5VUpaM1h1WnVUdElpQzRpeWVIcElmUnl0dzZkcHBiTms1bUxlLTlYOTFoMFl4QldMalhaNGpxaFVJSkVkZDl1ZW5ZMWRsY1FOaTR3eXpGU3ZSNXptaVNaT2FaNDVwYmJCUTlMdkFPWG9heU5tQjVrMzNmcjBmZkd6Uk50TTduYVlMTEZuNG5WNUtEQW83cTJEQkxldFdFVjRpREw?oc=5"
+        },
+        {
+          "text": "国家航天局局长单忠德：推动产业创新 提升商业航天产业链供应链韧性和安全水平 - 证券之星",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UkdadS0zVUdYTWhRNFhzNnhFTTdmUkI0VThuQ0hzR2lkSzNCbXR5NDhfa1VQcnRZeFBDY3pBeGEzbTc2VEhzQnRhOTQyeXA3VjE3eWIwdDgzR3hsc3RFVUhn?oc=5"
+        },
+        {
+          "text": "摩尔多瓦计划将天然气管道移交国家公司管理，而非由俄罗斯天然气工业股份公司（Gazprom）控制 - UA.NEWS",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWFBaQ21PWXFYUHVJUjBURVJfZEYzbXVCaVhURlFnSDhwbGp5M1B2TVpSYXBBQXJwbmJENF9DVXRaR2ZNbXpGZlRDSG9BWG1Mc0p6cndpVnRROXVZRW5zdzYzUXh2UG9DX2I2NFhNb0JUeFltWXJqM0N4RHdZMWhkNTFDaU0tV053VGZIRXFfM2tGVmtKZHNVR0psUWpPN0k3OHJMV282VnBFX0laVThlYQ?oc=5"
         }
       ]
     }
