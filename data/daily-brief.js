@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月3日",
+  "publishDate": "2026年12月4日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "股市必读：三峡能源新发布《中国三峡新能源（集团）股份有限公司第三届董事会第十一…",
+      "title": "逐梦淮河！ 又一场国家级新能源赛事落地安徽 - 中安在线",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "UN relief chief ‘outraged’ by killing o…",
+      "title": "Security Council LIVE: Protecting seafa…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "00:56",
-          "title": "股市必读：三峡能源新发布《中国三峡新能源（集团）股份有限公司第三届董事会第十一次会议决议公告》 - Sohu",
-          "summary": "股市必读：三峡能源新发布《中国三峡新能源（集团）股份有限公司第三届董事会第十一次会议决议公告》 Sohu",
+          "time": "05:57",
+          "title": "逐梦淮河！ 又一场国家级新能源赛事落地安徽 - 中安在线",
+          "summary": "逐梦淮河！ 又一场国家级新能源赛事落地安徽 中安在线",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWpkeXN2Q19hUHZuVnpFakF0czZldVVQOUF1REw0QzIxVm1iZURBVzZIcUg3WGxlN2dCcTlnMF9Fb2VNVUJzZ3ctV3hGN1prRF9wb0I4cDhac1hCSmEtejlaT0VvTVZJbXFFNXA3SUQtQ0d6TWhELWI2XzduNDlKX0pZbVdQS0VS?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iUTlGUFJ1MEd1MzZ6TmJxQld4eDMxQVcwMWJTLWtsdUZkaF9DclBOSHd1SlJsSm5DTXl1M0NyV3p1NHdpOGQtN3hobWFOYWo3aXAtSTZaODdmQQ?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "00:15",
-          "title": "新能源汽车电池更换费用直降90%？2026年4月新规落地，换电还是换车3笔账说清+FAQ - 新浪网",
-          "summary": "新能源汽车电池更换费用直降90%？2026年4月新规落地，换电还是换车3笔账说清+FAQ 新浪网",
+          "time": "05:32",
+          "title": "中国新能源企业在中东遇见“幸福的烦恼” - جريدة الرياض",
+          "summary": "中国新能源企业在中东遇见“幸福的烦恼” جريدة الرياض",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVdzMzVkJzYkRvREtnOUVJOUUwckVLblZadGNLTXRINjk0dkhXNmZxWEFRWXJCUTVXREF5YlE3ZzVWb2lvT2hsNzNDLWdQaER0dzhYWnRRYWQ1TThmYUMw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FYVRkZm04MXpYQWJOOGkwaTVYMk5xOWJybzROWVNSNi04TmhKY1RuVEJobEpnSUFuR2F3dmozZXBTeHdYdUhz?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】MG官宣停产燃油车，All in新能源！ - 汽车之家",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUjdUMWZpSVJFVS1Vcm03cVQ4eWRJSEdWdmU1dm1xaW5sWmx1aGc0Tm9fTDZBaDN5c0F2ajVScWpDYkIwMVhnSTFxRzFmVFNGZlVZNGU1ekdfTDA?oc=5"
+          "text": "天开园激活高端装备创新动能 - 新浪网",
+          "source": "Google News 工业投资",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NUJBVHh4T055cU4xY3N4UUw4a3Zoc1N2N2tycXRMR0JLWHZfd2RNNExReFQ3RDFiUk9jOEUyUlRRRU9UUlhXSS14WjVGbm9lMENyRzZ1bThDY3lZYXJBamM1RFNWWHVKZnVZMGFtRklNQUZhWTFwdE5wZDJlWFU?oc=5"
         },
         {
-          "text": "合资新能源怎么选？上汽大众ID. ERA家族 vs 主流竞品参数全对比 - 网通社",
+          "text": "【视频】新能源渗透率已超60%，但这三类人还是建议买油车！你是哪种？ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ua2ttMGgyWUFXN1dpSWtxZ0pjZG95XzFsVnhLOTZEZFpqZ0RnR2dadUtNWEhBSWVQSnltcUpoN00tRkk3eUdPRk44LUZ4TjMwUUhSN3pXWDVEdDJq?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bVZtdnNmcTRiajhNMHY2LXhqS3ZsVVpWb18tSXBXTl94M1E3Z3FqU0Y2aGw1YnZCSzlYY2hHMlUwcGhxUGJHREtQVEJoak5jLTZxcFR6aWtfMGc?oc=5"
         },
         {
-          "text": "【视频】全新瑞虎8 PLUS，对标30万级新能源，给到家用SUV新体验！ - 汽车之家",
+          "text": "新能源整车出海带火配件，速卖通携中国汽配品牌亮相上海汽配展 - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CdXNaRG9XcE5UNE96dGdUeXp6RzZBeFMyTTFUQjJTcTRUbmZPOUhRQko5Zm1wTEpFQ2JRSVNZcWpWRUsybGZMNHJPcjF5aFJzS3pQSnA4cC1zYjA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ySVdlZko3TjFQMzU4TFVwVDJNd3FsZFRiMGpSSlVIdlVxTGhPMUdlRVZFZFotUXJBV01Cd0JTeUNUejE5UWRHeU5EVW5hLVJCY2dPSGNZZERPWEcyaU1kM1p5UkNucERPU01CaEZKNzVrR1pPSDgyWmM5cDhtdw?oc=5"
         },
         {
-          "text": "11月车市成绩单：新能源渗透率首破70%，车企冲刺销量与利润平衡战 - 新浪财经",
+          "text": "多家车企创新高，11月新能源乘用车批发销量预估185万辆 - Moomoo",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wamJSODhiUHlGLWxQWGFuU3oyQlR3UnBReHNJZjlnenRMV3V6dFVvNTNrcWRWNVBiVkFRbHdMVFRsUU1jZVUtUHd2Y3pGc0VRVExTYy1udFJXemVlR3drTEpGNng4dTMwMzU3c0ZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10SEdKYVdMNHhWUVFQbHl0Ynk1WFlUZTNLMUVCRmNDaXdsaG9nNGYwZWdYQVJIWnZDaTBsWXFoeklvVGQ5RU1mZ25Ibm4zQjRfQjZRa015VFRJM1ZH?oc=5"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-          "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médeci…",
+          "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+          "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injur…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168924"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-          "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi…",
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+          "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a hum…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
         }
       ],
       "briefs": [
         {
-          "text": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Mal…",
+          "text": "Strongest El Niño on record pushes temperatures into uncharted territory, UN wa…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168922"
         },
         {
-          "text": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "text": "New plan centres persons with disabilities at heart of aid response",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168921"
         },
         {
-          "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination st…",
+          "text": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168912"
         },
         {
-          "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, K…",
+          "text": "World News in Brief: More food than ever but hunger persists, Gaza floods, disp…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168920"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "08:00",
-          "title": "Bringing dots to more people in ChatGPT",
-          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, wo…",
+          "time": "22:00",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations an…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+          "url": "https://openai.com/business/customer-stories/intuit"
         },
         {
           "priority": "重点看点 02",
-          "time": "00:30",
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI int…",
+          "time": "22:00",
+          "title": "Rethinking governance for AI at scale",
+          "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed tra…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
         }
       ],
       "briefs": [
         {
-          "text": "Building the next cognitive network",
+          "text": "Building for two complementary modes of AI work",
           "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
         },
         {
-          "text": "Securing the enterprise with AI detection and response",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+          "text": "How we measure alignment",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment"
         },
         {
-          "text": "Raising the stakes for enterprise networks with AI modernization",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+          "text": "Pillsbury is rethinking access to its collective legal knowledge",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
         },
         {
-          "text": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+          "text": "The demand for frontier intelligence",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
         }
       ]
     },
@@ -218,43 +218,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "16:03",
-          "title": "Prepared For The Quantum Age",
-          "summary": "The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantu…",
+          "time": "16:06",
+          "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+          "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/prepared-for-the-quantum-age/"
+          "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:02",
-          "title": "Confidence-Aware Radar Vital Sign Monitoring In Dynamic Scenarios",
-          "summary": "Reliable radar-based vital sign monitoring in dynamic automotive environments requires a fundamental shift fr…",
+          "time": "16:05",
+          "title": "Securing Ethernet All The Way To The Automotive Edge",
+          "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is inten…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/confidence-aware-radar-vital-sign-monitoring-in-dynamic-scenarios/"
+          "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/"
         }
       ],
       "briefs": [
         {
-          "text": "Blog Review: Dec. 2",
+          "text": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/blog-review-dec-2-3/"
+          "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/"
         },
         {
-          "text": "What It Will Take To Trust AI In Chip Design",
+          "text": "The Peripheral Challenge Of Physical AI",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design/"
+          "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/"
         },
         {
-          "text": "Engineering The Software-Defined Vehicle (SDV) From Silicon to Systems",
+          "text": "Data Center Power Systems Become A Cybersecurity Battleground",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/engineering-the-software-defined-vehicle-sdv-from-silicon-to-systems/"
+          "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/"
         },
         {
-          "text": "Protecting 10BASE-T1S Ethernet With MACsec",
+          "text": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory S…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/protecting-10base-t1s-ethernet-with-macsec/"
+          "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-          "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médeci…",
+          "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+          "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injur…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168924"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-          "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi…",
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+          "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a hum…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
         }
       ],
       "briefs": [
         {
-          "text": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Mal…",
+          "text": "Strongest El Niño on record pushes temperatures into uncharted territory, UN wa…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168922"
         },
         {
-          "text": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "text": "New plan centres persons with disabilities at heart of aid response",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168921"
         },
         {
-          "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination st…",
+          "text": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168912"
         },
         {
-          "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, K…",
+          "text": "World News in Brief: More food than ever but hunger persists, Gaza floods, disp…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168920"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "20:10",
-          "title": "中赋科技披露2笔对外担保，被担保方为上海康尊企业管理有限公司_公司新闻 - 证券之星",
-          "summary": "中赋科技披露2笔对外担保，被担保方为上海康尊企业管理有限公司_公司新闻 证券之星",
+          "time": "04:09",
+          "title": "中联重科获海南诚一盛企业管理合伙企业(有限合伙)增持120万股 每股作价约5.32港元 - 新浪财经",
+          "summary": "中联重科获海南诚一盛企业管理合伙企业(有限合伙)增持120万股 每股作价约5.32港元 新浪财经",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iV0JIS3NNOUNKdzUtMjRNeGV4M1dyVnlzQmNHNVI3SlNzOGRrbl8wUWFXRzh3Q3lVOVg4VER5VlBrS0pQeGdpOTdITXAyN196WWItSmpoV2thWlRyQTRZRw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVV1aDg4T2p0YmJ5SW9TdHFUNmNGektjVkVxNkNMdlJvaEZocWJzcFFPcnllUjRFNmRnemVtSC04V3VEYmdvZ0VQSUxuZS1oaFpldGpiSFFnX2FPWlA5RFdJVnZPTGlxVUY1ZFJBX0ladjFZa2R3WDdHdUEwRkoyTXZxNDhPc2NFclUyUzA4MWtIandXb0NKY3pkRDA3THFPSG1OQU9FeWszQQ?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "19:20",
-          "title": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157.HK)120万股 每股作价约5.32港元 - Sohu",
-          "summary": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157.HK)120万股 每股作价约5.32港元 Sohu",
+          "time": "18:00",
+          "title": "涪陵榨菜：公司管理层始终致力于稳健经营、提升核心竞争力_公司新闻 - 证券之星",
+          "summary": "涪陵榨菜：公司管理层始终致力于稳健经营、提升核心竞争力_公司新闻 证券之星",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3hYV1ZrNU4tMkJGTUNYbTNDSHVRMkY3ZmFKNE5nZ0g0VDRUdUtEbUN1ekhKUXpraktIWjYyNmNhc01aUnVHa3l4LW95SlU0TkxmZUxOODk0dko4SXByRWNhb25OS0JIblVKNDVWcGZKWVFyNFBSQ01JazRESWVWaGlRTXZoTGoyVnJYaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfS1FtTzYzWUowdjhMdjNzOWNzQkc1dVVsVTdnVDdPYXBPYXZOcVRGMzJxX1N5ak9mY2hzaXFuMmxuQll5eVFJUHNONUs2ZmZUR1B1VF9FczhZOVdGTGRURg?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "重庆国调企业管理有限公司原董事长张映龙被查 - 凤凰网",
+          "text": "垄断违法，企业管理者个人也要担责！ - http://www.jingjiribao.cn/",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3MUhkcTRRd3k1aUlSTWppZmx6b29FRWtkSkNWTHNRZHRGVFhZQkdQNzlZVnRISVVTYzFRTmNJdVB1cU0wVTRzZ1p3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CdWFLVE1iNWZKU05IUDJlZXZaQlA4MzJoU1hocXp2X2gzRjQ5MEtQVktRQ2tkbUV6QTBMdmRWZ3BlRlZEZEdyRHdpaHY0blhmZHJGdWdpR3dCTXlNTU01YVFFNA?oc=5"
         },
         {
-          "text": "中巨芯（688549）股东衢州恒芯企业管理合伙企业(有限合伙)质押1100万股，占总股本0.74% - Sohu",
+          "text": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157.HK)120万股 每股作价约5.32港元 - Sohu",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNek5Nd2U4bzB6eGw1QWlHTHhjZG5RZHFRbWlXSGhMQnBYcktkNjdaQ0lad3RFQ1BoR3E1UXQ4SXNKTlV6cXEweGZJUUVkWHpPYmswdXdMeWZhX194cWNub1g5TW5IeExvdmJDZWt2dFV4Y3F0RFg5YldLeF9jc1prUFpNRkpkT0Fm?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3hYV1ZrNU4tMkJGTUNYbTNDSHVRMkY3ZmFKNE5nZ0g0VDRUdUtEbUN1ekhKUXpraktIWjYyNmNhc01aUnVHa3l4LW95SlU0TkxmZUxOODk0dko4SXByRWNhb25OS0JIblVKNDVWcGZKWVFyNFBSQ01JazRESWVWaGlRTXZoTGoyVnJYaw?oc=5"
         },
         {
-          "text": "一个月内连关两店！鲍师傅客服：因公司战略性调整永久闭店 - Jiemian.com",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EX3VOX0k4cnlOX0VsYWxJUC1BOWdoeW9Da0V4bGRHYTJHM1pjUDEtQnpjUWFyeU9uRS1DRmZ5MS0teWR1bGdtZXV1V2J6bnNKaThoU1YtcV8?oc=5"
+          "text": "报名开启！“星耀鹏城”人工智能赋能企业管理高级研修班火热报名中！ - 凤凰网深圳",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xQUNqa0YwVENnSldGeVVCVndkQjBmdEQzaWtrTUd4UnZveHdNNW83bHBZNl81LURseHFVZVZuUzM0aE5EWjF1OTZR?oc=5"
         },
         {
-          "text": "钢研高纳：公司管理层高度重视投资者回报与内在价值提升_公司新闻 - 证券之星",
+          "text": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157)120万股 每股作价约5.32港元 - 凤凰网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yYkdfVGthV1lGY0ROLXVIQ05mLW9FbXUwMVVOVFh2YThkTXZPZk42VXZhRUNWdy00MXdnR3QzUE1MUFd6bVNJY2h3V0Y2OUxudTFlVlJtclhzQnpjVTZpMg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwcG8zMVU5S0RKdXZVaHlhal9xSENPWnhLWDl0NFQxLWVDSkY3OGtQSjJrNnc3eHcwYmZmU2Y2TXlaUU5DRWQtN2U0WHg?oc=5"
         }
       ]
     }
