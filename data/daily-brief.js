@@ -3,7 +3,7 @@ window.dailyBrief = {
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "逐梦淮河！ 又一场国家级新能源赛事落地安徽 - 中安在线",
+      "title": "“还有三四十公里可以走” 新能源车高速断电司机深夜推车 - 新浪网",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "05:57",
-          "title": "逐梦淮河！ 又一场国家级新能源赛事落地安徽 - 中安在线",
-          "summary": "逐梦淮河！ 又一场国家级新能源赛事落地安徽 中安在线",
+          "time": "19:25",
+          "title": "“还有三四十公里可以走” 新能源车高速断电司机深夜推车 - 新浪网",
+          "summary": "“还有三四十公里可以走” 新能源车高速断电司机深夜推车 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iUTlGUFJ1MEd1MzZ6TmJxQld4eDMxQVcwMWJTLWtsdUZkaF9DclBOSHd1SlJsSm5DTXl1M0NyV3p1NHdpOGQtN3hobWFOYWo3aXAtSTZaODdmQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kdk1JSzNNNUJUR2Y4ZEpaTjFlZVFhUlMyNmNnWlN1bWMyR01oRkF1VnVRMDBHTWQ1cTltZzJZRE5WbW96VnJHVHpiMjIxV3Btd2VmbVBjZTlDX2JWRmhJOWtrNVNlS1hLQWFpRFFYX3VmZw?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "05:32",
-          "title": "中国新能源企业在中东遇见“幸福的烦恼” - جريدة الرياض",
-          "summary": "中国新能源企业在中东遇见“幸福的烦恼” جريدة الرياض",
+          "time": "19:18",
+          "title": "信濠光电：拟9.5亿元收购迪滴新能源100%股权-36氪 - 36kr",
+          "summary": "信濠光电：拟9.5亿元收购迪滴新能源100%股权-36氪 36kr",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FYVRkZm04MXpYQWJOOGkwaTVYMk5xOWJybzROWVNSNi04TmhKY1RuVEJobEpnSUFuR2F3dmozZXBTeHdYdUhz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MdUlNZy1LOXh1STBGSEQzc0M2U1QzangzTS1kM3NSdVFxTDdZaFFldjJVUlVGREpITGMyZW5YVURvYmxZRkhwTzNSdC1JQnplRFhYTlVpa1hzS1pycXc?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "天开园激活高端装备创新动能 - 新浪网",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12NUJBVHh4T055cU4xY3N4UUw4a3Zoc1N2N2tycXRMR0JLWHZfd2RNNExReFQ3RDFiUk9jOEUyUlRRRU9UUlhXSS14WjVGbm9lMENyRzZ1bThDY3lZYXJBamM1RFNWWHVKZnVZMGFtRklNQUZhWTFwdE5wZDJlWFU?oc=5"
+          "text": "我国新增16个国家先进制造业集群 - Sohu",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjJRM25OejNLMkZsd2VIVTY4SmtFR1RWN3d3RGd5cWVaUGR2TjhXZTRkeVdXd2MwZjhJY05jdTNPNTdidVRFaXdZbVJCd1R6UDJiUGlmZ012YkZPcDJoN2FPRDVUODhFTlM0N3JRZldsTHpfcUVVZ0h6S3hGbERveDJ1TTNfbml6?oc=5"
         },
         {
-          "text": "【视频】新能源渗透率已超60%，但这三类人还是建议买油车！你是哪种？ - 汽车之家",
+          "text": "秘鲁首个大型风光互补新能源综合体启用 - 中国能源新闻网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bVZtdnNmcTRiajhNMHY2LXhqS3ZsVVpWb18tSXBXTl94M1E3Z3FqU0Y2aGw1YnZCSzlYY2hHMlUwcGhxUGJHREtQVEJoak5jLTZxcFR6aWtfMGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MQkEzcHlDYTNhV3JsQjJXb2lRcDBrbVdZMFloeTNKTmR4UE5RRXhpVE9zQXRRQnBwY2ZoTlZ6SUpnVnVNTm9qZXFvaTBfVG05ZjkyRUR0a1NseFR5ZEljUFRHUy1mNTE4M2phWG5B?oc=5"
         },
         {
-          "text": "新能源整车出海带火配件，速卖通携中国汽配品牌亮相上海汽配展 - 新浪网",
+          "text": "工信部宣布！深圳再添3个国家先进制造业集群，总数全国第一 - Sohu",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ySVdlZko3TjFQMzU4TFVwVDJNd3FsZFRiMGpSSlVIdlVxTGhPMUdlRVZFZFotUXJBV01Cd0JTeUNUejE5UWRHeU5EVW5hLVJCY2dPSGNZZERPWEcyaU1kM1p5UkNucERPU01CaEZKNzVrR1pPSDgyWmM5cDhtdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamtLNWZiWmFseUY4NTRNeHFzdlBkZFRaRUFHeHVJRFU2RXZYOE5GVEJhYjhJQUphUlVJN3ZPYmtuVWFHQ1pXRk1lZHZhUC00aW9rV21sTnZhUUVkYUlVNmstM3NzcHVBN0NLdTVPUktYR1V3LTdwRldZbnp2RjBMY2VxZXVtUG5L?oc=5"
         },
         {
-          "text": "多家车企创新高，11月新能源乘用车批发销量预估185万辆 - Moomoo",
+          "text": "一周碳要闻：巴菲特投过多少新能源？（碳报第223期） - Sohu",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10SEdKYVdMNHhWUVFQbHl0Ynk1WFlUZTNLMUVCRmNDaXdsaG9nNGYwZWdYQVJIWnZDaTBsWXFoeklvVGQ5RU1mZ25Ibm4zQjRfQjZRa015VFRJM1ZH?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVkppd1pzVVQyYmNHSE5ab2Z3Y0ZvMFNUWEl5QTBNcl9aLUxhWXpCMzQ2YzV1T0IyTkVVUHJjbFB0bXlNMTNhbHJBNEk3NWVtTDBsU2QzbTE1ZGlHVDdBSDRHbTI1VTUxS3dkT0FwUWR5ME9WSjR4NnJweHRvdkcwZ01CQS1BQlpR?oc=5"
         }
       ]
     },
@@ -218,24 +218,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "16:06",
-          "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-          "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-…",
+          "time": "16:01",
+          "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+          "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verify…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "16:01",
+          "title": "Chip Industry Week In Review",
+          "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference…",
+          "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166/"
+        }
+      ],
+      "briefs": [
+        {
+          "text": "Designing Automotive SoCs For The AI-Defined Vehicle",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/"
         },
         {
-          "priority": "重点看点 02",
-          "time": "16:05",
-          "title": "Securing Ethernet All The Way To The Automotive Edge",
-          "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is inten…",
-          "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
+          "text": "Securing Ethernet All The Way To The Automotive Edge",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/"
-        }
-      ],
-      "briefs": [
+        },
         {
           "text": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
           "source": "Semiconductor Engineering",
@@ -245,16 +255,6 @@ window.dailyBrief = {
           "text": "The Peripheral Challenge Of Physical AI",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/"
-        },
-        {
-          "text": "Data Center Power Systems Become A Cybersecurity Battleground",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/"
-        },
-        {
-          "text": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory S…",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "18:30",
+          "title": "振华风光：公司管理层勤勉尽责，聚焦主业，持续加大研发投入，推进降本增效与新品拓展，努力改善经营 - 证券之星",
+          "summary": "振华风光：公司管理层勤勉尽责，聚焦主业，持续加大研发投入，推进降本增效与新品拓展，努力改善经营 证券之星",
+          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xQ1lHbVVhNWZVVDBRWHlERjlncThRTEZ0OHRfYnFVM2NpZDE1ZzdBX1p5amFTbmgydXp1S3diN2hrNHFRN19KQWpBdXlUdFVmMW1iRmEtYVY2QUVscFZwcS13?oc=5"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "04:09",
           "title": "中联重科获海南诚一盛企业管理合伙企业(有限合伙)增持120万股 每股作价约5.32港元 - 新浪财经",
           "summary": "中联重科获海南诚一盛企业管理合伙企业(有限合伙)增持120万股 每股作价约5.32港元 新浪财经",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVV1aDg4T2p0YmJ5SW9TdHFUNmNGektjVkVxNkNMdlJvaEZocWJzcFFPcnllUjRFNmRnemVtSC04V3VEYmdvZ0VQSUxuZS1oaFpldGpiSFFnX2FPWlA5RFdJVnZPTGlxVUY1ZFJBX0ladjFZa2R3WDdHdUEwRkoyTXZxNDhPc2NFclUyUzA4MWtIandXb0NKY3pkRDA3THFPSG1OQU9FeWszQQ?oc=5"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "18:00",
-          "title": "涪陵榨菜：公司管理层始终致力于稳健经营、提升核心竞争力_公司新闻 - 证券之星",
-          "summary": "涪陵榨菜：公司管理层始终致力于稳健经营、提升核心竞争力_公司新闻 证券之星",
-          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfS1FtTzYzWUowdjhMdjNzOWNzQkc1dVVsVTdnVDdPYXBPYXZOcVRGMzJxX1N5ak9mY2hzaXFuMmxuQll5eVFJUHNONUs2ZmZUR1B1VF9FczhZOVdGTGRURg?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "垄断违法，企业管理者个人也要担责！ - http://www.jingjiribao.cn/",
+          "text": "涪陵榨菜：公司管理层始终致力于稳健经营、提升核心竞争力_公司新闻 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CdWFLVE1iNWZKU05IUDJlZXZaQlA4MzJoU1hocXp2X2gzRjQ5MEtQVktRQ2tkbUV6QTBMdmRWZ3BlRlZEZEdyRHdpaHY0blhmZHJGdWdpR3dCTXlNTU01YVFFNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfS1FtTzYzWUowdjhMdjNzOWNzQkc1dVVsVTdnVDdPYXBPYXZOcVRGMzJxX1N5ak9mY2hzaXFuMmxuQll5eVFJUHNONUs2ZmZUR1B1VF9FczhZOVdGTGRURg?oc=5"
         },
         {
-          "text": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157.HK)120万股 每股作价约5.32港元 - Sohu",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3hYV1ZrNU4tMkJGTUNYbTNDSHVRMkY3ZmFKNE5nZ0g0VDRUdUtEbUN1ekhKUXpraktIWjYyNmNhc01aUnVHa3l4LW95SlU0TkxmZUxOODk0dko4SXByRWNhb25OS0JIblVKNDVWcGZKWVFyNFBSQ01JazRESWVWaGlRTXZoTGoyVnJYaw?oc=5"
+          "text": "南兴股份：唯一网络已将AIDC作为公司战略方向 - Sohu",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM1hJVldCeXJDSzFrMWlXdkJIZTV1ZG5uRlM1S1RKS3lTd09qQkZfTnIxWXFmSEdqVC13bUNJNWVVMnRLX1hyOENSMG10ZGxsdy1NM2hudVlfVkdva1oxeF9oN1VETUg3XzI1VTNMdnVzQ3BvMjN3cW85d3k4QlpSeDB4V3NDQ1dGbVpURQ?oc=5"
+        },
+        {
+          "text": "南京审计大学韩峰教授在《经济研究》发表论文 - 南京审计大学",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hSXU2cGQwMk15dEpiaVFKZk1FeDFLb0Zqcl9DLTFGTFNIWU5mc2JNMmFTTUQzeG9PMFNRY3RQYUhtWnlzNWF6MFR2cE1VSTBOZmVUam9ObnZuOVJFYnd6ZHBTU0l1dw?oc=5"
         },
         {
           "text": "报名开启！“星耀鹏城”人工智能赋能企业管理高级研修班火热报名中！ - 凤凰网深圳",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xQUNqa0YwVENnSldGeVVCVndkQjBmdEQzaWtrTUd4UnZveHdNNW83bHBZNl81LURseHFVZVZuUzM0aE5EWjF1OTZR?oc=5"
-        },
-        {
-          "text": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157)120万股 每股作价约5.32港元 - 凤凰网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwcG8zMVU5S0RKdXZVaHlhal9xSENPWnhLWDl0NFQxLWVDSkY3OGtQSjJrNnc3eHcwYmZmU2Y2TXlaUU5DRWQtN2U0WHg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zU25fUjZfV2dyMlFNWUswX0R0SkxodDlPS2taVkV4dlc3OTlnWEdfT1VBdnRTZDVHclpvc0dQUGpRWnMxLUFwdUh3?oc=5"
         }
       ]
     }
