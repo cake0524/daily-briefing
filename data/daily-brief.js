@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月5日",
+  "publishDate": "2026年12月6日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "泰安“泰小智”边聊边办 新能源汽车充电桩报装 动动嘴就搞定 - 新浪网",
+      "title": "锐胜M8新能源值得买吗？17.58万起3个维度说清+FAQ - 新浪网",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "Gaza: Suspected meningitis cases quadru…",
+      "title": "‘We’re short of scale’: UN food agency…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "12:17",
-          "title": "泰安“泰小智”边聊边办 新能源汽车充电桩报装 动动嘴就搞定 - 新浪网",
-          "summary": "泰安“泰小智”边聊边办 新能源汽车充电桩报装 动动嘴就搞定 新浪网",
+          "time": "11:56",
+          "title": "锐胜M8新能源值得买吗？17.58万起3个维度说清+FAQ - 新浪网",
+          "summary": "锐胜M8新能源值得买吗？17.58万起3个维度说清+FAQ 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSOTVGbjE5azdwWjJJcnlSWlRuTDdkOVI0ejZCUmtNejVaejd0dGlCaVJiYVBvZXZTZ0V5MW5leEt4TFBEcW5IQUpZdkN4bVVqUThUY184RnRFZ2Y0QUtqdDNNMVpiU2RXR2dkVDBVQlA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURWdVTVJOUnN6Mi1tTG1tQVRPZDVrQkoyN0NFZHg5Ulp5NGx0b09SWTBxVWlmY1FhRzhtR0dBZXBfWTBjeVpEaUJkMGdYQmhEVTBRTzY0bHNua3Y1Zjlr?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "12:10",
-          "title": "美国史上最大的单笔工业投资：台积电美国第五座芯片厂动工 - Sohu",
-          "summary": "美国史上最大的单笔工业投资：台积电美国第五座芯片厂动工 Sohu",
+          "time": "11:56",
+          "title": "锐胜M8新能源值得买吗？17.58万起大型MPV的3个真相+FAQ - 新浪网",
+          "summary": "锐胜M8新能源值得买吗？17.58万起大型MPV的3个真相+FAQ 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ2dsejdqb3Jtalh2R19xN3NWZEtINHJxU1B0YUVERWp0Y0FYb3dKUENaOHQyUXBQMmY4cU9NcU9LZUw3N0w1YWJqOHlRUENpMG1zMlM1U0NZTEpNUG1VcXR2RnhVU1dfRE5WbkxYOF9JcEdKNk1hdU1SUzNJaFdnUlp4ZWhCUTJn?oc=5"
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBheWExWjU4ZmpjdnJOUGVjZTgzVFlsQ3JZWmtLVjFpdHJJRXQ4a2xJc0t0UmloRXZVZ0diMlFvblV3M2REdVUza2lWdk1ub3lsZDByWFRpNUVoVVFCaXBR?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "融资项目：中国工业AI与智能制造平台 - 新浪网",
+          "text": "【视频】稳居合资新能源榜单，实拍体验别克至境E7，为什么老司机愿意换它 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FLWRPNVBKQnRJZDF4ZmRaNFJHVUlNdW5Idy1uVVJOa0s1bF9xZTJGeFJOd3lkemtrUld4NjNMN1NZU0hRSkRmazA4MHJkTGlDa2phZ2cyXzl0QkJsNDZpYVI0d3huSWFrVXJDbmV4Z1VZTmxVdTZSSDNod0NralU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VUEtPb0lhTXc4MGlabERsUGVfdjJkakNRVmFGSzRIY21Xell2TGVCT2Vuc2NXM3Z0b1lqX1F0UnNyNTFwQTdqbTU3WEZ0WXB5LTVUMnhaRW42VTA?oc=5"
         },
         {
-          "text": "新能源、电气巨头竞逐AI算力供电市场，800V直流何时规模商用？ - 新浪网",
+          "text": "国家先进制造业集群，台州+2 - 潮新闻客户端",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83aWZtRVNlclJybENKN2kweTZEeGdISHF2WTRfN3ZFSHlQS1pUcllqWVhQNnFJVDBIZ1BrRUFydElaZURBYUxvN0dSV3pWSG5ZR1RiY3VMdW9rY184Q2FHanBCX1Jmdno2bmo0eGczdUxRZFVhMUtGWjZhRGdSdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05d3V0QXRtM3FKai1SaHpYUGMyVndUWTZmcFlncF9WTnVnZU5FNVVVSW1NUUE3TldlM0dpNGVZbXFoOC1XS3pZUVhwLVpaM0YzY1VVUk8zMDRvRF9Ib0F0elFtMFNUZi03ckY5UjdqOV9qT0E?oc=5"
         },
         {
-          "text": "中国新能源汽车海外三大市场博弈 - 新浪网",
+          "text": "菱智新能源配置怎么选？纯电460km和增程110km差在哪？3个维度说透+FAQ - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12MktGUkswMWszOFA5dzA3SGkyOERNNkRGMlhUU2tQQVB6dXpGM3dDS050VERFWDR5Qkh3cnJHZm1hYll2aDhFcFV4TXp1eEFmU0NpbC1uZEEwU1JpeG5kaWpQWUhSS0dTUVFxZzNBckxFQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXcTBJaFl1QUZTMzZra3lCcUdPaVc4TVZUNTFodDNBaWdZdXBUbUZrSzdKSVVtUHZTdmEtZ3hwLVBIU1VqSUpQd2EzZzdrZ2RhOEJBdFBmdkRRbDhLb0cw?oc=5"
         },
         {
-          "text": "新能源汽车快充设施大量上线，如何厘清权责盲区、实现闭环监管 - 京报网",
+          "text": "【视频】智驾好的新能源SUV推荐：10万级也有正经高阶智驾 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LYTJYUWR3cEV4X1Y0V1JNS0ZoeUg4VzFvOG0yQTVwSjZ5Vnk4RzFZNEtmZEZDLUoyWjhjMlNVem1Bdl9WMTRKcXJGOUVBNkg1d3BHYUhudElDN294RFZqb0pXVG1JOHpuQk1DMFgyZ3Fodw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbzdKRWowYnF5NkRaS2NudklDSVA2Nk41dW4xckNlQlUzVm5vTEVXM3pOdzJ4LWpFSldvZ2ZwVUFQbEhxU2xJbjlGNGt0aDl3bE1BSXFYM1J3WGM?oc=5"
         }
       ]
     },
@@ -123,23 +123,28 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
+          "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+          "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has…",
+          "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "20:00",
           "title": "Gaza: Suspected meningitis cases quadruple",
           "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "20:00",
-          "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-          "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in…",
-          "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
         }
       ],
       "briefs": [
+        {
+          "text": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
+        },
         {
           "text": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nanse…",
           "source": "United Nations News",
@@ -154,11 +159,6 @@ window.dailyBrief = {
           "text": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we d…",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168929"
-        },
-        {
-          "text": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian g…",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168928"
         }
       ]
     },
@@ -170,24 +170,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "17:00",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s…",
+          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "00:00",
           "title": "Expanding AI access for California’s public servants",
           "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "08:00",
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for m…",
-          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         }
       ],
       "briefs": [
+        {
+          "text": "Sierra completes 3 months of work in 2 days with Codex",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+        },
         {
           "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
           "source": "OpenAI",
@@ -202,11 +207,6 @@ window.dailyBrief = {
           "text": "Building for two complementary modes of AI work",
           "source": "MIT Technology Review AI",
           "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-        },
-        {
-          "text": "How we measure alignment",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/how-we-measure-alignment"
         }
       ]
     },
@@ -267,23 +267,28 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
+          "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+          "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has…",
+          "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "20:00",
           "title": "Gaza: Suspected meningitis cases quadruple",
           "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "20:00",
-          "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-          "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in…",
-          "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
         }
       ],
       "briefs": [
+        {
+          "text": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
+        },
         {
           "text": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nanse…",
           "source": "UN News",
@@ -298,11 +303,6 @@ window.dailyBrief = {
           "text": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we d…",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168929"
-        },
-        {
-          "text": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian g…",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168928"
         }
       ]
     },
@@ -314,24 +314,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "00:45",
-          "title": "多店关闭引关注，鲍师傅相关负责人：公司战略性运营调整；全国首家甄选店2024年6月20日在广州开业，已暂停营业超一年 - Sohu",
-          "summary": "多店关闭引关注，鲍师傅相关负责人：公司战略性运营调整；全国首家甄选店2024年6月20日在广州开业，已暂停营业超一年 Sohu",
+          "time": "04:02",
+          "title": "超讯科技（603322.SH）新增一起对外投资，被投资公司为上海枢光芯联企业管理合伙企业（有限合伙） - 证券之星",
+          "summary": "超讯科技（603322.SH）新增一起对外投资，被投资公司为上海枢光芯联企业管理合伙企业（有限合伙） 证券之星",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaN0NGUVNkVVNiSEh3U2MwdmZ3VUtsX3FmbWtNbmMyNlhOM1JHczZoX3BpVHNRVVBrZERoaTJhNDg2SVdyT0tLRVZnQmhQWGxTaHhLaFdqU3FBQkJ5TTAwX3YwSGw?oc=5"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "21:59",
+          "title": "第四届中国研究生企业管理创新大赛总决赛在北外开幕 - 北外新闻网",
+          "summary": "第四届中国研究生企业管理创新大赛总决赛在北外开幕 北外新闻网",
+          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tZFNPc2x5ZmlfaU11QVdiQjJwb0FLeE5selVBeGpFRno4ZlI0cGZZYXRIalhHZXNpNFpFUUNpNGdydkoxWU5IdUV0WTRrZ0NvVFE?oc=5"
+        }
+      ],
+      "briefs": [
+        {
+          "text": "多店关闭引关注，鲍师傅相关负责人：公司战略性运营调整；全国首家甄选店2024年6月20日在广州开业，已暂停营业超一年 - Sohu",
           "source": "Google News 商业分析",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYzlEaThoZUkxbWdzanphNVV5Mnl0QkszQ25LUEVrcVFVRVJiUG15ajJEdEhlS1llQkRFRzlqUEp6RUx2SWN3aEFiTlZBbi1DRDYyei1TUE40eC10WXhQZmhuZUZOS1h3RG1SdG5yTmNhVTk4OWpQejY3TFFSci1OT0ROM0tTSmdL?oc=5"
         },
         {
-          "priority": "重点看点 02",
-          "time": "18:30",
-          "title": "振华风光：公司管理层勤勉尽责，聚焦主业，持续加大研发投入，推进降本增效与新品拓展，努力改善经营 - 证券之星",
-          "summary": "振华风光：公司管理层勤勉尽责，聚焦主业，持续加大研发投入，推进降本增效与新品拓展，努力改善经营 证券之星",
-          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "text": "振华风光：公司管理层勤勉尽责，聚焦主业，持续加大研发投入，推进降本增效与新品拓展，努力改善经营 - 证券之星",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xQ1lHbVVhNWZVVDBRWHlERjlncThRTEZ0OHRfYnFVM2NpZDE1ZzdBX1p5amFTbmgydXp1S3diN2hrNHFRN19KQWpBdXlUdFVmMW1iRmEtYVY2QUVscFZwcS13?oc=5"
-        }
-      ],
-      "briefs": [
+        },
         {
           "text": "明星电力(600101):四川明星电力股份有限公司子公司管理制度（2026年修订） - 中财网",
           "source": "Google News 企业管理",
@@ -341,16 +351,6 @@ window.dailyBrief = {
           "text": "福建高速：公司利润分配方案结合行业发展、公司战略、资本开支和运营情况等因素综合考虑_公司新闻 - 证券之星",
           "source": "Google News 商业分析",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsQW1BSkNoVTl4VmxPU3pJQlRIM0gxRHBjaDNuNXNLRHR5UGtMMXgtMWlIMWc0X1AxbmJyOU04VVpBeTlvN3NrVWpNTFJZRDU5cWZoSHZyc3dIOEZtbnpHS1J3?oc=5"
-        },
-        {
-          "text": "Zhang AI 研究发现企业战略与投入存在落差 - remio",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMXh6c2FpR3VkUG5VSDJaRk56Q3ZiWEtjUWNpMVYxOEFRUkNzZGFTbmJuWWpHLThFdDViejJQUUEwN2hoQW1VQjdIb2pmcXUzZ01yemZVWmVsZ0hIUnV0YWdpQnVUNTFOXzloUEkzMDZOTTdRRWdJSGh3SDZOb0NaR1Ewcmc?oc=5"
-        },
-        {
-          "text": "涪陵榨菜：公司管理层始终致力于稳健经营、提升核心竞争力_公司新闻 - 证券之星",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfS1FtTzYzWUowdjhMdjNzOWNzQkc1dVVsVTdnVDdPYXBPYXZOcVRGMzJxX1N5ak9mY2hzaXFuMmxuQll5eVFJUHNONUs2ZmZUR1B1VF9FczhZOVdGTGRURg?oc=5"
         }
       ]
     }
