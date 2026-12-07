@@ -1,19 +1,19 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月6日",
+  "publishDate": "2026年12月7日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "锐胜M8新能源值得买吗？17.58万起3个维度说清+FAQ - 新浪网",
+      "title": "关于《大兴区关于支持数字经济产业发展的若干措施（征求意见稿）》公开征求意见的公…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "Light reveals the invisible flaws in ne…",
+      "title": "MIT scientists reveal the hidden death…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
       "topic": "国际局势",
-      "title": "‘We’re short of scale’: UN food agency…",
+      "title": "Deadly fighting derails Ebola response…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:56",
-          "title": "锐胜M8新能源值得买吗？17.58万起3个维度说清+FAQ - 新浪网",
-          "summary": "锐胜M8新能源值得买吗？17.58万起3个维度说清+FAQ 新浪网",
+          "time": "11:55",
+          "title": "关于《大兴区关于支持数字经济产业发展的若干措施（征求意见稿）》公开征求意见的公告_区级征集信息_首都之窗 - 北京市人民政府门户网站",
+          "summary": "关于《大兴区关于支持数字经济产业发展的若干措施（征求意见稿）》公开征求意见的公告_区级征集信息_首都之窗 北京市人民政府门户网站",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURWdVTVJOUnN6Mi1tTG1tQVRPZDVrQkoyN0NFZHg5Ulp5NGx0b09SWTBxVWlmY1FhRzhtR0dBZXBfWTBjeVpEaUJkMGdYQmhEVTBRTzY0bHNua3Y1Zjlr?oc=5"
+          "source": "Google News 工业投资",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTc4dzQ4aUtFeWlhZnh5cFgyMXdQSVN6S1dkbVRCN0YyN1RHZFlVbTRONnlnUUY2LVpNRXpUT3dPem9mSkFWY3hpVGdUa2xZcUM5ZUl5WUtuZnh1bVN6TGpmRVkwdm04dVp4SDUxVEY0TGZwSkE2TURxeDZzZ0JGYUxBN00?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:56",
-          "title": "锐胜M8新能源值得买吗？17.58万起大型MPV的3个真相+FAQ - 新浪网",
-          "summary": "锐胜M8新能源值得买吗？17.58万起大型MPV的3个真相+FAQ 新浪网",
+          "time": "11:53",
+          "title": "北交所午评：北证50下跌2.66%，化学原料和化学制品制造业上涨家数居首 - 东方财富网",
+          "summary": "北交所午评：北证50下跌2.66%，化学原料和化学制品制造业上涨家数居首 东方财富网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBheWExWjU4ZmpjdnJOUGVjZTgzVFlsQ3JZWmtLVjFpdHJJRXQ4a2xJc0t0UmloRXZVZ0diMlFvblV3M2REdVUza2lWdk1ub3lsZDByWFRpNUVoVVFCaXBR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSUEtcDZYVXpfcTREalNnVkNCazdUTndKbVRjU1Iza2tPZmwxV05HNXBLYnBCUlpCUFJhOU5JeFhfTm5VQS1nbktmYlo2ai1rSFJ0NE5EZnJnMFlHVU41Y3otaVdZQQ?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】稳居合资新能源榜单，实拍体验别克至境E7，为什么老司机愿意换它 - 汽车之家",
+          "text": "LG新能源遭网攻 全球工厂暂停生产 - KLSE Screener",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VUEtPb0lhTXc4MGlabERsUGVfdjJkakNRVmFGSzRIY21Xell2TGVCT2Vuc2NXM3Z0b1lqX1F0UnNyNTFwQTdqbTU3WEZ0WXB5LTVUMnhaRW42VTA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbmFqWW8yS0ZDWk0zOGFrLW1HRlB3bEJBcVVMcXJEdDdLXzZJQTYzakIyUmZKRGRsRS02NGswTG16MDRlM19MMDZXblphMFE5QkM0NS1wWmlfVGduZ2RocEFPUzZiNEFWZk50d2ltVElrTGE0NW9LelU1aG53QlFKdGx2Q0kyaE5YOXdDSGF2NnR0al9DNl9QeTlzR1FRR2Q3YWNCUmc4UE0zVUpMUjFEdjFBLXpRZV9lb1JjSTdqRTZvTmFWVkNGN1hZaGxOdXQydjVSQW1KVFZIdXJlQjFIR0d6c281ZlhNX1ZsaWpDUER0MGVkV2RFb3JiU1VaZUpFVk9FRkNhRjJGaEE?oc=5"
         },
         {
-          "text": "国家先进制造业集群，台州+2 - 潮新闻客户端",
+          "text": "2026装备制造业先进技术展览会在苏州圆满落幕 - 中华网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05d3V0QXRtM3FKai1SaHpYUGMyVndUWTZmcFlncF9WTnVnZU5FNVVVSW1NUUE3TldlM0dpNGVZbXFoOC1XS3pZUVhwLVpaM0YzY1VVUk8zMDRvRF9Ib0F0elFtMFNUZi03ckY5UjdqOV9qT0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2T0ladVc5ZVBBZ1dHVFlVTjlxbHVWenN2MEZFdVpjR05vTUNGRk9weDdzeVVFLS1ZUFk5cVVWT2pBSWZUMUlxejNydU82b0RfUGdDcTFGZ2RiZ0RZVWROOWJzOHJEdTZROUN3?oc=5"
         },
         {
-          "text": "菱智新能源配置怎么选？纯电460km和增程110km差在哪？3个维度说透+FAQ - 新浪网",
+          "text": "我国新增16个国家先进制造业集群 重点产业链实现全域贯通 - Sohu",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXcTBJaFl1QUZTMzZra3lCcUdPaVc4TVZUNTFodDNBaWdZdXBUbUZrSzdKSVVtUHZTdmEtZ3hwLVBIU1VqSUpQd2EzZzdrZ2RhOEJBdFBmdkRRbDhLb0cw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEFkMzdBVlRBUkRQeUNGbVhRTE1vQVhaeDluRU9FRTBacnR5THh5T3hfNDZ6VXpCcFZjbjM0b3V3M2ZYOHUtRUFjV1YzWVRzUDdQY1Exd3M1dVM0bjRRWHcwWENMbERMUS1DOXBWcTBwVWhienh3Z2ZXYjNWbkJ0bklVeWsyUEU1cEptUw?oc=5"
         },
         {
-          "text": "【视频】智驾好的新能源SUV推荐：10万级也有正经高阶智驾 - 汽车之家",
+          "text": "10万级新能源家轿怎么选？推荐三款热门插混车型 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbzdKRWowYnF5NkRaS2NudklDSVA2Nk41dW4xckNlQlUzVm5vTEVXM3pOdzJ4LWpFSldvZ2ZwVUFQbEhxU2xJbjlGNGt0aDl3bE1BSXFYM1J3WGM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zVW1QTGtlMU1CUTJvS2tpYVExQkI4QVFJVnR3WFRTSnhDN0JQTm1uZFgyeTZiSllfQVJjMTh2QkRTd1ZCZEFmengtV0NNVXJNYzJ6elR3aE54YzQ?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "06:38",
+          "title": "MIT scientists reveal the hidden death toll of America’s data centers",
+          "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 prema…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "07:20",
           "title": "Light reveals the invisible flaws in next-generation semiconductors",
           "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patte…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "20:25",
-          "title": "AI reveals why deadly brain cancer may be so difficult to stop",
-          "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "AI reveals why deadly brain cancer may be so difficult to stop",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm"
+        },
         {
           "text": "Yale scientists develop brain-computer interface that lets you play video games…",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "Princeton scientists build a computer with living brain cells that could transf…",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
-        },
-        {
-          "text": "Scientists uncover hidden fingerprints of light that could unlock future quantu…",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-          "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has…",
+          "title": "Deadly fighting derails Ebola response in DR Congo",
+          "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the ea…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Gaza: Suspected meningitis cases quadruple",
-          "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World…",
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940"
         }
       ],
       "briefs": [
         {
-          "text": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+          "text": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine,…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
         },
         {
-          "text": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nanse…",
+          "text": "‘Paralysed’ Security Council stalls UN chief election",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168931"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937"
         },
         {
-          "text": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+          "text": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 milli…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
         },
         {
-          "text": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we d…",
+          "text": "Gaza: Suspected meningitis cases quadruple",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168929"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-          "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has…",
+          "title": "Deadly fighting derails Ebola response in DR Congo",
+          "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the ea…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Gaza: Suspected meningitis cases quadruple",
-          "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World…",
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940"
         }
       ],
       "briefs": [
         {
-          "text": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+          "text": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine,…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
         },
         {
-          "text": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nanse…",
+          "text": "‘Paralysed’ Security Council stalls UN chief election",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168931"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937"
         },
         {
-          "text": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+          "text": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 milli…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
         },
         {
-          "text": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we d…",
+          "text": "Gaza: Suspected meningitis cases quadruple",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168929"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "04:02",
-          "title": "超讯科技（603322.SH）新增一起对外投资，被投资公司为上海枢光芯联企业管理合伙企业（有限合伙） - 证券之星",
-          "summary": "超讯科技（603322.SH）新增一起对外投资，被投资公司为上海枢光芯联企业管理合伙企业（有限合伙） 证券之星",
+          "time": "11:39",
+          "title": "王健林好友接手万达旗下两家公司 - Sohu",
+          "summary": "王健林好友接手万达旗下两家公司 Sohu",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaN0NGUVNkVVNiSEh3U2MwdmZ3VUtsX3FmbWtNbmMyNlhOM1JHczZoX3BpVHNRVVBrZERoaTJhNDg2SVdyT0tLRVZnQmhQWGxTaHhLaFdqU3FBQkJ5TTAwX3YwSGw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHZJQ2Nsdk9Scy03QllUeXFlV3o2eVA4YmNYZHVjWk84aDZQalpLdGJNTVNUNjRxVE5ucHJVWkpJd3VSbkVOQ1doR1MyWEhXanFnN0xhcU9pamRoQWRRM3JZTVVuVTVfWHN0S01pNWplM09yeGJWUkhPYzVhVnNCWTNabThsbDlIUEhVbg?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "21:59",
-          "title": "第四届中国研究生企业管理创新大赛总决赛在北外开幕 - 北外新闻网",
-          "summary": "第四届中国研究生企业管理创新大赛总决赛在北外开幕 北外新闻网",
+          "time": "11:15",
+          "title": "林冠英建议委会计公司管理SPM，赔学生200元 - Malaysiakini",
+          "summary": "林冠英建议委会计公司管理SPM，赔学生200元 Malaysiakini",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tZFNPc2x5ZmlfaU11QVdiQjJwb0FLeE5selVBeGpFRno4ZlI0cGZZYXRIalhHZXNpNFpFUUNpNGdydkoxWU5IdUV0WTRrZ0NvVFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMFlDcFY5czJza2NDWUd2TG5EZ1hRb1M3WGE5UjFQeFNHbF9QazB4cUFxOUF0M0JORXZmMmhCQnZUR0pvZkY4SWlfbURiczB5WU95cFhibjNfdG1GVzlyYW1VZXpMSUd1RkZKRHgwT0tUN1lJOHl3aVpXdm1CYnFMaGc4aWNxTTUyV3BQSDJpdGdHQjdGMHdZbmdIQWsyMVJ6OFlKSWY1NVdGeDAtWjRWeExwdXNVdmpoUzlwdzFHN0ZEQTcxQU9IVVdMUTFiLVh1SWNRd0JtQm1fc244WU02Y3ZURVNKbVJMZ05vVG9IVkh1QzFuTUNmX293REdQcWdtV05odm9EME1vVVkxTTlESVlRbExSUllOb1Rn?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "多店关闭引关注，鲍师傅相关负责人：公司战略性运营调整；全国首家甄选店2024年6月20日在广州开业，已暂停营业超一年 - Sohu",
+          "text": "上海报业集团密集推进与各区县部门企业战略合作 - https://guan.media/",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYzlEaThoZUkxbWdzanphNVV5Mnl0QkszQ25LUEVrcVFVRVJiUG15ajJEdEhlS1llQkRFRzlqUEp6RUx2SWN3aEFiTlZBbi1DRDYyei1TUE40eC10WXhQZmhuZUZOS1h3RG1SdG5yTmNhVTk4OWpQejY3TFFSci1OT0ROM0tTSmdL?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wZHRvajZqR1VrOUk5eFVuR0lVUzlfa2Vkb2NGbU5yaGF1REFrc2VBbUpsY05ObzFXN0xIWld3VkJvSkNlVkkybVpDcjE4X1ZBQk9v?oc=5"
         },
         {
-          "text": "振华风光：公司管理层勤勉尽责，聚焦主业，持续加大研发投入，推进降本增效与新品拓展，努力改善经营 - 证券之星",
+          "text": "[收购]宇邦新材(301266):苏州德翎企业管理咨询有限公司关于要约收购提示性公告期满90日的说明 - 中财网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xQ1lHbVVhNWZVVDBRWHlERjlncThRTEZ0OHRfYnFVM2NpZDE1ZzdBX1p5amFTbmgydXp1S3diN2hrNHFRN19KQWpBdXlUdFVmMW1iRmEtYVY2QUVscFZwcS13?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBES2RfSXpNeU1RQnpxbEpWT0RYRnBzR0dFc0dlY2Z6RVdZcjM0WUM3NWVlUVFMLVdMZW5zMnh4elZWRDVmLUhlS2hNSWl6SHN3WHd0R1VR?oc=5"
         },
         {
-          "text": "明星电力(600101):四川明星电力股份有限公司子公司管理制度（2026年修订） - 中财网",
+          "text": "超讯科技（603322.SH）新增一起对外投资，被投资公司为上海枢光芯联企业管理合伙企业（有限合伙） - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83UXFNMURfd0xJYl8xMlBFV2xRT1hNVDg4clpJSkc4WWZtTFdvZkt1SC1fbzdiTGRTWXFJNlhmR3FLT1BBSzZzZzNnYWpjUDRxZU91N0R3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaN0NGUVNkVVNiSEh3U2MwdmZ3VUtsX3FmbWtNbmMyNlhOM1JHczZoX3BpVHNRVVBrZERoaTJhNDg2SVdyT0tLRVZnQmhQWGxTaHhLaFdqU3FBQkJ5TTAwX3YwSGw?oc=5"
         },
         {
-          "text": "福建高速：公司利润分配方案结合行业发展、公司战略、资本开支和运营情况等因素综合考虑_公司新闻 - 证券之星",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsQW1BSkNoVTl4VmxPU3pJQlRIM0gxRHBjaDNuNXNLRHR5UGtMMXgtMWlIMWc0X1AxbmJyOU04VVpBeTlvN3NrVWpNTFJZRDU5cWZoSHZyc3dIOEZtbnpHS1J3?oc=5"
+          "text": "第四届中国研究生企业管理创新大赛总决赛在北外开幕 - 北外新闻网",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tZFNPc2x5ZmlfaU11QVdiQjJwb0FLeE5selVBeGpFRno4ZlI0cGZZYXRIalhHZXNpNFpFUUNpNGdydkoxWU5IdUV0WTRrZ0NvVFE?oc=5"
         }
       ]
     }
