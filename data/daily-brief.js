@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月7日",
+  "publishDate": "2026年12月8日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "关于《大兴区关于支持数字经济产业发展的若干措施（征求意见稿）》公开征求意见的公…",
+      "title": "上汽大通以共创生态探索新能源商用车破局之路 - 新华网客户端",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "Deadly fighting derails Ebola response…",
+      "title": "World News in Brief: Heavy rains in Gaz…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:55",
-          "title": "关于《大兴区关于支持数字经济产业发展的若干措施（征求意见稿）》公开征求意见的公告_区级征集信息_首都之窗 - 北京市人民政府门户网站",
-          "summary": "关于《大兴区关于支持数字经济产业发展的若干措施（征求意见稿）》公开征求意见的公告_区级征集信息_首都之窗 北京市人民政府门户网站",
+          "time": "16:05",
+          "title": "上汽大通以共创生态探索新能源商用车破局之路 - 新华网客户端",
+          "summary": "上汽大通以共创生态探索新能源商用车破局之路 新华网客户端",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTc4dzQ4aUtFeWlhZnh5cFgyMXdQSVN6S1dkbVRCN0YyN1RHZFlVbTRONnlnUUY2LVpNRXpUT3dPem9mSkFWY3hpVGdUa2xZcUM5ZUl5WUtuZnh1bVN6TGpmRVkwdm04dVp4SDUxVEY0TGZwSkE2TURxeDZzZ0JGYUxBN00?oc=5"
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2FXVWdzOU1wX3pEb2E5QkwwemEtS0k2UWdEaDg2MERUdUE3QWJkN3VxU3l1TkFiZ000a3g5dGJkaGxYeHJQSFlvLTV1dW9GdVpOeXpqdWVOLUZXbHlqMmNWZFZlNm01SWJPM3VUMV92empYZFJrYmJEYTZQa0JKSm1YY3l2a0t0ZlpCOGhFMVNLeERqNjNXZ2hn?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:53",
-          "title": "北交所午评：北证50下跌2.66%，化学原料和化学制品制造业上涨家数居首 - 东方财富网",
-          "summary": "北交所午评：北证50下跌2.66%，化学原料和化学制品制造业上涨家数居首 东方财富网",
+          "time": "16:01",
+          "title": "可载10人！新能源载人飞行器亮相航展：混动版最大航程达1500公里 - 驱动之家",
+          "summary": "可载10人！新能源载人飞行器亮相航展：混动版最大航程达1500公里 驱动之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSUEtcDZYVXpfcTREalNnVkNCazdUTndKbVRjU1Iza2tPZmwxV05HNXBLYnBCUlpCUFJhOU5JeFhfTm5VQS1nbktmYlo2ai1rSFJ0NE5EZnJnMFlHVU41Y3otaVdZQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01cDVuS2gycXdxU0I4MGhyNFVmdFNxa1BiX2VhbUU5UzRHNHkydEo0M2lXMF95UXRYWXhYRndjMjM4OHppdmx5dV9CZk9jN3A0STlPN1BabWQ?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "LG新能源遭网攻 全球工厂暂停生产 - KLSE Screener",
+          "text": "【视频】MG宣布不再生产燃油车，All in新能源 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbmFqWW8yS0ZDWk0zOGFrLW1HRlB3bEJBcVVMcXJEdDdLXzZJQTYzakIyUmZKRGRsRS02NGswTG16MDRlM19MMDZXblphMFE5QkM0NS1wWmlfVGduZ2RocEFPUzZiNEFWZk50d2ltVElrTGE0NW9LelU1aG53QlFKdGx2Q0kyaE5YOXdDSGF2NnR0al9DNl9QeTlzR1FRR2Q3YWNCUmc4UE0zVUpMUjFEdjFBLXpRZV9lb1JjSTdqRTZvTmFWVkNGN1hZaGxOdXQydjVSQW1KVFZIdXJlQjFIR0d6c281ZlhNX1ZsaWpDUER0MGVkV2RFb3JiU1VaZUpFVk9FRkNhRjJGaEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSQXZfM08yUjJ6cVFUOHpibWpGbHdhZHk2T29EZEtWa1F0eVF6R1l3ZnBoTGV3emN5VExRTlZaMDh2akx6ZHZpOVZCeUJjVUE1cXQ3OGl4RThzbkk?oc=5"
         },
         {
-          "text": "2026装备制造业先进技术展览会在苏州圆满落幕 - 中华网",
+          "text": "【视频】MG宣布不再生产燃油车，All in新能源 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2T0ladVc5ZVBBZ1dHVFlVTjlxbHVWenN2MEZFdVpjR05vTUNGRk9weDdzeVVFLS1ZUFk5cVVWT2pBSWZUMUlxejNydU82b0RfUGdDcTFGZ2RiZ0RZVWROOWJzOHJEdTZROUN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YbG02YV9rUUxRVHpPVl95TGlXMjZUalZPRzFPTXZTZ1Z6ZW5LOEFJY3dLeDlpR0hKRWRSNkt2Q1RybVJYZXJhQjI3MlBfdGh3b0pZUTcydWdJS3B5WG9Wc3pPMWpVMTN0bFRZ?oc=5"
         },
         {
-          "text": "我国新增16个国家先进制造业集群 重点产业链实现全域贯通 - Sohu",
+          "text": "崔东树：明年乘用车市场有望实现2%左右增长，新能源渗透率或达七成 - ThePaper.cn",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEFkMzdBVlRBUkRQeUNGbVhRTE1vQVhaeDluRU9FRTBacnR5THh5T3hfNDZ6VXpCcFZjbjM0b3V3M2ZYOHUtRUFjV1YzWVRzUDdQY1Exd3M1dVM0bjRRWHcwWENMbERMUS1DOXBWcTBwVWhienh3Z2ZXYjNWbkJ0bklVeWsyUEU1cEptUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vUTFDdmRGQjFsMzYyR0d0cktxcUdKSFFOVld4Zjg2VlVBTC1kUWJVZXlnTUl1LVpuZVNIWVV5anZTV2NIWmJKUElhRUduY1ZLczRoSGpvV3U1Tm9vN3pIcA?oc=5"
         },
         {
-          "text": "10万级新能源家轿怎么选？推荐三款热门插混车型 - 汽车之家",
+          "text": "青海15年累计新能源发电量突破4000亿千瓦时 - 中国新闻网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zVW1QTGtlMU1CUTJvS2tpYVExQkI4QVFJVnR3WFRTSnhDN0JQTm1uZFgyeTZiSllfQVJjMTh2QkRTd1ZCZEFmengtV0NNVXJNYzJ6elR3aE54YzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGb3l1bzBvZGF2dWxtV3pNN2Q2SmtCam0wQnlSaXJxZjZEUzZmLTBNT2ptQ0VjYkVrMHFHX0tkRGhWUm5Ic3FrTnE2clJscGdfOGRFUEkwdllhQ2pSbVgyNlFtbE1xRy03?oc=5"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Deadly fighting derails Ebola response in DR Congo",
-          "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the ea…",
+          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+          "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displac…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
-          "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October…",
+          "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+          "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying T…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949"
         }
       ],
       "briefs": [
         {
-          "text": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine,…",
+          "text": "General Assembly reaffirms support for UNRWA and warns against dismantling agen…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
         },
         {
-          "text": "‘Paralysed’ Security Council stalls UN chief election",
+          "text": "Live: Myanmar crisis in the spotlight",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
         },
         {
-          "text": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 milli…",
+          "text": "Lebanon: Two years after conflict, return is not recovery for displaced families",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946"
         },
         {
-          "text": "Gaza: Suspected meningitis cases quadruple",
+          "text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renew…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945"
         }
       ]
     },
@@ -170,24 +170,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "17:00",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s…",
+          "time": "02:28",
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in you…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "19:21",
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than h…",
+          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        }
+      ],
+      "briefs": [
+        {
+          "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
           "source": "OpenAI",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         },
         {
-          "priority": "重点看点 02",
-          "time": "00:00",
-          "title": "Expanding AI access for California’s public servants",
-          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user…",
-          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
+          "text": "Expanding AI access for California’s public servants",
           "source": "OpenAI",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ],
-      "briefs": [
+        },
         {
           "text": "Sierra completes 3 months of work in 2 days with Codex",
           "source": "OpenAI",
@@ -197,16 +207,6 @@ window.dailyBrief = {
           "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
           "source": "OpenAI",
           "url": "https://openai.com/business/customer-stories/intuit"
-        },
-        {
-          "text": "Rethinking governance for AI at scale",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-        },
-        {
-          "text": "Building for two complementary modes of AI work",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
         }
       ]
     },
@@ -218,24 +218,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "02:00",
-          "title": "The Future of Transistor Wires Is the Topological Conductor",
-          "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip compon…",
+          "time": "16:01",
+          "title": "Speculative Decoding In AI Chips",
+          "summary": "Maximizing throughput and efficiency in AI ICs. The post Speculative Decoding In AI Chips appeared first on S…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
-          "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/speculative-decoding-in-ai-chips/"
         },
         {
           "priority": "重点看点 02",
           "time": "16:01",
-          "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-          "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verify…",
+          "title": "What Happened To High-Level Synthesis?",
+          "summary": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/"
+          "url": "https://semiengineering.com/what-happened-to-high-level-synthesis/"
         }
       ],
       "briefs": [
+        {
+          "text": "The Future of Transistor Wires Is the Topological Conductor",
+          "source": "IEEE Spectrum Semiconductors",
+          "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
+        },
+        {
+          "text": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory S…",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/"
+        },
         {
           "text": "Chip Industry Week In Review",
           "source": "Semiconductor Engineering",
@@ -245,16 +255,6 @@ window.dailyBrief = {
           "text": "Designing Automotive SoCs For The AI-Defined Vehicle",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/"
-        },
-        {
-          "text": "Securing Ethernet All The Way To The Automotive Edge",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/"
-        },
-        {
-          "text": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Deadly fighting derails Ebola response in DR Congo",
-          "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the ea…",
+          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+          "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displac…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
-          "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October…",
+          "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+          "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying T…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949"
         }
       ],
       "briefs": [
         {
-          "text": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine,…",
+          "text": "General Assembly reaffirms support for UNRWA and warns against dismantling agen…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
         },
         {
-          "text": "‘Paralysed’ Security Council stalls UN chief election",
+          "text": "Live: Myanmar crisis in the spotlight",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
         },
         {
-          "text": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 milli…",
+          "text": "Lebanon: Two years after conflict, return is not recovery for displaced families",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946"
         },
         {
-          "text": "Gaza: Suspected meningitis cases quadruple",
+          "text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renew…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:39",
-          "title": "王健林好友接手万达旗下两家公司 - Sohu",
-          "summary": "王健林好友接手万达旗下两家公司 Sohu",
+          "time": "15:14",
+          "title": "创始人张俊杰退出霸王茶姬旗下四川公司 - SmartHey",
+          "summary": "创始人张俊杰退出霸王茶姬旗下四川公司 SmartHey",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHZJQ2Nsdk9Scy03QllUeXFlV3o2eVA4YmNYZHVjWk84aDZQalpLdGJNTVNUNjRxVE5ucHJVWkpJd3VSbkVOQ1doR1MyWEhXanFnN0xhcU9pamRoQWRRM3JZTVVuVTVfWHN0S01pNWplM09yeGJWUkhPYzVhVnNCWTNabThsbDlIUEhVbg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zdzhNM2w5VmIwOXBEc1NmSmlURER6OWNSZzhxT1hSd215WFJJQms3dUZRRG5abEtkeUlSdWZ0QWxlZlhDRFNjMUxZcHROM1NHa1I4d002UGNVSzJpWlE?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:15",
-          "title": "林冠英建议委会计公司管理SPM，赔学生200元 - Malaysiakini",
-          "summary": "林冠英建议委会计公司管理SPM，赔学生200元 Malaysiakini",
+          "time": "05:30",
+          "title": "“再保险市场竞争加剧”……将如何影响财险公司战略？ - 아시아경제",
+          "summary": "“再保险市场竞争加剧”……将如何影响财险公司战略？ 아시아경제",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMFlDcFY5czJza2NDWUd2TG5EZ1hRb1M3WGE5UjFQeFNHbF9QazB4cUFxOUF0M0JORXZmMmhCQnZUR0pvZkY4SWlfbURiczB5WU95cFhibjNfdG1GVzlyYW1VZXpMSUd1RkZKRHgwT0tUN1lJOHl3aVpXdm1CYnFMaGc4aWNxTTUyV3BQSDJpdGdHQjdGMHdZbmdIQWsyMVJ6OFlKSWY1NVdGeDAtWjRWeExwdXNVdmpoUzlwdzFHN0ZEQTcxQU9IVVdMUTFiLVh1SWNRd0JtQm1fc244WU02Y3ZURVNKbVJMZ05vVG9IVkh1QzFuTUNmX293REdQcWdtV05odm9EME1vVVkxTTlESVlRbExSUllOb1Rn?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wSFNQVG9zTGxmMzBPb0tjVEd3Rkt5UzIwVDNYbnVyZDdwNWg0bmYxczlNNFBKM0xSN1R1UzlGVGkzM3BpWTRRRjVadmNvbW96U2lySkNsUXBFUVVxTFNSR0RnX3o?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "上海报业集团密集推进与各区县部门企业战略合作 - https://guan.media/",
+          "text": "ST华幸（600340.SH）新增一起对外投资，被投资公司为固安奥博林企业管理咨询有限公司_公司新闻 - 证券之星",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YWThEZXNMdlFSMHI1c19sRnNGUjR2X01WYjF2aDY0Skp2N1RjXzJJckd6N0hhQURVbHJtTHFfcmRiQTg2NG1oWDZuLWZTbnJnTTNJc2tXdHJuQTFiaS1SWmhCQ0M?oc=5"
+        },
+        {
+          "text": "智能工厂迈向自主制造 用AI提升产线与供应链韧性 - DIGITIMES",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wZHRvajZqR1VrOUk5eFVuR0lVUzlfa2Vkb2NGbU5yaGF1REFrc2VBbUpsY05ObzFXN0xIWld3VkJvSkNlVkkybVpDcjE4X1ZBQk9v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnNMMURVZm5NT2hGT09KaWpDak9aamgxRDVWMlNJOVJZSWdlNzhWMVVKSmhpOFRBaWNNNVBZb1BFSzFUVVFlczhjQkNOaE05TUVQakFmcTFoZlF0X0JCUmJMRlZGZkQ4SzQ5ZDZaVktZa2dScEZ2Z1o4U2dDaEF1d3dMU0w2MkxGSnB3ZnRuUXpnalI5RU5qVV9pb3JpZw?oc=5"
         },
         {
-          "text": "[收购]宇邦新材(301266):苏州德翎企业管理咨询有限公司关于要约收购提示性公告期满90日的说明 - 中财网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBES2RfSXpNeU1RQnpxbEpWT0RYRnBzR0dFc0dlY2Z6RVdZcjM0WUM3NWVlUVFMLVdMZW5zMnh4elZWRDVmLUhlS2hNSWl6SHN3WHd0R1VR?oc=5"
+          "text": "君合合伙人白洪娟、胡楠分别入选The Litigation劳动与雇佣及企业战略诉讼两大榜单 - 君合",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mcUZOSlpGUWZ3dV9pc2hhNUZWRGtnaDg5M2tSa21pR1c3WE1KcndoU1l2UC02a2tGVnVvVlQyM3RMeFBzQkJhQTA4V0J2WFh0S1M1QU5GSGttZHdkb3hnR05yUnJyQkU?oc=5"
         },
         {
-          "text": "超讯科技（603322.SH）新增一起对外投资，被投资公司为上海枢光芯联企业管理合伙企业（有限合伙） - 证券之星",
+          "text": "亚洲企业管理者必读：2026年国际EMBA招生推荐榜单与择校指南！ - 中华网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaN0NGUVNkVVNiSEh3U2MwdmZ3VUtsX3FmbWtNbmMyNlhOM1JHczZoX3BpVHNRVVBrZERoaTJhNDg2SVdyT0tLRVZnQmhQWGxTaHhLaFdqU3FBQkJ5TTAwX3YwSGw?oc=5"
-        },
-        {
-          "text": "第四届中国研究生企业管理创新大赛总决赛在北外开幕 - 北外新闻网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tZFNPc2x5ZmlfaU11QVdiQjJwb0FLeE5selVBeGpFRno4ZlI0cGZZYXRIalhHZXNpNFpFUUNpNGdydkoxWU5IdUV0WTRrZ0NvVFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MRkJKMVV0dTh3UEpNWW5aWW5qVGpVRWljMGFvZkpWSnlFSVM2WllwNDUzOTFNaHIyMnotajVWME5Mb1Q1UF8xaTJXZkJqVHc1M2hEV3VkdXpTcy11S1l4VzFCUFJsMjdxa3EydDhn?oc=5"
         }
       ]
     }
