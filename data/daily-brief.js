@@ -1,19 +1,19 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月8日",
+  "publishDate": "2026年12月9日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "上汽大通以共创生态探索新能源商用车破局之路 - 新华网客户端",
+      "title": "年轻人买新能源SUV，问界新M7和宝马iX3怎么选？ - 汽车之家",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "MIT scientists reveal the hidden death…",
+      "title": "AI reveals a hidden weakness in the dea…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
       "topic": "国际局势",
-      "title": "World News in Brief: Heavy rains in Gaz…",
+      "title": "Somalia: Children’s lives on the line a…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "16:05",
-          "title": "上汽大通以共创生态探索新能源商用车破局之路 - 新华网客户端",
-          "summary": "上汽大通以共创生态探索新能源商用车破局之路 新华网客户端",
+          "time": "15:30",
+          "title": "年轻人买新能源SUV，问界新M7和宝马iX3怎么选？ - 汽车之家",
+          "summary": "年轻人买新能源SUV，问界新M7和宝马iX3怎么选？ 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2FXVWdzOU1wX3pEb2E5QkwwemEtS0k2UWdEaDg2MERUdUE3QWJkN3VxU3l1TkFiZ000a3g5dGJkaGxYeHJQSFlvLTV1dW9GdVpOeXpqdWVOLUZXbHlqMmNWZFZlNm01SWJPM3VUMV92empYZFJrYmJEYTZQa0JKSm1YY3l2a0t0ZlpCOGhFMVNLeERqNjNXZ2hn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCVjAwU1JuMEtVLVFMd1J3bzNza29QenB2dWRnZC1tMkphWFBWWnVDWlNJem44M0NmMU1xYUx4YXQ3MmVCQUlHak5tQkdiS2FBa2VUNDU3UHlFSzA?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:01",
-          "title": "可载10人！新能源载人飞行器亮相航展：混动版最大航程达1500公里 - 驱动之家",
-          "summary": "可载10人！新能源载人飞行器亮相航展：混动版最大航程达1500公里 驱动之家",
+          "time": "15:18",
+          "title": "15万级大五座新能源SUV怎么挑？7款纯电插混增程全家出行推荐清单 - 新浪网",
+          "summary": "15万级大五座新能源SUV怎么挑？7款纯电插混增程全家出行推荐清单 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01cDVuS2gycXdxU0I4MGhyNFVmdFNxa1BiX2VhbUU5UzRHNHkydEo0M2lXMF95UXRYWXhYRndjMjM4OHppdmx5dV9CZk9jN3A0STlPN1BabWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BQzJPejQtcU9tcjBCOUV5WHFjNzdMUzhDdnZqOWRybmZhcjcwdmRySHcybGFVWVVMejdKaUlYR0FwNXZ1aUJlWDB0dkRrU1FKVGhTYm9VT0l1ZENNbnJqZ3VvQzF1WFdFdHdkYkVtRWxsdw?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】MG宣布不再生产燃油车，All in新能源 - 汽车之家",
+          "text": "好评中国丨49.8万亿元背后，是一个制造业大国的硬核底气 - Sohu",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSQXZfM08yUjJ6cVFUOHpibWpGbHdhZHk2T29EZEtWa1F0eVF6R1l3ZnBoTGV3emN5VExRTlZaMDh2akx6ZHZpOVZCeUJjVUE1cXQ3OGl4RThzbkk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQck9VYUZXdUg0M2VReDU2Qm55ZGU5RXRqSGRZUVhOVkhiOVhDWWRNdWxfQnpLdTRYcnJnNlM5ZW0zaUtXRkhHd1JOSFNIQWZveGd3bFE1cWI4ZlpkMXFSRGxhWHNnd2V2NHByUm1xbTZKZFdTQTd6WjVQSFltOXBaY041R2NiWXVpeVpnRQ?oc=5"
         },
         {
-          "text": "【视频】MG宣布不再生产燃油车，All in新能源 - 汽车之家",
+          "text": "15-20万哪个品牌值得买？燃油新能源双线对决+FAQ - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YbG02YV9rUUxRVHpPVl95TGlXMjZUalZPRzFPTXZTZ1Z6ZW5LOEFJY3dLeDlpR0hKRWRSNkt2Q1RybVJYZXJhQjI3MlBfdGh3b0pZUTcydWdJS3B5WG9Wc3pPMWpVMTN0bFRZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9idGZxbzFaUWlNVTg3MU4tT0hrZnJIdnBTbTROWWZSVFE5emxaLTR6aTRIdHZGa3VQTW9IeDhTM2o3cDFrQnpORC12SFRJanpoTVBFc0pHRU51eDQ0cmd3?oc=5"
         },
         {
-          "text": "崔东树：明年乘用车市场有望实现2%左右增长，新能源渗透率或达七成 - ThePaper.cn",
+          "text": "比亚迪A股、港股双双创年内新低，前11月新能源汽车销量同比下滑 - 东方财富网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vUTFDdmRGQjFsMzYyR0d0cktxcUdKSFFOVld4Zjg2VlVBTC1kUWJVZXlnTUl1LVpuZVNIWVV5anZTV2NIWmJKUElhRUduY1ZLczRoSGpvV3U1Tm9vN3pIcA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9obXFBZUxEYU1kX05BSWVpbHdoTHBtQ09pcndJdFNLOE9pUWgyaWZoMVNwdXREQnVVeTlDZVJnS3drWFdkSjBxZmw1TzZpaThyeEtXRnhHT1MyNDBQalVITWVVbw?oc=5"
         },
         {
-          "text": "青海15年累计新能源发电量突破4000亿千瓦时 - 中国新闻网",
+          "text": "11月新能源乘用车国内零售渗透率达72.6% - 中国新闻网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGb3l1bzBvZGF2dWxtV3pNN2Q2SmtCam0wQnlSaXJxZjZEUzZmLTBNT2ptQ0VjYkVrMHFHX0tkRGhWUm5Ic3FrTnE2clJscGdfOGRFUEkwdllhQ2pSbVgyNlFtbE1xRy03?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BZ0dZQWx4QW1oZmltcVFYZUNqb2w5clNUYU9PTjZFU0VJT2RwV1hQcEJrVm9Vd2cxTUhjdWNEN3hGNWlDLTJiVmRvWEZIb0ZmbVFwSXlYTTlUM19NZFMwcURuRGEyOWx2?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "20:30",
+          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+          "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "06:38",
           "title": "MIT scientists reveal the hidden death toll of America’s data centers",
           "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 prema…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "07:20",
-          "title": "Light reveals the invisible flaws in next-generation semiconductors",
-          "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patte…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "Light reveals the invisible flaws in next-generation semiconductors",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
+        },
         {
           "text": "AI reveals why deadly brain cancer may be so difficult to stop",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "A tiny electronic device that learns like the brain could transform AI",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
-        },
-        {
-          "text": "Princeton scientists build a computer with living brain cells that could transf…",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-          "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displac…",
+          "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+          "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic con…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-          "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying T…",
+          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+          "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threa…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
         }
       ],
       "briefs": [
         {
-          "text": "General Assembly reaffirms support for UNRWA and warns against dismantling agen…",
+          "text": "Nearly 4 million Syrians return home two years after political transition",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
         },
         {
-          "text": "Live: Myanmar crisis in the spotlight",
+          "text": "Ebola patients treated under gunfire as violence threatens DR Congo response",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168959"
         },
         {
-          "text": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+          "text": "Security Council LIVE: Tackling drug trafficking in Africa",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168958"
         },
         {
-          "text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renew…",
+          "text": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "02:28",
-          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in you…",
+          "time": "02:00",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+          "source": "OpenAI",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
         },
         {
           "priority": "重点看点 02",
-          "time": "19:21",
-          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than h…",
+          "time": "01:00",
+          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+          "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map o…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
         }
       ],
       "briefs": [
         {
-          "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "text": "Perplexity builds and secures AI search with Codex and Daybreak",
           "source": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
         },
         {
-          "text": "Expanding AI access for California’s public servants",
+          "text": "Millennium expands access to OpenAI models and expertise",
           "source": "OpenAI",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
+          "url": "https://openai.com/index/millennium-expands-openai-access"
         },
         {
-          "text": "Sierra completes 3 months of work in 2 days with Codex",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+          "text": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
         },
         {
-          "text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intuit"
+          "text": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
         }
       ]
     },
@@ -218,43 +218,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "16:01",
-          "title": "Speculative Decoding In AI Chips",
-          "summary": "Maximizing throughput and efficiency in AI ICs. The post Speculative Decoding In AI Chips appeared first on S…",
+          "time": "16:06",
+          "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
+          "summary": "Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions.…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/speculative-decoding-in-ai-chips/"
+          "url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:01",
-          "title": "What Happened To High-Level Synthesis?",
-          "summary": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the…",
+          "time": "16:04",
+          "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
+          "summary": "Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automatio…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/what-happened-to-high-level-synthesis/"
+          "url": "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/"
         }
       ],
       "briefs": [
         {
-          "text": "The Future of Transistor Wires Is the Topological Conductor",
-          "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
+          "text": "Photonics Qualification Faces High-Volume Test",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/"
         },
         {
-          "text": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory S…",
+          "text": "New Frontiers In Multimodal Analytics",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/"
+          "url": "https://semiengineering.com/new-frontiers-in-multimodal-analytics/"
         },
         {
-          "text": "Chip Industry Week In Review",
+          "text": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engi…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/chip-industry-week-in-review-166/"
+          "url": "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine/"
         },
         {
-          "text": "Designing Automotive SoCs For The AI-Defined Vehicle",
+          "text": "Beyond The Silicon Age: Part 1",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/"
+          "url": "https://semiengineering.com/beyond-the-silicon-age-part-1/"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-          "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displac…",
+          "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+          "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic con…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-          "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying T…",
+          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+          "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threa…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
         }
       ],
       "briefs": [
         {
-          "text": "General Assembly reaffirms support for UNRWA and warns against dismantling agen…",
+          "text": "Nearly 4 million Syrians return home two years after political transition",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
         },
         {
-          "text": "Live: Myanmar crisis in the spotlight",
+          "text": "Ebola patients treated under gunfire as violence threatens DR Congo response",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168959"
         },
         {
-          "text": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+          "text": "Security Council LIVE: Tackling drug trafficking in Africa",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168958"
         },
         {
-          "text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renew…",
+          "text": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "15:14",
-          "title": "创始人张俊杰退出霸王茶姬旗下四川公司 - SmartHey",
-          "summary": "创始人张俊杰退出霸王茶姬旗下四川公司 SmartHey",
+          "time": "13:57",
+          "title": "三部门联合印发《售电公司管理办法》 推动电力零售市场规范有序、便捷高效发展 - 观点网",
+          "summary": "三部门联合印发《售电公司管理办法》 推动电力零售市场规范有序、便捷高效发展 观点网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zdzhNM2w5VmIwOXBEc1NmSmlURER6OWNSZzhxT1hSd215WFJJQms3dUZRRG5abEtkeUlSdWZ0QWxlZlhDRFNjMUxZcHROM1NHa1I4d002UGNVSzJpWlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nbFdsWC00RG5zWDVtT1I2Vlo3QlNzcVRPWHdIVjV4WDg2R2tGMkJFaXBvdjFqbWtJWHgtZVdUWHotVHpFUHdhUmU2SEE5VTFvbENNbkhRQ2dPX1ZtcjI2b21R?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "05:30",
-          "title": "“再保险市场竞争加剧”……将如何影响财险公司战略？ - 아시아경제",
-          "summary": "“再保险市场竞争加剧”……将如何影响财险公司战略？ 아시아경제",
+          "time": "13:48",
+          "title": "退市不“脱管”！新版《售电公司管理办法》：确保售电公司退市后代理用户用电不受影响、电价基本稳定 - 每日经济新闻",
+          "summary": "退市不“脱管”！新版《售电公司管理办法》：确保售电公司退市后代理用户用电不受影响、电价基本稳定 每日经济新闻",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wSFNQVG9zTGxmMzBPb0tjVEd3Rkt5UzIwVDNYbnVyZDdwNWg0bmYxczlNNFBKM0xSN1R1UzlGVGkzM3BpWTRRRjVadmNvbW96U2lySkNsUXBFUVVxTFNSR0RnX3o?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSTB4RElLWkVhVmhaVERNNEtPYlk3SzRnZG9mMDhUR2FDVE5kZ3NtOEZoNXBid2R6SFd3YVd5dG5YeUc2aGhrZnl4c2xaaDdVcS1aLWhORWR6WFpadUk2cFJxY3Q4dw?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "ST华幸（600340.SH）新增一起对外投资，被投资公司为固安奥博林企业管理咨询有限公司_公司新闻 - 证券之星",
+          "text": "一图读懂《售电公司管理办法》 - 中国能源新闻网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YWThEZXNMdlFSMHI1c19sRnNGUjR2X01WYjF2aDY0Skp2N1RjXzJJckd6N0hhQURVbHJtTHFfcmRiQTg2NG1oWDZuLWZTbnJnTTNJc2tXdHJuQTFiaS1SWmhCQ0M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxZXlHdVhacC1rU3Z2VE1XVjJ3UmVRLUI2ejhlOGx1T1g3QUlSMlJXeEQ5czhfbURLYjFkRzBaSTd6azc3T1JBZU4xeC1iZ01FMGpkeUk2bXZ4OXpHZ2ZXOEJQQmQ1YXR4M2JKSUZsWnc?oc=5"
         },
         {
-          "text": "智能工厂迈向自主制造 用AI提升产线与供应链韧性 - DIGITIMES",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnNMMURVZm5NT2hGT09KaWpDak9aamgxRDVWMlNJOVJZSWdlNzhWMVVKSmhpOFRBaWNNNVBZb1BFSzFUVVFlczhjQkNOaE05TUVQakFmcTFoZlF0X0JCUmJMRlZGZkQ4SzQ5ZDZaVktZa2dScEZ2Z1o4U2dDaEF1d3dMU0w2MkxGSnB3ZnRuUXpnalI5RU5qVV9pb3JpZw?oc=5"
-        },
-        {
-          "text": "君合合伙人白洪娟、胡楠分别入选The Litigation劳动与雇佣及企业战略诉讼两大榜单 - 君合",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mcUZOSlpGUWZ3dV9pc2hhNUZWRGtnaDg5M2tSa21pR1c3WE1KcndoU1l2UC02a2tGVnVvVlQyM3RMeFBzQkJhQTA4V0J2WFh0S1M1QU5GSGttZHdkb3hnR05yUnJyQkU?oc=5"
-        },
-        {
-          "text": "亚洲企业管理者必读：2026年国际EMBA招生推荐榜单与择校指南！ - 中华网",
+          "text": "《售电公司管理办法》修订印发，规范零售市场、强化风险防控 - Sohu",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MRkJKMVV0dTh3UEpNWW5aWW5qVGpVRWljMGFvZkpWSnlFSVM2WllwNDUzOTFNaHIyMnotajVWME5Mb1Q1UF8xaTJXZkJqVHc1M2hEV3VkdXpTcy11S1l4VzFCUFJsMjdxa3EydDhn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQTQwT2g0MmxBOERTMDN4VU56aU5NV3pWcDhnYzZCSEdxbW5LLWgxTHl0Y3dFQVNFVFBxTlhLOW9yaUx6aVlfeEN2bm5aRVM4UzZCNjhkNk1ERFFNU0lxbkFOeXRqa09SVkNyaEFsVnJqVXlMUTBpT3QzTDNzenppS0VsYUlSQmNT?oc=5"
+        },
+        {
+          "text": "我校在第四届中国研究生企业管理创新大赛再创佳绩 - 电子科技大学",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1Y0ZqblFqZVlNeUpBNk1laUF3bnhkVEpxZlZJYWtmbWFfdTExRm4tSEpNUExLRFZEdXE2X01EcGlFSWZ3SnprWGdBR1hkUlBMRWpEeVYtV0o?oc=5"
+        },
+        {
+          "text": "发改委等三部门修订印发《售电公司管理办法》 - www.capwhale.com",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDZJckVqeWpnTkdwaTZyNjhSdEIyZXRUSFBoTmIzVFQwTFd1M2dXY0ltdUxqNzd5UHFSZnVCVnB4aUZkZkNVbEo0TF8tT3ozS01Mb1lyaGVDVUU3Y0h4ak5UVm81anhLc1NlbmpVOGc1YTl0c25zV0pLWHozT1pOT2JDT2o2Q0ozSWhFaU9JRG1hdw?oc=5"
         }
       ]
     }
