@@ -1,14 +1,14 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月11日",
+  "publishDate": "2026年12月12日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "新能源汽车的未来：从\"替代\"到\"重塑\" - 汽车之家",
+      "title": "造型年轻又要空间大？三款五座新能源SUV横向体验，小鹏MONA L05为何让人…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "The next big weight-loss drug is alread…",
+      "title": "AI beats humans at creative writing but…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "19:50",
-          "title": "新能源汽车的未来：从\"替代\"到\"重塑\" - 汽车之家",
-          "summary": "新能源汽车的未来：从\"替代\"到\"重塑\" 汽车之家",
+          "time": "20:08",
+          "title": "造型年轻又要空间大？三款五座新能源SUV横向体验，小鹏MONA L05为何让人心动 - 手机新浪网",
+          "summary": "造型年轻又要空间大？三款五座新能源SUV横向体验，小鹏MONA L05为何让人心动 手机新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0U1hwazdBRGhyM3lyZE9WQjdhdllENWNlcng1aVBpc0xRS1JpNjFHVjd3ZUtsNzY4VmpYS21TVzFpQ05jckpEc0RBWmNkTXZMS2VWdFp3NFRtQWM?oc=5"
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jc2gwNjI0M3NUcWJaMHdKd0R3aFlkZ1lNUVFHNFozUmlJZ2lVaVhMblJiNE54dFh6MTBRMkZsT2lBVFN0Y3h3THlXdExrYkJQQThuVFQ1MG5mRTRybU5z?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "19:40",
-          "title": "辅助驾驶好的国产新能源车盘点，这6款值得关注 - 汽车之家",
-          "summary": "辅助驾驶好的国产新能源车盘点，这6款值得关注 汽车之家",
+          "time": "19:55",
+          "title": "零下10℃ 转龙湾的候车室暖融融 - 新浪网",
+          "summary": "零下10℃ 转龙湾的候车室暖融融 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6SUdMaEV0U0o2LVkwTnp2eGZid2ZGMnFBZ21xVzA1ZVZVemxkLWxQZ1NiYm5yZTFpZ1R3bVNCTW1YT3JyVWdNbFRmN2E4NElGQWxSX2xUZkp0UUZvWHBEN052MFFiTlMyLTJR?oc=5"
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01NXFodGJONlBTWVU3VDZ3MVRPUnlYam9Lc1JiU01KN3dWeVd5WEVFZTVOYnltNE5pRlFOUU9CSVo1ZDJBcW5KaE80YS00bzdFa2FwcWpWbDh2dGVySjQyaGtLbGtiRGZxRTZ4TTFhb3lnQQ?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】玛莎拉蒂换标，灵魂还在？#新能源汽车 - 汽车之家",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmVXp1Y2FmdUtvZ3ZiRE9aeVRERTVNUHcwdE15ZHB2c3plcUhQQXJCLVBNM0RTM1JqX1oyTEl6MW5XRy05bXBlWENxbUFiTm9MRi00Wk42UzB4blVuQ0stakNGLU5XLUxNYWg0?oc=5"
+          "text": "10-15万新能源车买哪款？3个维度说透谁该买谁该等+FAQ|多车导购|suv导购|新能源|比亚迪|海狮06 EV_新浪新闻 - 手机新浪网",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84SG95OVJsOVBWeDRIRktnczJsSUtZN2NWdjJTcDl3aTgxS1Nia0hhQmd6bnhLTTdSMDN1SE96aFpTZjliM2lwallzeDIwV2o2aTRTNWdkMzdSdGQ0ZmRR?oc=5"
         },
         {
-          "text": "世界数字经济产业折让约15.07%配售拟净筹约4984万港元_公司新闻 - 证券之星",
+          "text": "40万以上新能源车怎么挑？3个维度说透，选错悔三年+FAQ - 手机新浪网",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bERHM2pHTVN3NnpVbDlqMkNFUVFSZWMzV2ZqUWRyMGdoU3F0ekwySlQ1S3BtaURUZjc0aHdqaUJiMExzcmRjYU52S3k5bHUtb1FZRnR2RU5lUmp2Y1pr?oc=5"
+        },
+        {
+          "text": "上海湾区大厦开园 重点孵化数字经济领域科创企业 - http://www.jingjiribao.cn/",
           "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaE5OR0NhTkN4djJzVXNTY1pKM2U3T3p6QUx1NlpkTFFUWjRVN0lIM2pyUEE1ZWIyWlJBTUNwME8yTExSNUxyZzNnRjM0MjhMQmxJbVhEc1NPWTM3dk1KTkVPdGg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XSGxrcVFpT1liZmdvempFRzZoeHp0QXpIeVBmVmVWVTQ0LTZGVGJvTkota0NLRjBYWTB6Rm1VRThpMWtSRFd6U0lmUThUdjNVczFQWFd2N0NlN0stNlZ6MnlfWQ?oc=5"
         },
         {
-          "text": "（图表·漫画）销量占比持续提升 - 新浪网",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qVTZQQXZ2NGZwdG5GS2k5VVdhcC1zTExXQUY4R3JBa1ViQ2pEdU5fVXNOSmZYZ0JPWXpiNEZHaTh1THlIcDE5Qms3WmFDc1N2VTZnY3Y2SG83eG5PWHc2ZFpFM0dMY09TdnJiNTd2NVA?oc=5"
-        },
-        {
-          "text": "世界数字经济产业(03708.HK)拟折让约15.07%配股 最多净筹约4984万港元 - Sohu",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGVGSTBJdEhNTFdIQ1JkYUp5YjdldTkzMkhBNjJIVHk5S1M2ZkxZems1SlBhOEl1UE1MLVJrb0dOS0xKRnFxX1UxZFgzMmRWUGNQR25UWC13TTI4c016cHlVT3BzODVNWEVjM1A1NF9Qa2F3NHl0ZVg5NEhVRENKWC1ZTy1qdVdROVc5bg?oc=5"
+          "text": "玛莎拉蒂牵手江淮造车，能否在新能源市场打开局面？ - 汽车之家",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjX0tQR2RjbUVUanFSbWtONzQ5OHdaU0VJZTc1UXo5NThDTThwc0kwNEhmZFVZRUlkemhVUmNaMDFVQXJrb3FnQUxjNVJodjdtN19BVGlqWlBzUFBlWS1ub3RoM3NiXzlPR1Br?oc=5"
         }
       ]
     },
@@ -74,24 +74,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "12:49",
-          "title": "The next big weight-loss drug is already raising unexpected safety questions",
-          "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands…",
+          "time": "20:54",
+          "title": "AI beats humans at creative writing but has one surprising weakness",
+          "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, w…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "19:50",
+          "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+          "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
+        }
+      ],
+      "briefs": [
+        {
+          "text": "The next big weight-loss drug is already raising unexpected safety questions",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
         },
         {
-          "priority": "重点看点 02",
-          "time": "09:15",
-          "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-          "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms amon…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "text": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
-        }
-      ],
-      "briefs": [
+        },
         {
           "text": "A tiny chip creates new colors of light and cracks a longstanding physics probl…",
           "source": "ScienceDaily Tech",
@@ -101,16 +111,6 @@ window.dailyBrief = {
           "text": "AI reveals a hidden weakness in the deadliest form of brain cancer",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
-        },
-        {
-          "text": "MIT scientists reveal the hidden death toll of America’s data centers",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm"
-        },
-        {
-          "text": "Light reveals the invisible flaws in next-generation semiconductors",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "23:00",
-          "title": "Investing in San Francisco",
-          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled…",
+          "time": "03:00",
+          "title": "Introducing GPT‑6.3 Astra",
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing"
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
         },
         {
           "priority": "重点看点 02",
-          "time": "22:00",
-          "title": "Honoring human rights defenders",
-          "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your…",
+          "time": "02:23",
+          "title": "Why dim software factories are the way forward",
+          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit to…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/honoring-human-rights-defenders"
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
         }
       ],
       "briefs": [
         {
+          "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        },
+        {
+          "text": "Investing in San Francisco",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing"
+        },
+        {
+          "text": "Honoring human rights defenders",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/honoring-human-rights-defenders"
+        },
+        {
           "text": "Additional privacy information for Australian users",
           "source": "OpenAI",
           "url": "https://openai.com/policies/au-privacy-information"
-        },
-        {
-          "text": "Reconstructing molecular structures with AI",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-        },
-        {
-          "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent…",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-        },
-        {
-          "text": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "23:55",
-          "title": "各界人士在香港共议供应链韧性提升与贸易融资数字化 - 中国新闻网",
-          "summary": "各界人士在香港共议供应链韧性提升与贸易融资数字化 中国新闻网",
+          "time": "16:11",
+          "title": "《售电公司管理办法》即将实施 首例电网企业退出售电业务落地 - 财新",
+          "summary": "《售电公司管理办法》即将实施 首例电网企业退出售电业务落地 财新",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BYkxzUkpHeEJmQUpjQVBJeWRyYURoMVhtbFBoYmVzc2M3am1TdlliWGYzWGI2T004NW9zcXE0VnI2TkE0TzZBUldNVksweXM1bFZTcVFMZ2JwUGVKcjBwYURqUTZMNXFzZWc?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01c2psdXVqWjVKbVRubHNYb3ZoQ2tDaTVwX0J1UDB5SzRjUjNTcmFTWjYtWXVzc3ZVWlB3MV9pRk10Wmg3b1BHX0pTVlNoemRlaW9STlFYQkh3N2F3a2lkckF0cDc?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:00",
-          "title": "ESG该不该进公司战略？先看它改变了什么决定 - 新浪财经",
-          "summary": "ESG该不该进公司战略？先看它改变了什么决定 新浪财经",
+          "time": "12:08",
+          "title": "杨壮解读AI时代企业管理者的价值观#财经年会2027 - Sohu",
+          "summary": "杨壮解读AI时代企业管理者的价值观#财经年会2027 Sohu",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSTVDSmw4akpGa2xrbVJvQmM5bHZjbm1WNGFjcU1jb21KQ3FlTjFNWkhwRmZlbUw3aHJYRmFrblN5T09rV29DZDBURGIyM3lCck1zTUhqUXFiODh5N05XS013TE41MFNWVU5XRG9mUWZCSHoxcFJpU0poQ2ZBc0N0S1UwSDc?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXp2b1hnVTJ2NC1MV3IyUENHcmg5SEE0elFBdjZUZ1E5M3dPU2t0Q2JyR1V1TkZBaU9qSUxWREFQQTR4NUhFbUU3VnI3US13dHVoZTRRenBxMTBzdWJyb01SNmotb0pHTGlBclRlb3V5LVJPeFhqSTVfV0U1OXNPOHJfRTlzbGZs?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "“再保险市场竞争加剧”……将如何影响非寿险公司策略？ - 아시아경제",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wSFNQVG9zTGxmMzBPb0tjVEd3Rkt5UzIwVDNYbnVyZDdwNWg0bmYxczlNNFBKM0xSN1R1UzlGVGkzM3BpWTRRRjVadmNvbW96U2lySkNsUXBFUVVxTFNSR0RnX3o?oc=5"
+          "text": "问道•人格与企业管理论坛在石大举行 - 中国石油大学（华东）",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xVFBFaTBvQjloUFJvTHAySFhxa3N3dXdBaHYzNzdvSmtlU0h0cG1tVi1NYmFrcnpUTFVEOV9FWUxRU055TS0xRWxzeXJpbnBiclZUYlIyUjlheWxOa3c?oc=5"
         },
         {
-          "text": "君合合伙人白洪娟、胡楠分别入选The Litigation劳动与雇佣及企业战略诉讼两大榜单 - 君合",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mcUZOSlpGUWZ3dV9pc2hhNUZWRGtnaDg5M2tSa21pR1c3WE1KcndoU1l2UC02a2tGVnVvVlQyM3RMeFBzQkJhQTA4V0J2WFh0S1M1QU5GSGttZHdkb3hnR05yUnJyQkU?oc=5"
+          "text": "禁止喝奶茶罚款2000元：企业管理的边界在哪里？ - Sohu",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFlJSFpwaE1aV0V5TE1tVzNuZlE5N2hOSFZ0SmhzZi1wMUk5TFROSHllaGJhaHVuSndQc2c5ckFfNkI4OWlTUEZId0dralRiQUUzeUNGdGp2T3FFcGlCNGFGeEFaeFotWlU5OXUyTy1GMGFpNGU1WlpSMjlOa0FZRDFZeFZ6THVLSXlBZQ?oc=5"
         },
         {
-          "text": "上海报业集团密集推进与各区县部门企业战略合作 - https://guan.media/",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wZHRvajZqR1VrOUk5eFVuR0lVUzlfa2Vkb2NGbU5yaGF1REFrc2VBbUpsY05ObzFXN0xIWld3VkJvSkNlVkkybVpDcjE4X1ZBQk9v?oc=5"
+          "text": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157.HK)120万股 每股作价约5.15港元 - Sohu",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV0o2QWhIeGZ5d1Zxb1RQcTlUVE1WeWZvUUpqOWhnS1M5Um1ob1BRMUtKMXgySjBTU1VLY20zRGREYmJfbVg5WWxaMkE3dXVFSUdWSkFJN2tJNHM1c3JFY2NRU0lVSkk0VVpiMWQxMWRVTTk1azBJY2d4bVRjVHdPV0F1WlZ1RlhRSVd3NQ?oc=5"
         },
         {
-          "text": "多店关闭引关注，鲍师傅相关负责人：公司战略性运营调整；全国首家甄选店2024年6月20日在广州开业，已暂停营业超一年 - 凤凰网",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yajRYWGFUdkFNMmlDWjF6ZHlUZTBqRm9obVY1OGlGaTNNMEkyVUZOaWVxVU5DMHR2WE5kaDE2ZlAxNzQ0dHJ4Ml9FMTA?oc=5"
+          "text": "Il Dong Pharmaceutical称尚未就出售关联公司管理持股做出决定 - Moomoo",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlVjeklURWp4SmExM2NZRS14bXR2bVprTS1NQlhkZkZ3ZDhNZWQycGo3X1JoTDNJOEJ4X3piNnFMajIyOUVuZzg0cmRwa3BvUDljVElUdjc3RmJUUVkydnJyeTFKZmhXNC13SnVVZHBadG5zeTg1bDR0LWsxNS1NWTAwUVlEaXdrQzhzTkhRd0dVZ24tX2xDQmNWSHh2ZkIyUGR3YjRTRm81bEQzc2pEU1UzQQ?oc=5"
         }
       ]
     }
