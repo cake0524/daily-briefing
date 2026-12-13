@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月12日",
+  "publishDate": "2026年12月13日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "造型年轻又要空间大？三款五座新能源SUV横向体验，小鹏MONA L05为何让人…",
+      "title": "菱智新能源怎么样值得买吗？8.82万起增程/纯电3个维度说清+FAQ - 新浪网",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "‘The issue is political’: UN ready to h…",
+      "title": "Bringing war-torn Gaza’s historic Firas…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "20:08",
-          "title": "造型年轻又要空间大？三款五座新能源SUV横向体验，小鹏MONA L05为何让人心动 - 手机新浪网",
-          "summary": "造型年轻又要空间大？三款五座新能源SUV横向体验，小鹏MONA L05为何让人心动 手机新浪网",
+          "time": "17:16",
+          "title": "菱智新能源怎么样值得买吗？8.82万起增程/纯电3个维度说清+FAQ - 新浪网",
+          "summary": "菱智新能源怎么样值得买吗？8.82万起增程/纯电3个维度说清+FAQ 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jc2gwNjI0M3NUcWJaMHdKd0R3aFlkZ1lNUVFHNFozUmlJZ2lVaVhMblJiNE54dFh6MTBRMkZsT2lBVFN0Y3h3THlXdExrYkJQQThuVFQ1MG5mRTRybU5z?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93eXQ0VE1fVmxNdzJOd3NvYllENllBdGN4OEdHc1I4aXByc2lOUExDUmlSQ3kzYzNEOFNwVTNCUHVTekF5OUxTbTJ4MzEzMzk2Ync5anhaaUt5Tk84Z2xfN0RDeVRPY1E4YVZ0S2pTUHdEUnJENkhhd21ka0g0d0E?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "19:55",
-          "title": "零下10℃ 转龙湾的候车室暖融融 - 新浪网",
-          "summary": "零下10℃ 转龙湾的候车室暖融融 新浪网",
+          "time": "17:16",
+          "title": "菱智新能源客运版豪华型9座：18.69万买401km续航值吗？3个维度说清+FAQ - 新浪网",
+          "summary": "菱智新能源客运版豪华型9座：18.69万买401km续航值吗？3个维度说清+FAQ 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01NXFodGJONlBTWVU3VDZ3MVRPUnlYam9Lc1JiU01KN3dWeVd5WEVFZTVOYnltNE5pRlFOUU9CSVo1ZDJBcW5KaE80YS00bzdFa2FwcWpWbDh2dGVySjQyaGtLbGtiRGZxRTZ4TTFhb3lnQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTVRoZlJxUkx0cUh1Ym1Za0diS2QwWjlDOU5yczBLZVpHX3BIeDVmTnRLemUya3AtaEdJdzlqTzJURDNjX3pBVXRQT2c3eEhDcGc4aXVJNktMU0tpaDdjdm9oOE9ENDhvTno1OWNYSU53UQ?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "10-15万新能源车买哪款？3个维度说透谁该买谁该等+FAQ|多车导购|suv导购|新能源|比亚迪|海狮06 EV_新浪新闻 - 手机新浪网",
+          "text": "四款大五座新能源SUV横评：小鹏MONA L05用2940mm轴距与87%得房率重塑舒适标尺 - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84SG95OVJsOVBWeDRIRktnczJsSUtZN2NWdjJTcDl3aTgxS1Nia0hhQmd6bnhLTTdSMDN1SE96aFpTZjliM2lwallzeDIwV2o2aTRTNWdkMzdSdGQ0ZmRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHUU90b1pRUkp2SXdGX0FoODhYTHNjSTd2b2tmM190SjYzblc2S2tQaXQtXzlVUG11YkxIOVZLdlNLc3N1UkFxX2lUckpBMVBSSDdhSm5LMUxtRVRwRlRTU0tabVB2Z3BpVkNLYXJMWDYyNm5TNzF6ZXA4cVVYZFU?oc=5"
         },
         {
-          "text": "40万以上新能源车怎么挑？3个维度说透，选错悔三年+FAQ - 手机新浪网",
+          "text": "按摩座椅不再是30万专属：三款大五座新能源SUV横评，14万到27万怎么挑+FAQ - 手机新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bERHM2pHTVN3NnpVbDlqMkNFUVFSZWMzV2ZqUWRyMGdoU3F0ekwySlQ1S3BtaURUZjc0aHdqaUJiMExzcmRjYU52S3k5bHUtb1FZRnR2RU5lUmp2Y1pr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oYWROWktyQjRRa2FCRmRwcXY3aDVkZG0tZnNMM28zWm9XT1R4T3AxSE5tWmRfNXY0TTRwcm1feklLVzdEbjB5NVVQbGNIcjI5QVRHcGx2cXMzeXE4THVj?oc=5"
         },
         {
-          "text": "上海湾区大厦开园 重点孵化数字经济领域科创企业 - http://www.jingjiribao.cn/",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XSGxrcVFpT1liZmdvempFRzZoeHp0QXpIeVBmVmVWVTQ0LTZGVGJvTkota0NLRjBYWTB6Rm1VRThpMWtSRFd6U0lmUThUdjNVczFQWFd2N0NlN0stNlZ6MnlfWQ?oc=5"
+          "text": "【视频】中型新能源SUV内卷成红海，长安启源Q06凭啥连续两月交付破万？ - 汽车之家",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uWFhrck51TnVSQ2RDajgySDEyUFo4MnNaSHB4RnAtYUdwOUdhTm1LYzZfU2hucGJJWGtHX2JsZXJSUW1CTjdkU0w3bWJoN2QwS0JMV2V5YTZqcms?oc=5"
         },
         {
-          "text": "玛莎拉蒂牵手江淮造车，能否在新能源市场打开局面？ - 汽车之家",
+          "text": "卖新能源，上汽大众没给自己留后路 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjX0tQR2RjbUVUanFSbWtONzQ5OHdaU0VJZTc1UXo5NThDTThwc0kwNEhmZFVZRUlkemhVUmNaMDFVQXJrb3FnQUxjNVJodjdtN19BVGlqWlBzUFBlWS1ub3RoM3NiXzlPR1Br?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YRm03bEFwbk9MQUJWNmMzV1lDeHNENElRb0taMjZCa2hWU0plT0tVOWpHa3BFOVVMSjRwM1ZYdVNkWnpCME1Rb1Y1dHY1VG5EUnVEYUZ3eEZmQmM?oc=5"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-          "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across…",
+          "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-          "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid techno…",
+          "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168982"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
         }
       ],
       "briefs": [
         {
-          "text": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine r…",
+          "text": "World News in Brief: Violence escalates in Haiti, X, three-digit global health…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
         },
         {
-          "text": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five…",
+          "text": "Security Council LIVE: Syria’s fragile progress",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168980"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990"
         },
         {
-          "text": "‘A minister of water without water’: UN conference closes with call for action,…",
+          "text": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168977"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168991"
         },
         {
-          "text": "Security Council LIVE: Afghanistan in the spotlight",
+          "text": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168975"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168985"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-          "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across…",
+          "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-          "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid techno…",
+          "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168982"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
         }
       ],
       "briefs": [
         {
-          "text": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine r…",
+          "text": "World News in Brief: Violence escalates in Haiti, X, three-digit global health…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
         },
         {
-          "text": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five…",
+          "text": "Security Council LIVE: Syria’s fragile progress",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168980"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990"
         },
         {
-          "text": "‘A minister of water without water’: UN conference closes with call for action,…",
+          "text": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168977"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168991"
         },
         {
-          "text": "Security Council LIVE: Afghanistan in the spotlight",
+          "text": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168975"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168985"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "03:59",
+          "title": "拓荆科技（688072.SH）新增一起对外投资，被投资公司为上海泰纳微企业管理有限公司_公司新闻 - 证券之星",
+          "summary": "拓荆科技（688072.SH）新增一起对外投资，被投资公司为上海泰纳微企业管理有限公司_公司新闻 证券之星",
+          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNVhyeDZWZmc0UjNOcnZXRnJHSEZYaDFsTWVDTmxSTVAtWFlnd0xnV2g4ZWJYUzBESk51Mi1zdUFXRU56aEV1Vy1OTFdTbkFfb3NMVldrUk5DZjRZYnFJeTJ1NFY?oc=5"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "16:11",
           "title": "《售电公司管理办法》即将实施 首例电网企业退出售电业务落地 - 财新",
           "summary": "《售电公司管理办法》即将实施 首例电网企业退出售电业务落地 财新",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01c2psdXVqWjVKbVRubHNYb3ZoQ2tDaTVwX0J1UDB5SzRjUjNTcmFTWjYtWXVzc3ZVWlB3MV9pRk10Wmg3b1BHX0pTVlNoemRlaW9STlFYQkh3N2F3a2lkckF0cDc?oc=5"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "12:08",
-          "title": "杨壮解读AI时代企业管理者的价值观#财经年会2027 - Sohu",
-          "summary": "杨壮解读AI时代企业管理者的价值观#财经年会2027 Sohu",
-          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXp2b1hnVTJ2NC1MV3IyUENHcmg5SEE0elFBdjZUZ1E5M3dPU2t0Q2JyR1V1TkZBaU9qSUxWREFQQTR4NUhFbUU3VnI3US13dHVoZTRRenBxMTBzdWJyb01SNmotb0pHTGlBclRlb3V5LVJPeFhqSTVfV0U1OXNPOHJfRTlzbGZs?oc=5"
         }
       ],
       "briefs": [
+        {
+          "text": "杨壮解读AI时代企业管理者的价值观#财经年会2027 - Sohu",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXp2b1hnVTJ2NC1MV3IyUENHcmg5SEE0elFBdjZUZ1E5M3dPU2t0Q2JyR1V1TkZBaU9qSUxWREFQQTR4NUhFbUU3VnI3US13dHVoZTRRenBxMTBzdWJyb01SNmotb0pHTGlBclRlb3V5LVJPeFhqSTVfV0U1OXNPOHJfRTlzbGZs?oc=5"
+        },
         {
           "text": "问道•人格与企业管理论坛在石大举行 - 中国石油大学（华东）",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xVFBFaTBvQjloUFJvTHAySFhxa3N3dXdBaHYzNzdvSmtlU0h0cG1tVi1NYmFrcnpUTFVEOV9FWUxRU055TS0xRWxzeXJpbnBiclZUYlIyUjlheWxOa3c?oc=5"
         },
         {
+          "text": "新一代大模型能力实测：从编程到商业分析的十大应用场景解析 - Baidu AI Cloud",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKdnJHcXNQa2FaTjluWFdHMkwwcWkzOGgzdE9sLWF3S3JOTHJBLTZEUi0tVG1nemxmcTRLd18wOTZ2U3Z4aGJnaUtTMG5DMy1fUlB4T2I5Rm5PUQ?oc=5"
+        },
+        {
           "text": "禁止喝奶茶罚款2000元：企业管理的边界在哪里？ - Sohu",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFlJSFpwaE1aV0V5TE1tVzNuZlE5N2hOSFZ0SmhzZi1wMUk5TFROSHllaGJhaHVuSndQc2c5ckFfNkI4OWlTUEZId0dralRiQUUzeUNGdGp2T3FFcGlCNGFGeEFaeFotWlU5OXUyTy1GMGFpNGU1WlpSMjlOa0FZRDFZeFZ6THVLSXlBZQ?oc=5"
-        },
-        {
-          "text": "海南诚一盛企业管理合伙企业(有限合伙)增持中联重科(01157.HK)120万股 每股作价约5.15港元 - Sohu",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV0o2QWhIeGZ5d1Zxb1RQcTlUVE1WeWZvUUpqOWhnS1M5Um1ob1BRMUtKMXgySjBTU1VLY20zRGREYmJfbVg5WWxaMkE3dXVFSUdWSkFJN2tJNHM1c3JFY2NRU0lVSkk0VVpiMWQxMWRVTTk1azBJY2d4bVRjVHdPV0F1WlZ1RlhRSVd3NQ?oc=5"
-        },
-        {
-          "text": "Il Dong Pharmaceutical称尚未就出售关联公司管理持股做出决定 - Moomoo",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlVjeklURWp4SmExM2NZRS14bXR2bVprTS1NQlhkZkZ3ZDhNZWQycGo3X1JoTDNJOEJ4X3piNnFMajIyOUVuZzg0cmRwa3BvUDljVElUdjc3RmJUUVkydnJyeTFKZmhXNC13SnVVZHBadG5zeTg1bDR0LWsxNS1NWTAwUVlEaXdrQzhzTkhRd0dVZ24tX2xDQmNWSHh2ZkIyUGR3YjRTRm81bEQzc2pEU1UzQQ?oc=5"
         }
       ]
     }
