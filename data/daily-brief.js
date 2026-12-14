@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月13日",
+  "publishDate": "2026年12月14日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "菱智新能源怎么样值得买吗？8.82万起增程/纯电3个维度说清+FAQ - 新浪网",
+      "title": "2026年15万级新能源车盘点，年轻人和小家庭可以这样选 - 汽车之家",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "Bringing war-torn Gaza’s historic Firas…",
+      "title": "Treating malnutrition, one child at a t…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "17:16",
-          "title": "菱智新能源怎么样值得买吗？8.82万起增程/纯电3个维度说清+FAQ - 新浪网",
-          "summary": "菱智新能源怎么样值得买吗？8.82万起增程/纯电3个维度说清+FAQ 新浪网",
+          "time": "18:34",
+          "title": "2026年15万级新能源车盘点，年轻人和小家庭可以这样选 - 汽车之家",
+          "summary": "2026年15万级新能源车盘点，年轻人和小家庭可以这样选 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93eXQ0VE1fVmxNdzJOd3NvYllENllBdGN4OEdHc1I4aXByc2lOUExDUmlSQ3kzYzNEOFNwVTNCUHVTekF5OUxTbTJ4MzEzMzk2Ync5anhaaUt5Tk84Z2xfN0RDeVRPY1E4YVZ0S2pTUHdEUnJENkhhd21ka0g0d0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RdDNRY09MbThuOTBCVlVpdkFjc2JmbDA3QUF4VnBpZmRXeWgtQkRzdTZjN3NKVGhlZkNWUnNwV2dGRFhlN3hOYS15Y0l2YjhHdjVwNXhqV1lqVGQ1bFgxSkpBN19OcmU1Y0h3?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "17:16",
-          "title": "菱智新能源客运版豪华型9座：18.69万买401km续航值吗？3个维度说清+FAQ - 新浪网",
-          "summary": "菱智新能源客运版豪华型9座：18.69万买401km续航值吗？3个维度说清+FAQ 新浪网",
+          "time": "18:34",
+          "title": "【视频】新能源汽车想卖爆先看是不是985？ - 汽车之家",
+          "summary": "【视频】新能源汽车想卖爆先看是不是985？ 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTVRoZlJxUkx0cUh1Ym1Za0diS2QwWjlDOU5yczBLZVpHX3BIeDVmTnRLemUya3AtaEdJdzlqTzJURDNjX3pBVXRQT2c3eEhDcGc4aXVJNktMU0tpaDdjdm9oOE9ENDhvTno1OWNYSU53UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WMnh2c1dKektXd1F1dFB5T0FQcjNjNWRoS3NEUGdmM2xNakJfZENOT2lIWUdMVURDd2RKeDJ4UkRhU3FxMlFnZnFyWmp3bXcxM0c4VEJ6M1NGOVRpbmRiOGVoLVA0V2Z3MW5B?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "四款大五座新能源SUV横评：小鹏MONA L05用2940mm轴距与87%得房率重塑舒适标尺 - 新浪网",
+          "text": "【视频】新能源汽车想卖爆先看是不是985？ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHUU90b1pRUkp2SXdGX0FoODhYTHNjSTd2b2tmM190SjYzblc2S2tQaXQtXzlVUG11YkxIOVZLdlNLc3N1UkFxX2lUckpBMVBSSDdhSm5LMUxtRVRwRlRTU0tabVB2Z3BpVkNLYXJMWDYyNm5TNzF6ZXA4cVVYZFU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCZlNMYV9VeHBBSU5jR1dEVXY3Snh0V1g0SThVR1h2dS1XcTVKbklhNmZXSG5WT1hsY3QydFVzbENlMmVPakhGWUJXQjA3WFdkX3JTYU9rSkNfNDQ?oc=5"
         },
         {
-          "text": "按摩座椅不再是30万专属：三款大五座新能源SUV横评，14万到27万怎么挑+FAQ - 手机新浪网",
+          "text": "【视频】11月车市“双引擎”提速，新能源扛起66.4%销量、出口累破千万辆 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oYWROWktyQjRRa2FCRmRwcXY3aDVkZG0tZnNMM28zWm9XT1R4T3AxSE5tWmRfNXY0TTRwcm1feklLVzdEbjB5NVVQbGNIcjI5QVRHcGx2cXMzeXE4THVj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sRzNVeFVITThNVlM2ZXpReG5LZ0xpTjB3VlI4emtQcWg0b2FvQi1IQjRiM2d6S3VCOEpFLUE5aVAwd0VWSktEMkI0Y1F0TWZHTjhJRkhnRFdubVd5TmM5cm5aZjNFbi1GcUU0?oc=5"
         },
         {
-          "text": "【视频】中型新能源SUV内卷成红海，长安启源Q06凭啥连续两月交付破万？ - 汽车之家",
+          "text": "中国传媒大学走进亿合门窗，对话湾区制造企业的长期主义 - 中华网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uWFhrck51TnVSQ2RDajgySDEyUFo4MnNaSHB4RnAtYUdwOUdhTm1LYzZfU2hucGJJWGtHX2JsZXJSUW1CTjdkU0w3bWJoN2QwS0JMV2V5YTZqcms?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ORWZQcVo5bmoyS2hoYkdrTjdpUEY0MmhqTWNKVU05VWo0eDM5bHM4cUVmRWdzend1QW1rd0xPYTgtQnpjZnF4RFBkUEg4X1J5ZEJOY1VOSXgzM1lZSTJQNkhmNzVWeTFraVZXRQ?oc=5"
         },
         {
-          "text": "卖新能源，上汽大众没给自己留后路 - 汽车之家",
+          "text": "继新能源汽车之后，30多年前，钱学森是如何看人工智能的？ - cnBeta.COM",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YRm03bEFwbk9MQUJWNmMzV1lDeHNENElRb0taMjZCa2hWU0plT0tVOWpHa3BFOVVMSjRwM1ZYdVNkWnpCME1Rb1Y1dHY1VG5EUnVEYUZ3eEZmQmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrb2h2Q01BY1JiT0NQVV9oUzlPTW5GbDM0SVJkb2Mzd1ZXdHNISzRHV3owUy1aN251UmF6eVdVamg3czlMZG9HSHJoOV9vdUVubjB3MHNDNHl6ZTZBN3M5UQ?oc=5"
         }
       ]
     },
@@ -123,25 +123,35 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-          "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which…",
+          "title": "Treating malnutrition, one child at a time in central Haiti",
+          "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168986"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-          "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others…",
+          "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
+          "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it,…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168994"
         }
       ],
       "briefs": [
         {
-          "text": "World News in Brief: Violence escalates in Haiti, X, three-digit global health…",
+          "text": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+        },
+        {
+          "text": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+        },
+        {
+          "text": "World News in Brief: Violence escalates in Haiti, three-digit global health spe…",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
         },
@@ -149,16 +159,6 @@ window.dailyBrief = {
           "text": "Security Council LIVE: Syria’s fragile progress",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168990"
-        },
-        {
-          "text": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168991"
-        },
-        {
-          "text": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168985"
         }
       ]
     },
@@ -170,24 +170,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "18:00",
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why the…",
+          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "03:00",
           "title": "Introducing GPT‑6.3 Astra",
           "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "02:23",
-          "title": "Why dim software factories are the way forward",
-          "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit to…",
-          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
         }
       ],
       "briefs": [
+        {
+          "text": "Why dim software factories are the way forward",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        },
         {
           "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
           "source": "OpenAI",
@@ -202,11 +207,6 @@ window.dailyBrief = {
           "text": "Honoring human rights defenders",
           "source": "OpenAI",
           "url": "https://openai.com/index/honoring-human-rights-defenders"
-        },
-        {
-          "text": "Additional privacy information for Australian users",
-          "source": "OpenAI",
-          "url": "https://openai.com/policies/au-privacy-information"
         }
       ]
     },
@@ -219,42 +219,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "16:01",
-          "title": "Chip Industry Week In Review",
-          "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-…",
+          "title": "New Approaches Open The Door To Mass-Market Chiplets",
+          "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/chip-industry-week-in-review-167/"
+          "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:01",
-          "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
-          "summary": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehe…",
+          "time": "08:19",
+          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+          "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic l…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/"
+          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/"
         }
       ],
       "briefs": [
         {
-          "text": "The Future Of Memory: Where HBM Goes Next",
+          "text": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/"
+          "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/"
         },
         {
-          "text": "Closing The Silicon Photonics Verification Gap",
+          "text": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Select…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/"
+          "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/"
         },
         {
-          "text": "A Little AI Goes A Long Way",
+          "text": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U.…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/a-little-ai-goes-a-long-way/"
+          "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/"
         },
         {
-          "text": "Scaling Data Centers Exposes An Interconnect Gap",
+          "text": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/"
+          "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/"
         }
       ]
     },
@@ -267,25 +267,35 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-          "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which…",
+          "title": "Treating malnutrition, one child at a time in central Haiti",
+          "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168986"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-          "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others…",
+          "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
+          "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it,…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168994"
         }
       ],
       "briefs": [
         {
-          "text": "World News in Brief: Violence escalates in Haiti, X, three-digit global health…",
+          "text": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+        },
+        {
+          "text": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+        },
+        {
+          "text": "World News in Brief: Violence escalates in Haiti, three-digit global health spe…",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
         },
@@ -293,16 +303,6 @@ window.dailyBrief = {
           "text": "Security Council LIVE: Syria’s fragile progress",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168990"
-        },
-        {
-          "text": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168991"
-        },
-        {
-          "text": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168985"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "03:59",
-          "title": "拓荆科技（688072.SH）新增一起对外投资，被投资公司为上海泰纳微企业管理有限公司_公司新闻 - 证券之星",
-          "summary": "拓荆科技（688072.SH）新增一起对外投资，被投资公司为上海泰纳微企业管理有限公司_公司新闻 证券之星",
+          "time": "17:12",
+          "title": "欧菲光(002456):控股子公司管理制度（2026年12月） - 中财网",
+          "summary": "欧菲光(002456):控股子公司管理制度（2026年12月） 中财网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNVhyeDZWZmc0UjNOcnZXRnJHSEZYaDFsTWVDTmxSTVAtWFlnd0xnV2g4ZWJYUzBESk51Mi1zdUFXRU56aEV1Vy1OTFdTbkFfb3NMVldrUk5DZjRZYnFJeTJ1NFY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hN2ZIZk1pNGZWYzJNbHA0TjJSX2NhaWNfc0NaMmdVeVRnRmszVjlzdlNWbWdpYkFuZUR0M21FMmFXSk4xUUx6bGtOM0dHdWE5Z3VLZHp3?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:11",
-          "title": "《售电公司管理办法》即将实施 首例电网企业退出售电业务落地 - 财新",
-          "summary": "《售电公司管理办法》即将实施 首例电网企业退出售电业务落地 财新",
+          "time": "13:47",
+          "title": "泰光集团面向子公司管理层开展公平交易培训，强化合规经营- 阿视亚经济 - 아시아경제",
+          "summary": "泰光集团面向子公司管理层开展公平交易培训，强化合规经营- 阿视亚经济 아시아경제",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01c2psdXVqWjVKbVRubHNYb3ZoQ2tDaTVwX0J1UDB5SzRjUjNTcmFTWjYtWXVzc3ZVWlB3MV9pRk10Wmg3b1BHX0pTVlNoemRlaW9STlFYQkh3N2F3a2lkckF0cDc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yLXY0OEpZbzlCbmRMWXE4MnFBaUVyR3UxWDhvcjdvX0RjMFBmNnRHdG4taU1IcjZIcVNtaXpJU0g5OUhKS0M0MURIOTJqTDVuRzBZWnB1RU9kVmFlY2Z2SGxZbjc?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "杨壮解读AI时代企业管理者的价值观#财经年会2027 - Sohu",
+          "text": "能源内参｜全国首个民资入股核电项目2号机组并网发电；《售电公司管理办法》即将实施首例电网企业退出售电业务落地 - 财新",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXp2b1hnVTJ2NC1MV3IyUENHcmg5SEE0elFBdjZUZ1E5M3dPU2t0Q2JyR1V1TkZBaU9qSUxWREFQQTR4NUhFbUU3VnI3US13dHVoZTRRenBxMTBzdWJyb01SNmotb0pHTGlBclRlb3V5LVJPeFhqSTVfV0U1OXNPOHJfRTlzbGZs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MTUh2WXFlQ1lRMGhrZ09EMmdDU0VkRTB2b3FsOG5VOHo3WnNQSTk5ZEd3cE9DUnFpLWVhdmZ1MFJkT3JxSFpzZ1RFSTdTN0sxQl9DSWZxdzBXR0dCZ2lTVVRrSlY?oc=5"
         },
         {
-          "text": "问道•人格与企业管理论坛在石大举行 - 中国石油大学（华东）",
+          "text": "托卡耶夫总统会见约翰迪尔公司管理层 - 哈通社",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xVFBFaTBvQjloUFJvTHAySFhxa3N3dXdBaHYzNzdvSmtlU0h0cG1tVi1NYmFrcnpUTFVEOV9FWUxRU055TS0xRWxzeXJpbnBiclZUYlIyUjlheWxOa3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83QXB3XzhLQWE1bmVPNDJrSV9IdEMtc0JXdF9mQXNpdi1xeVVXNl9MakZSU29tb3JMQmJhVl9HN3JrME1BWDJuMVVFVVRTUmdDMW1kQWxLT1rSAVdBVV95cUxOQmVZOVR4dXFMQWs3SFdXeTNKWU9uYTlUZlBzbUxZRVNJNEZxV3gyNDEzaGVUTnhYR3ZPbjdTZUU5ZFFtcS1SbWtXVUxoNlpKVkx1OHU4ek0?oc=5"
         },
         {
-          "text": "新一代大模型能力实测：从编程到商业分析的十大应用场景解析 - Baidu AI Cloud",
+          "text": "拓荆科技（688072.SH）新增一起对外投资，被投资公司为上海泰纳微企业管理有限公司_公司新闻 - 证券之星",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNVhyeDZWZmc0UjNOcnZXRnJHSEZYaDFsTWVDTmxSTVAtWFlnd0xnV2g4ZWJYUzBESk51Mi1zdUFXRU56aEV1Vy1OTFdTbkFfb3NMVldrUk5DZjRZYnFJeTJ1NFY?oc=5"
+        },
+        {
+          "text": "北京房山区分公司战略携手退役军人事务局 - 中国邮政报",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKdnJHcXNQa2FaTjluWFdHMkwwcWkzOGgzdE9sLWF3S3JOTHJBLTZEUi0tVG1nemxmcTRLd18wOTZ2U3Z4aGJnaUtTMG5DMy1fUlB4T2I5Rm5PUQ?oc=5"
-        },
-        {
-          "text": "禁止喝奶茶罚款2000元：企业管理的边界在哪里？ - Sohu",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFlJSFpwaE1aV0V5TE1tVzNuZlE5N2hOSFZ0SmhzZi1wMUk5TFROSHllaGJhaHVuSndQc2c5ckFfNkI4OWlTUEZId0dralRiQUUzeUNGdGp2T3FFcGlCNGFGeEFaeFotWlU5OXUyTy1GMGFpNGU1WlpSMjlOa0FZRDFZeFZ6THVLSXlBZQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVN3X0RCZ01pVU5OaENPcklxaXYzU3liVWRla2FXVXRaOTkyZk9qRkpwVmk2eXRVd0VERWFxbGpsMlJad2NDbGw5bm5MVkQxUFVhWUNQMzFveUpVN09OUW5qVVM0enVabUVMSEQwUFAwUXo2REtwOTFtYnFxdHZ3djg1OUZJX2hDT0pRMDZYQnRKY2c?oc=5"
         }
       ]
     }
