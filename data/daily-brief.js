@@ -1,19 +1,19 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月14日",
+  "publishDate": "2026年12月16日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "2026年15万级新能源车盘点，年轻人和小家庭可以这样选 - 汽车之家",
+      "title": "3款合资新能源SUV横评：20万内插混与纯电怎么选？+FAQ|纯电|插混|日产…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "AI beats humans at creative writing but…",
+      "title": "AI could help prevent rheumatoid arthri…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
       "topic": "国际局势",
-      "title": "Treating malnutrition, one child at a t…",
+      "title": "Child homicide rates in Latin America a…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "18:34",
-          "title": "2026年15万级新能源车盘点，年轻人和小家庭可以这样选 - 汽车之家",
-          "summary": "2026年15万级新能源车盘点，年轻人和小家庭可以这样选 汽车之家",
+          "time": "00:47",
+          "title": "3款合资新能源SUV横评：20万内插混与纯电怎么选？+FAQ|纯电|插混|日产|CLTC|大众_新浪新闻 - 手机新浪网",
+          "summary": "3款合资新能源SUV横评：20万内插混与纯电怎么选？+FAQ|纯电|插混|日产|CLTC|大众_新浪新闻 手机新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RdDNRY09MbThuOTBCVlVpdkFjc2JmbDA3QUF4VnBpZmRXeWgtQkRzdTZjN3NKVGhlZkNWUnNwV2dGRFhlN3hOYS15Y0l2YjhHdjVwNXhqV1lqVGQ1bFgxSkpBN19OcmU1Y0h3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WSmRMZU91Y1V1aUxaSGMtaDZWNUZxSElsMVBpaHVUMHJhSnl3amF2UXBxalNiYzk2Z25McnYzaFpBYjFSemQyMmstd0lsbWJ2UlFCMmdXcHVGSzVMVjBz?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "18:34",
-          "title": "【视频】新能源汽车想卖爆先看是不是985？ - 汽车之家",
-          "summary": "【视频】新能源汽车想卖爆先看是不是985？ 汽车之家",
+          "time": "00:46",
+          "title": "3款合资新能源SUV怎么选？纯电与插混分组横评，15-25万Top推荐+FAQ - 手机新浪网",
+          "summary": "3款合资新能源SUV怎么选？纯电与插混分组横评，15-25万Top推荐+FAQ 手机新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WMnh2c1dKektXd1F1dFB5T0FQcjNjNWRoS3NEUGdmM2xNakJfZENOT2lIWUdMVURDd2RKeDJ4UkRhU3FxMlFnZnFyWmp3bXcxM0c4VEJ6M1NGOVRpbmRiOGVoLVA0V2Z3MW5B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QVlJ3bUx1Qm9VN2VtTEJqc0lUVkFGb0t5MEdXWklXa1JSa2hrSGVHTGFFelNkMVdFTldoSXpDWEFTVjNpWU9SajNLYVJvekZMMjZfTWpVR3VMRlhnRHVn?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】新能源汽车想卖爆先看是不是985？ - 汽车之家",
+          "text": "【视频】豪华新能源SUV如何选？这些点非常容易忽视！沃尔沃XC70试驾 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCZlNMYV9VeHBBSU5jR1dEVXY3Snh0V1g0SThVR1h2dS1XcTVKbklhNmZXSG5WT1hsY3QydFVzbENlMmVPakhGWUJXQjA3WFdkX3JTYU9rSkNfNDQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OWGo5TU1vX1NnOGF1cjBjQnBxZnhqNUdKTDFSMVVRMGtiWWpLWTlyQlB0U2Q0U1lGMDdfNk1qQk5XM2hnMXRRbVdscWxvY1YzSWZ3UzVjbjFzT1RTNGQ4VjQybU1YTEV6WWxR?oc=5"
         },
         {
-          "text": "【视频】11月车市“双引擎”提速，新能源扛起66.4%销量、出口累破千万辆 - 汽车之家",
+          "text": "【视频】10万出头想买新能源轿跑？东风奕派007和奇瑞风云A9怎么选 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sRzNVeFVITThNVlM2ZXpReG5LZ0xpTjB3VlI4emtQcWg0b2FvQi1IQjRiM2d6S3VCOEpFLUE5aVAwd0VWSktEMkI0Y1F0TWZHTjhJRkhnRFdubVd5TmM5cm5aZjNFbi1GcUU0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTGxTMFFacWNUVHJRS3JHMElqR3p6TTl4aVo5MHNCcGJzWVRJcHZDUFR3TEhlbWJuYlBFYnlyc2h3RmFKeURNX3BlNzVHdHFPSnZ5dkdSbzI0Rlk?oc=5"
         },
         {
-          "text": "中国传媒大学走进亿合门窗，对话湾区制造企业的长期主义 - 中华网",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ORWZQcVo5bmoyS2hoYkdrTjdpUEY0MmhqTWNKVU05VWo0eDM5bHM4cUVmRWdzend1QW1rd0xPYTgtQnpjZnF4RFBkUEg4X1J5ZEJOY1VOSXgzM1lZSTJQNkhmNzVWeTFraVZXRQ?oc=5"
+          "text": "超话车｜把“定义权”交给中国团队后，合资新能源车销售回暖了 - 新浪网",
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaFpZVTJwV041QzFPNkxHTXhnbGNMcEtLMnRnazktZmEzbl96NGJHQ3FqVTBCTWNZTDdrSkpCWk5nUFpma1prTHd0OTljWHJtOUNENW5kZlJtUm5GdVB1UC1qTjhyN3B0ek1rMnEwTTFyenlWWDBCTUV5QWFnMDBmNmVR?oc=5"
         },
         {
-          "text": "继新能源汽车之后，30多年前，钱学森是如何看人工智能的？ - cnBeta.COM",
+          "text": "20万左右新能源轿车同台对比：纯电与插混四款车型谁更强？ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrb2h2Q01BY1JiT0NQVV9oUzlPTW5GbDM0SVJkb2Mzd1ZXdHNISzRHV3owUy1aN251UmF6eVdVamg3czlMZG9HSHJoOV9vdUVubjB3MHNDNHl6ZTZBN3M5UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LRzRodDZ2cE1kbTVWVlhRLUpuanVYS1FvU1ZzQ2tRRDVtTzFXQk9mSGF4LS1NVDJFZFoxaGtXa2YwSklEcmoxOTJLQVpkajhGa001dDQ2TXlhRms?oc=5"
         }
       ]
     },
@@ -74,43 +74,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "20:54",
-          "title": "AI beats humans at creative writing but has one surprising weakness",
-          "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, w…",
+          "time": "21:24",
+          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+          "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biol…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm"
         },
         {
           "priority": "重点看点 02",
-          "time": "19:50",
-          "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-          "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal…",
+          "time": "20:17",
+          "title": "Scientists give robots glowing skin that lights up with every move",
+          "summary": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements t…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
         }
       ],
       "briefs": [
         {
+          "text": "Tiny wires that outperform copper could revolutionize computer chips",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+        },
+        {
+          "text": "AI beats humans at creative writing but has one surprising weakness",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+        },
+        {
+          "text": "This metal normally needs 1,800°F to restructure. Researchers did it at room te…",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
+        },
+        {
           "text": "The next big weight-loss drug is already raising unexpected safety questions",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
-        },
-        {
-          "text": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
-        },
-        {
-          "text": "A tiny chip creates new colors of light and cracks a longstanding physics probl…",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
-        },
-        {
-          "text": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Treating malnutrition, one child at a time in central Haiti",
-          "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+          "title": "Child homicide rates in Latin America and Caribbean triple global average",
+          "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the glo…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168986"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169003"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-          "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it,…",
+          "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+          "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168994"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169002"
         }
       ],
       "briefs": [
         {
-          "text": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "text": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting d…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169001"
         },
         {
-          "text": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "text": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169000"
         },
         {
-          "text": "World News in Brief: Violence escalates in Haiti, three-digit global health spe…",
+          "text": "Security Council LIVE: Ukraine under fire",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168998"
         },
         {
-          "text": "Security Council LIVE: Syria’s fragile progress",
+          "text": "Escalating violence in Sudan’s Blue Nile displaces thousands",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "18:00",
-          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why the…",
+          "time": "16:24",
+          "title": "AI taught robots to think. Now they need to learn to move.",
+          "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
         },
         {
           "priority": "重点看点 02",
-          "time": "03:00",
-          "title": "Introducing GPT‑6.3 Astra",
-          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "time": "14:00",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
         }
       ],
       "briefs": [
         {
-          "text": "Why dim software factories are the way forward",
+          "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/norad-tracks-santa-2026"
+        },
+        {
+          "text": "We might be easier to clone than we think",
           "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
         },
         {
-          "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "text": "Meet Skydive",
           "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+          "url": "https://openai.com/index/meet-skydive"
         },
         {
-          "text": "Investing in San Francisco",
+          "text": "Is insurance the answer?",
           "source": "OpenAI",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing"
-        },
-        {
-          "text": "Honoring human rights defenders",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/honoring-human-rights-defenders"
+          "url": "https://openai.com/index/is-insurance-the-answer"
         }
       ]
     },
@@ -218,43 +218,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "16:01",
-          "title": "New Approaches Open The Door To Mass-Market Chiplets",
-          "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable…",
+          "time": "16:15",
+          "title": "What Comes After AXI Bridges",
+          "summary": "Simplifying and speeding up data movement in multi-die assemblies. The post What Comes After AXI Bridges appe…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/"
+          "url": "https://semiengineering.com/what-comes-after-axi-bridges/"
         },
         {
           "priority": "重点看点 02",
-          "time": "08:19",
-          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
-          "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic l…",
+          "time": "16:01",
+          "title": "Chip Industry Technical Paper Roundup: Dec. 15",
+          "summary": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF f…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/"
+          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/"
         }
       ],
       "briefs": [
         {
-          "text": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+          "text": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectur…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/"
+          "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/"
         },
         {
-          "text": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Select…",
+          "text": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconne…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/"
+          "url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/"
         },
         {
-          "text": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U.…",
+          "text": "Architecting AI Factories: What The Next AI Stack Makes Possible",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/"
+          "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/"
         },
         {
-          "text": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+          "text": "New Approaches Open The Door To Mass-Market Chiplets",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/"
+          "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Treating malnutrition, one child at a time in central Haiti",
-          "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+          "title": "Child homicide rates in Latin America and Caribbean triple global average",
+          "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the glo…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168986"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169003"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-          "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it,…",
+          "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+          "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168994"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169002"
         }
       ],
       "briefs": [
         {
-          "text": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "text": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting d…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169001"
         },
         {
-          "text": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "text": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169000"
         },
         {
-          "text": "World News in Brief: Violence escalates in Haiti, three-digit global health spe…",
+          "text": "Security Council LIVE: Ukraine under fire",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168998"
         },
         {
-          "text": "Security Council LIVE: Syria’s fragile progress",
+          "text": "Escalating violence in Sudan’s Blue Nile displaces thousands",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168997"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "17:12",
-          "title": "欧菲光(002456):控股子公司管理制度（2026年12月） - 中财网",
-          "summary": "欧菲光(002456):控股子公司管理制度（2026年12月） 中财网",
+          "time": "21:22",
+          "title": "南网能源(003035.SZ)：目前公司战略转型、智慧绿电资产退出工作均稳步推进，整体生产经营平稳有序 - 证券之星",
+          "summary": "南网能源(003035.SZ)：目前公司战略转型、智慧绿电资产退出工作均稳步推进，整体生产经营平稳有序 证券之星",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hN2ZIZk1pNGZWYzJNbHA0TjJSX2NhaWNfc0NaMmdVeVRnRmszVjlzdlNWbWdpYkFuZUR0M21FMmFXSk4xUUx6bGtOM0dHdWE5Z3VLZHp3?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xb0c5YTE3RFZidS1fUnVKU1JlQ0F4TTR3UHBLOEtLYVhLMTV5WjRqUmowdWNlaDlQQTVWLTdxNkpERDRtNVFJYnhMTmVzWDdUVlZla1UzczlTWXJla2tWbGpwT1I?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "13:47",
-          "title": "泰光集团面向子公司管理层开展公平交易培训，强化合规经营- 阿视亚经济 - 아시아경제",
-          "summary": "泰光集团面向子公司管理层开展公平交易培训，强化合规经营- 阿视亚经济 아시아경제",
+          "time": "20:53",
+          "title": "广东明确到2030年产业链供应链韧性大幅提升 - 中国新闻网",
+          "summary": "广东明确到2030年产业链供应链韧性大幅提升 中国新闻网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yLXY0OEpZbzlCbmRMWXE4MnFBaUVyR3UxWDhvcjdvX0RjMFBmNnRHdG4taU1IcjZIcVNtaXpJU0g5OUhKS0M0MURIOTJqTDVuRzBZWnB1RU9kVmFlY2Z2SGxZbjc?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUMUhsRThEbk0xTndORGoyUzVzR2ZBZ2tyVGFrVUd6MmlVODZtTnVjNk13RFY4bnJydm84LU42TVpvX0w5V2ZJdTVGbnhUOTc1aGc3TDYzX0M1dE41VlNIbm9XY3M2UHMt?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "能源内参｜全国首个民资入股核电项目2号机组并网发电；《售电公司管理办法》即将实施首例电网企业退出售电业务落地 - 财新",
+          "text": "萨拉赫退出四家英国公司管理层，妻子接手_足球新闻 - 懂球帝",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MTUh2WXFlQ1lRMGhrZ09EMmdDU0VkRTB2b3FsOG5VOHo3WnNQSTk5ZEd3cE9DUnFpLWVhdmZ1MFJkT3JxSFpzZ1RFSTdTN0sxQl9DSWZxdzBXR0dCZ2lTVVRrSlY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByTTBGUGhyVDZBazJUWmREZkxXTWQ5RmpHQzJHUGdMaHZfckEyTGJwbS1VQWVXYVRRVmdMNWYwaWlfTjF5RkdsRnFLQU43QQ?oc=5"
         },
         {
-          "text": "托卡耶夫总统会见约翰迪尔公司管理层 - 哈通社",
+          "text": "金逸影视(002905):放弃思润企业管理（天津）合伙企业（有限合伙）份额优先受让权 - 中财网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83QXB3XzhLQWE1bmVPNDJrSV9IdEMtc0JXdF9mQXNpdi1xeVVXNl9MakZSU29tb3JMQmJhVl9HN3JrME1BWDJuMVVFVVRTUmdDMW1kQWxLT1rSAVdBVV95cUxOQmVZOVR4dXFMQWs3SFdXeTNKWU9uYTlUZlBzbUxZRVNJNEZxV3gyNDEzaGVUTnhYR3ZPbjdTZUU5ZFFtcS1SbWtXVUxoNlpKVkx1OHU4ek0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45bzdYLS1zRlRjU2VlZ3BhSFpWRWVTYlVEVzlDWmRuajQzSnFMNUM0QlFDcjNBR2x3MDlJc0ppSUM4X2RRZTJqdlVGQldQNnh4YW04Sl93?oc=5"
         },
         {
-          "text": "拓荆科技（688072.SH）新增一起对外投资，被投资公司为上海泰纳微企业管理有限公司_公司新闻 - 证券之星",
+          "text": "金逸影视(002905.SZ)：放弃思润企业管理(天津)合伙企业份额优先受让权_公司新闻 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNVhyeDZWZmc0UjNOcnZXRnJHSEZYaDFsTWVDTmxSTVAtWFlnd0xnV2g4ZWJYUzBESk51Mi1zdUFXRU56aEV1Vy1OTFdTbkFfb3NMVldrUk5DZjRZYnFJeTJ1NFY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53eW9HMWRVQktXYldzS3Rqb0VvLXJJVEg4dElUZ0xieGNrTzhSTnJONnBZQWhNdnpKWnNMYW5iQVZKNURjOU1ocVc2WUFUN2ZEZVF3WVo1M3RtaWkzUlBLR3VB?oc=5"
         },
         {
-          "text": "北京房山区分公司战略携手退役军人事务局 - 中国邮政报",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVN3X0RCZ01pVU5OaENPcklxaXYzU3liVWRla2FXVXRaOTkyZk9qRkpwVmk2eXRVd0VERWFxbGpsMlJad2NDbGw5bm5MVkQxUFVhWUNQMzFveUpVN09OUW5qVVM0enVabUVMSEQwUFAwUXo2REtwOTFtYnFxdHZ3djg1OUZJX2hDT0pRMDZYQnRKY2c?oc=5"
+          "text": "11月末14家理财公司管理资产规模较上月缩水约8000亿元 - 手机新浪网",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ja25WcGZ0TzZqZDlNTjhTSjBrSHd4LVZ0Y2djcE9wYmVjUkpBNVRLTDdsS2M0eWNLbUJMRUVkalZUVUhBYm1fTEw0Yw?oc=5"
         }
       ]
     }
