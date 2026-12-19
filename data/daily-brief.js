@@ -1,19 +1,19 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月18日",
+  "publishDate": "2026年12月19日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "颜值空间不将就，4款热门年轻五座新能源SUV横评，小鹏MONA L05把个性与…",
+      "title": "【视频】10万级买合资新能源，大众“5系”怎么选？ - 汽车之家",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "A clever physics trick could capture th…",
+      "title": "AI could spot early signs of Alzheimer’…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
       "topic": "国际局势",
-      "title": "Security Council LIVE: Bringing peaceke…",
+      "title": "Internet Governance Forum closes with c…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "10:05",
-          "title": "颜值空间不将就，4款热门年轻五座新能源SUV横评，小鹏MONA L05把个性与实用拉满 - 手机新浪网",
-          "summary": "颜值空间不将就，4款热门年轻五座新能源SUV横评，小鹏MONA L05把个性与实用拉满 手机新浪网",
+          "time": "10:06",
+          "title": "【视频】10万级买合资新能源，大众“5系”怎么选？ - 汽车之家",
+          "summary": "【视频】10万级买合资新能源，大众“5系”怎么选？ 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpNG1nNzVPcGJtM2t3MXV4cHJXdGxHdFZaRXRoLXhJN3RDM3FfQW9fQjZGNjN5cDFjeWhOajlZNFdXTWZ6OG9VS0g4RmFxbGV2V2EyUVVNbXduRjZrR3FR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GRmdrcU1OdEdzNmhid3lrTTg5S2xCTUd0Mkl6UWgxY2hIR0l0SlZtc3ZFaFU2clRhdVhFOEVFVG9UR0lQQ2FUWkt5Y1pWNnVlNl92Vkc2MURLNUU?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "10:01",
-          "title": "少年感造型遇上87%得房率，四款年轻五座新能源SUV横评，MONA L05把大空间与高颜值一起给到 - 手机新浪网",
-          "summary": "少年感造型遇上87%得房率，四款年轻五座新能源SUV横评，MONA L05把大空间与高颜值一起给到 手机新浪网",
+          "time": "10:02",
+          "title": "第一次买新能源，先看这6点 - 汽车之家",
+          "summary": "第一次买新能源，先看这6点 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nMk1nVEVIWGVrZ0FBR3hhSnRYd1lSNkU4TWs2RFR2RGxaUk1DRHpyaldaalFkZEkxRGZjb1BOeGRRTzl5UUw2aHhnMnBKd0ZRZkw5Z1V4ZFoxbm5wclNN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhc2M5X0dWbkFHdGY4a2pSZlVvNGQ5d0JuSUhoWjZGSUMwa01jbWhtUi0ya0hORjdzR2pJdFc1VjA1QmxMM3Q3R1dFUHA1YU1OQlJ6T0xPeC1EQW8?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "华能澜沧江（祥云）新能源有限公司违规被罚8万元 - 新浪网",
+          "text": "15万级大五座横评：小鹏MONA L05、零跑C11、深蓝S07、海狮06，谁把全家出行做成了标配？+FAQ - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fTC1wRHdSUENCZnJMQU4xVXE2R05HZE8yMXdYNUt2Y20wYlFvYTRSUTZpalJsVHNGTUxwWmVjQjJOcHZFR0p2MGltbVdYVGNpU0plUmYzalU3SFdWVjBpQU13ZVhnNS1KWV9Rd2hVWTVVQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GWXBFMDQteFVDZjJKYkFGTDlPVUJKcG1VajJpeTdIZ3FJVmNKSXM0dFFSWlRHZGt0bTlONDZlLWR4UGI5Zldya1RpR3BNM3M1YWkxV1FGbUFpQURFMzFpTklweFhseTBIMy1mRGZNQ0VuZw?oc=5"
         },
         {
-          "text": "信来新能源阎良区100MW/200MWh储能电站成功并网投运 - 碳索储能网",
+          "text": "“AI翻译官”入企 “数字员工”上岗——肇庆加快推动人工智能与制造业深度融合 - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NM3NiM3d0VWhabUR4VEpMbmdiOFotdmxHOGd1bm1PTWNDWTNXaDM1VVp2dUpwNHJqMkg0WmpzUjVLX19udUdGclRENXoyYUl5YzZSczB5ZEhuakJPTlMzWg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SckFVdzI4Z3V1U0ljbllyY09PTk9DNTNfR1VKRlVBX2xKVEFkbUFMWWtueGMxRHJDVjJSWGRmUm5neVJfaVNIcmZqZGx3T3gwdzlBYU1rY3R0d0w4VTVWdm9YUUZpZUJmbEExSnk3VDRsM0Y4RjJmR2NSekZfZw?oc=5"
         },
         {
-          "text": "聚焦工商业储能价值创新，思格新能源SigenCube新品品鉴会在苏州举行 - 国际储能网",
+          "text": "12月车市预计零售182万辆 新能源渗透率68.1% 年末有哪些变化？ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DdWs4YUpST1hHelBiUlR1QnJETTRFTlkxOU9yNjNVa25fUTZqVTU5S1BVSjlSNGFralNNbDQzcXFUWXNUZDNIRHlYTnBVakhmTTktWVpjeWhCUFBNeEFlck1B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzSWk5aTU5LV83ODA2UzZXVXJjTDhDRUNVbGxEb3hva1NkVnBuMXZfVFlRb1hpQlViMUN0YmdlSDBCcnVpOGRDQ1kzWE1fNjBTbDNoWGJ2MGp4M2ktWi1OUW1qOVVZVEI2SWIw?oc=5"
         },
         {
-          "text": "华润电力京津冀新能源公司中标河北康保县2026年11号200MW风电项目 - 国际风电网",
+          "text": "11月新能源销量205万：同比增12.5%，出口占比超50% - 网通社汽车",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nQ2lqNVNSTEtpSXZnNmE0NTFxQUZ3dnlqZjk5c3NPM1oyTUpZTDRnT2xyS3haakd4ODRSeWNfZ3o2cFRpTjhlVTFWSTRjQVNmRGxYd2oyazc3dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSTlDVExna3VXVFNqdHJGYURJa2FPQ0p1Q3RxVHZIY1NUZW1GNzJLbmQ4UFpoeHlDaXBDUDN0eGkxeVlwSWVqQ3M4bzFrVi1OS2V4X3ZDX3R1NWc?oc=5"
         }
       ]
     },
@@ -74,24 +74,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "12:21",
-          "title": "A clever physics trick could capture the sunlight that solar panels miss",
-          "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material usi…",
+          "time": "20:53",
+          "title": "AI could spot early signs of Alzheimer’s in under a minute",
+          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzhei…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "18:47",
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging,…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+        }
+      ],
+      "briefs": [
+        {
+          "text": "A clever physics trick could capture the sunlight that solar panels miss",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm"
         },
         {
-          "priority": "重点看点 02",
-          "time": "09:53",
-          "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
-          "summary": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "text": "A breakthrough transistor that keeps working at a blistering 1,112°F",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm"
-        }
-      ],
-      "briefs": [
+        },
         {
           "text": "AI could help prevent rheumatoid arthritis before the pain begins",
           "source": "ScienceDaily Tech",
@@ -101,16 +111,6 @@ window.dailyBrief = {
           "text": "Scientists give robots glowing skin that lights up with every move",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
-        },
-        {
-          "text": "Tiny wires that outperform copper could revolutionize computer chips",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
-        },
-        {
-          "text": "AI beats humans at creative writing but has one surprising weakness",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-          "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Isra…",
+          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-          "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safel…",
+          "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+          "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain e…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
         }
       ],
       "briefs": [
         {
-          "text": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+          "text": "Afghanistan: ‘More and more children are going to die’ as clinics close",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
         },
         {
-          "text": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+          "text": "Anti-migrant sentiment growing worldwide: IOM chief",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025"
         },
         {
-          "text": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+          "text": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
         },
         {
-          "text": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in…",
+          "text": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appea…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "01:00",
-          "title": "Global post-election report",
-          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb…",
+          "time": "19:30",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
-          "url": "https://openai.com/index/global-post-election-report"
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
         },
         {
           "priority": "重点看点 02",
-          "time": "17:40",
-          "title": "These 10 charts show what changed in AI in 2026",
-          "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world,…",
+          "time": "16:00",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client ru…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
         }
       ],
       "briefs": [
         {
-          "text": "PerfectTed is making AI everyone’s advantage",
+          "text": "Introducing GPT-Live-1.2 with full-duplex video",
           "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/perfectted"
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
         },
         {
-          "text": "Bots have taken over the internet. The data confirms it",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+          "text": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
         },
         {
-          "text": "Modernizing enterprise infrastructure for AI",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+          "text": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/qodo"
         },
         {
-          "text": "Making data security an advantage in the AI era",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+          "text": "Market beyond your means",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/market-beyond-your-means"
         }
       ]
     },
@@ -218,43 +218,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "22:00",
-          "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-          "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. I…",
+          "time": "07:39",
+          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional p…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
-          "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models"
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:07",
-          "title": "High-NA EUV: Up In Stitches",
-          "summary": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post H…",
+          "time": "07:20",
+          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/high-na-euv-up-in-stitches/"
+          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/"
         }
       ],
       "briefs": [
         {
-          "text": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+          "text": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/"
+          "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/"
         },
         {
-          "text": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+          "text": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Desig…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/"
+          "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/"
         },
         {
-          "text": "Does Photonics Have a Moore’s Law?",
+          "text": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (Ge…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/does-photonics-have-a-moores-law/"
+          "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/"
         },
         {
-          "text": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+          "text": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/"
+          "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-          "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Isra…",
+          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-          "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safel…",
+          "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+          "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain e…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
         }
       ],
       "briefs": [
         {
-          "text": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+          "text": "Afghanistan: ‘More and more children are going to die’ as clinics close",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
         },
         {
-          "text": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+          "text": "Anti-migrant sentiment growing worldwide: IOM chief",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025"
         },
         {
-          "text": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+          "text": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
         },
         {
-          "text": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in…",
+          "text": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appea…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "02:57",
-          "title": "关于与四川翠融企业管理有限责任公司签署股权挂牌转让意向协议书进展暨完成工商变更登记的公告 - Moomoo",
-          "summary": "关于与四川翠融企业管理有限责任公司签署股权挂牌转让意向协议书进展暨完成工商变更登记的公告 Moomoo",
+          "time": "00:20",
+          "title": "汇通能源（600605）股东西藏德锦企业管理有限责任公司质押85万股，占总股本0.41% - Sohu",
+          "summary": "汇通能源（600605）股东西藏德锦企业管理有限责任公司质押85万股，占总股本0.41% Sohu",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFJoQmpSNWtqTWVWMnNVb25jcDBZeWtZalk4ZlVkTkpHUGtDVWN1eWx3cWFDZTBuZnJiakI3MU9NMlhnNG9weGdqWEtyNkpjMmZMWXFmWkxxN2ZzUzZMekxUZUZXcUxlY2J2dk11Nkx5bWFCdS05MURGdXpKR1JCb2pwU2htRE9rUEpYM1UtU0N5YmxQcHJkNWwwY1hnc2lYYjVQaEdETTItTW1QMFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnd1RWFISFZFX1FUYVkwZUFGOHBVN0VRa1Y3SERwOWVkbnVJaE9kSDlkbDU0VDhyLWEwQ2dMcWdvWDkyNFR6MGZlQWhHdWRoRzE1V3hiTVlpQ2hHNHY4bXBCMWt6Y29OYnF1NzBFVlNSdGpCdVFiQjVoajBRM2JDZFVpM25TSjRZ?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "00:07",
-          "title": "Keeper 调查发现企业管理 AI 智能体访问权限存在漏洞 - Unite.AI",
-          "summary": "Keeper 调查发现企业管理 AI 智能体访问权限存在漏洞 Unite.AI",
+          "time": "22:04",
+          "title": "晶方科技(603005):晶方科技控股子公司管理制度（2026年12月） - 中财网",
+          "summary": "晶方科技(603005):晶方科技控股子公司管理制度（2026年12月） 中财网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWxuZEphUnQ0dndvSThsSEx2dFF1alhSSm1LYlhSRzBRcUE0WjNQZ2h3bXBneS1OQjNBS19ySGNMd2JVa0RlbWRzNHpiVTZybTNVWnJFcldSUkZCR1ltQVNSQV9kMVZzOURFaGdoanpBYkJlOHY0SUlZdVJFeFFIVnNaQS1ZYmxv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYlI4VHU4c1NGNVJqV25RZmZnMEdSWUtHVUtrNUNnb3ZoNFhyaThoaXlCVXF3cGd4Tmd0enhPLVVickxBVnhXRVhmWVduMTl0OTNHQ1J3?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "DeepSeek，投资了一位95后|股东|企业管理|中科大|温宇|俞涛 - 新浪财经_金融信息服务商",
+          "text": "网传“大同市云冈区云通企业管理有限责任公司招聘公告”不实 - 凤凰网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zaVZWZmVNT2VzbjRhY0R3aXRGS2JXaGRSQjNxZjF1WTlMWThGbzB0OFh1ZnlnZnVxWjJEZmxaQ0RKczVTTlpJYVhhWFBWajFiZWZFN1J6cVdEN2lFejZiU3ROS242SHY1Z1lrdm9pcGRqUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vRERtNWhTZmRiUGVkVXlHU2tTZ1JuSmN4T25MekR5MVJ4anFiaWg0OUNoNGZfS1FiQmJyZHZiR2kxcmpKV3VfbGZOVEM?oc=5"
         },
         {
-          "text": "柳钢股份(601003):柳钢股份子公司管理制度（2026年12月） - 中财网",
+          "text": "苏州警方：一男子造谣中际旭创公司管理层被行拘 - 京报网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01d0tQcTNtdWpIZ0FBX1F3cDVjWE1zZW1iMGJXVEdEX0JaMjZpSTlsMmc1MnhoNWVlby1OdUdPUjhBNGw3QkQ4R2phRk9HNjBQVDJvdlRn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAya0JIbG9tRzd1bjNfQXk3a0RrZF9xb3dsU0JZSkE5TEdoZHdTcXJ2UlV0Vjg1STROUEh5Q1AtVnd6RTJVaFhZN0cwSkptRE5XWXhtOGtZX1ozMkFqY3c?oc=5"
         },
         {
-          "text": "星巴克CEO称公司战略转型计划已变为增长计划 - 壹览商业",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nTm9Cb2sxUGRnTC0yVUozSk1Ed0JrQXU3RHFNWlBWb0Z2RE9YYVktb3JCbVRQMjNRTVhPMmx2OE80Y0E0ZncxVGRmZG0?oc=5"
+          "text": "关于与四川翠融企业管理有限责任公司签署股权挂牌转让意向协议书进展暨完成工商变更登记的公告 - Moomoo",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFJoQmpSNWtqTWVWMnNVb25jcDBZeWtZalk4ZlVkTkpHUGtDVWN1eWx3cWFDZTBuZnJiakI3MU9NMlhnNG9weGdqWEtyNkpjMmZMWXFmWkxxN2ZzUzZMekxUZUZXcUxlY2J2dk11Nkx5bWFCdS05MURGdXpKR1JCb2pwU2htRE9rUEpYM1UtU0N5YmxQcHJkNWwwY1hnc2lYYjVQaEdETTItTW1QMFE?oc=5"
         },
         {
-          "text": "打包饭菜被罚绩效，企业管理别失分寸 - 新湖南",
+          "text": "天龙股份：关于与四川翠融企业管理有限责任公司签署股权挂牌转让意向协议书进展暨完成工商变更登记的公告 - Moomoo",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95T3dRb2I5ak01V01jaERiS0NiSDQza19Qc3k2Rk1QeWJPQ04tZG44RlNNajIyNTNtcEZTaEh3S1l4ZV9MN09jVFBUbXBPZ1hQem1PQm1YSE83a2JSUjhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVJteTlrX1pwTXhvZVJDanI5V0s4ZmdERjhJOHR1TjIzYTR6U2hxazBVX0tlYTI3ak9VaUlSQTdDM1JiQVN5WEdyQk9uTUpkSnJVaGhVaFJ1aVpLTUVXYUt2Szh4blVYaGdZRTZhWUFQdDZpTElueEVmMXc3aFEwUDk4VnBZeG83enoxZDJHbkdsX2ItUEY2SG5NZVZndWtzREt1NEItSTJYUU9m?oc=5"
         }
       ]
     }
