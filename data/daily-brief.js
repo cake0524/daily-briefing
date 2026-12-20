@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月19日",
+  "publishDate": "2026年12月20日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "【视频】10万级买合资新能源，大众“5系”怎么选？ - 汽车之家",
+      "title": "2026年大五座新能源SUV三车横评：小鹏MONA L05、深蓝S07、零跑C…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "Internet Governance Forum closes with c…",
+      "title": "Deepfakes: When proving the truth becom…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "10:06",
-          "title": "【视频】10万级买合资新能源，大众“5系”怎么选？ - 汽车之家",
-          "summary": "【视频】10万级买合资新能源，大众“5系”怎么选？ 汽车之家",
+          "time": "08:30",
+          "title": "2026年大五座新能源SUV三车横评：小鹏MONA L05、深蓝S07、零跑C11谁更懂年轻家庭 - 手机新浪网",
+          "summary": "2026年大五座新能源SUV三车横评：小鹏MONA L05、深蓝S07、零跑C11谁更懂年轻家庭 手机新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GRmdrcU1OdEdzNmhid3lrTTg5S2xCTUd0Mkl6UWgxY2hIR0l0SlZtc3ZFaFU2clRhdVhFOEVFVG9UR0lQQ2FUWkt5Y1pWNnVlNl92Vkc2MURLNUU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNVN6SDgxY2ltSXhJdFVEeG14eTNmYUNCXzN4VnR2cG00eEtjSXRqN3d5c2ZTYk41aHRQRTFkZkJyakRyNU5ZYlNleURnUEt1M2ZFMkluQUx4bVhKS1Rv?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "10:02",
-          "title": "第一次买新能源，先看这6点 - 汽车之家",
-          "summary": "第一次买新能源，先看这6点 汽车之家",
+          "time": "08:26",
+          "title": "750万千瓦指标只投产60万 华润新能源的海风账本先卡在现金流 - 同花顺",
+          "summary": "750万千瓦指标只投产60万 华润新能源的海风账本先卡在现金流 同花顺",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhc2M5X0dWbkFHdGY4a2pSZlVvNGQ5d0JuSUhoWjZGSUMwa01jbWhtUi0ya0hORjdzR2pJdFc1VjA1QmxMM3Q3R1dFUHA1YU1OQlJ6T0xPeC1EQW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNMDVfSkV2aFRVUk5RRGxfbElkejBBazFwNHNrZ1hQbVJDOFlFSDdBVXdRb1Rkd1hVQldPTm1IY09MOWVQY2ZUQXczbVIxRkRsV3I0RkZ0SmNFSnpQQmNrcw?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "15万级大五座横评：小鹏MONA L05、零跑C11、深蓝S07、海狮06，谁把全家出行做成了标配？+FAQ - 新浪网",
+          "text": "新能源重卡渗透率逼近40%！宇通客车拟6.82亿元收购宇通商用车，能否挤进重卡头部阵营？ - 新浪财经",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GWXBFMDQteFVDZjJKYkFGTDlPVUJKcG1VajJpeTdIZ3FJVmNKSXM0dFFSWlRHZGt0bTlONDZlLWR4UGI5Zldya1RpR3BNM3M1YWkxV1FGbUFpQURFMzFpTklweFhseTBIMy1mRGZNQ0VuZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zbVRRa3JXdmM2d1NPT0lGeGV0bi14alNEdnNfck5wLXJzQzZ3cTlieHRURkJVSFFxeTEwMFpCR0pPSTk2dFVLeWI4OEw3bUtfZGo0Y2oyeG5OdmRsN1gyQUZWWmRjeTl1SDhFSkFBSW43Y1g3Z0NoUA?oc=5"
         },
         {
-          "text": "“AI翻译官”入企 “数字员工”上岗——肇庆加快推动人工智能与制造业深度融合 - 新浪网",
+          "text": "北方买新能源后悔？72.6%渗透率说明问题 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SckFVdzI4Z3V1U0ljbllyY09PTk9DNTNfR1VKRlVBX2xKVEFkbUFMWWtueGMxRHJDVjJSWGRmUm5neVJfaVNIcmZqZGx3T3gwdzlBYU1rY3R0d0w4VTVWdm9YUUZpZUJmbEExSnk3VDRsM0Y4RjJmR2NSekZfZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GbUpEdVhJM0VfSkg3V3FFaHFDTWhRaVR6MTZMZ1VKR1gtMTdkcXd1NXN1alM5cktQSmUwSlRXaVVqUjR5cEhEMnJPRmNYWENta2xrX0g0MmtHMDF1WWFlX3NYbklGQjRKQkVr?oc=5"
         },
         {
-          "text": "12月车市预计零售182万辆 新能源渗透率68.1% 年末有哪些变化？ - 汽车之家",
+          "text": "北方人买新能源车，一定会后悔？车主：肯定后悔，但和油车没关系 - 凤凰网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzSWk5aTU5LV83ODA2UzZXVXJjTDhDRUNVbGxEb3hva1NkVnBuMXZfVFlRb1hpQlViMUN0YmdlSDBCcnVpOGRDQ1kzWE1fNjBTbDNoWGJ2MGp4M2ktWi1OUW1qOVVZVEI2SWIw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04QzNMUnJwbjZkbG5lWkVlOWlFU3hwRHo3SnR4eUtpQVVnM0JsVUZqRlQ0MW1jdG1jQjhadXVaY3FkR2o1TF9xdVB6Zng?oc=5"
         },
         {
-          "text": "11月新能源销量205万：同比增12.5%，出口占比超50% - 网通社汽车",
+          "text": "4款近期合资新能源SUV横评：15万级到26.99万起，低配够用吗？+FAQ - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSTlDVExna3VXVFNqdHJGYURJa2FPQ0p1Q3RxVHZIY1NUZW1GNzJLbmQ4UFpoeHlDaXBDUDN0eGkxeVlwSWVqQ3M4bzFrVi1OS2V4X3ZDX3R1NWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MOFdvYXM1S2FMaHBXeUdYcEtNOWFjTDE4Q0N2bVViQl9vRV9Oa2Q2Yk9NeHdvR3JiT3hzNzFSLWRRRF9jbHhNV3BWQUl2b1FhcUpjNjFhNmY3dDdwU0JoeW1WSUxhMDdVdlZQUTBBcmh6QQ?oc=5"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-          "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the…",
+          "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+          "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-          "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain e…",
+          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+          "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away fro…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
         }
       ],
       "briefs": [
         {
+          "text": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+        },
+        {
+          "text": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
+        },
+        {
+          "text": "Guterres urges continued UN reform as he presents final UN80 progress report",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
+        },
+        {
           "text": "Afghanistan: ‘More and more children are going to die’ as clinics close",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
-        },
-        {
-          "text": "Anti-migrant sentiment growing worldwide: IOM chief",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025"
-        },
-        {
-          "text": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
-        },
-        {
-          "text": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appea…",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-          "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the…",
+          "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+          "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-          "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain e…",
+          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+          "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away fro…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
         }
       ],
       "briefs": [
         {
+          "text": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+        },
+        {
+          "text": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
+        },
+        {
+          "text": "Guterres urges continued UN reform as he presents final UN80 progress report",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
+        },
+        {
           "text": "Afghanistan: ‘More and more children are going to die’ as clinics close",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
-        },
-        {
-          "text": "Anti-migrant sentiment growing worldwide: IOM chief",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025"
-        },
-        {
-          "text": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
-        },
-        {
-          "text": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appea…",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
         }
       ]
     },
@@ -314,24 +314,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "00:20",
-          "title": "汇通能源（600605）股东西藏德锦企业管理有限责任公司质押85万股，占总股本0.41% - Sohu",
-          "summary": "汇通能源（600605）股东西藏德锦企业管理有限责任公司质押85万股，占总股本0.41% Sohu",
+          "time": "11:18",
+          "title": "证监会发公告禁潘廸生参与上市公司管理及证券交易3年｜即时新闻｜中港台｜on.cc东网 - on.cc東網",
+          "summary": "证监会发公告禁潘廸生参与上市公司管理及证券交易3年｜即时新闻｜中港台｜on.cc东网 on.cc東網",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVExjM0UtUUZxU0F2cXAzRW1WMWNlQlVmdUp5MjFKQVpZXzZNaEh1WDFVTk00NkhvLXIzSjJJN0JWdnJKcXVVa1BfeVRJTm1HWHhUVFUtY0tzVHJUQTJnTFJMeW5qVlNyQTNoWHFsTkdJVU55N3lmbk1kR3JOd3FwNXhHeUo4bF9SWGV4TEhmQ2xIRFJHSk14ZA?oc=5"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "02:53",
+          "title": "瑞凌股份等成立企业管理咨询公司 含AI相关业务 - TradingView",
+          "summary": "瑞凌股份等成立企业管理咨询公司 含AI相关业务 TradingView",
+          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02MzliVEtmYWRUZEJyclRpMWd1Z0JmSmdjWnpjNENVRW54d1ZMRlRPUVBwcWVCaEZkZllwVk92dWNBbWJQNDNoek5HUUlvb2N6ZWpPTmtabWhzVE1WRXgyRlB0VDBnVDNac3c?oc=5"
+        }
+      ],
+      "briefs": [
+        {
+          "text": "汇通能源（600605）股东西藏德锦企业管理有限责任公司质押85万股，占总股本0.41% - Sohu",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnd1RWFISFZFX1FUYVkwZUFGOHBVN0VRa1Y3SERwOWVkbnVJaE9kSDlkbDU0VDhyLWEwQ2dMcWdvWDkyNFR6MGZlQWhHdWRoRzE1V3hiTVlpQ2hHNHY4bXBCMWt6Y29OYnF1NzBFVlNSdGpCdVFiQjVoajBRM2JDZFVpM25TSjRZ?oc=5"
         },
         {
-          "priority": "重点看点 02",
-          "time": "22:04",
-          "title": "晶方科技(603005):晶方科技控股子公司管理制度（2026年12月） - 中财网",
-          "summary": "晶方科技(603005):晶方科技控股子公司管理制度（2026年12月） 中财网",
-          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "text": "晶方科技(603005):晶方科技控股子公司管理制度（2026年12月） - 中财网",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYlI4VHU4c1NGNVJqV25RZmZnMEdSWUtHVUtrNUNnb3ZoNFhyaThoaXlCVXF3cGd4Tmd0enhPLVVickxBVnhXRVhmWVduMTl0OTNHQ1J3?oc=5"
-        }
-      ],
-      "briefs": [
+        },
         {
           "text": "网传“大同市云冈区云通企业管理有限责任公司招聘公告”不实 - 凤凰网",
           "source": "Google News 企业管理",
@@ -341,16 +351,6 @@ window.dailyBrief = {
           "text": "苏州警方：一男子造谣中际旭创公司管理层被行拘 - 京报网",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAya0JIbG9tRzd1bjNfQXk3a0RrZF9xb3dsU0JZSkE5TEdoZHdTcXJ2UlV0Vjg1STROUEh5Q1AtVnd6RTJVaFhZN0cwSkptRE5XWXhtOGtZX1ozMkFqY3c?oc=5"
-        },
-        {
-          "text": "关于与四川翠融企业管理有限责任公司签署股权挂牌转让意向协议书进展暨完成工商变更登记的公告 - Moomoo",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFJoQmpSNWtqTWVWMnNVb25jcDBZeWtZalk4ZlVkTkpHUGtDVWN1eWx3cWFDZTBuZnJiakI3MU9NMlhnNG9weGdqWEtyNkpjMmZMWXFmWkxxN2ZzUzZMekxUZUZXcUxlY2J2dk11Nkx5bWFCdS05MURGdXpKR1JCb2pwU2htRE9rUEpYM1UtU0N5YmxQcHJkNWwwY1hnc2lYYjVQaEdETTItTW1QMFE?oc=5"
-        },
-        {
-          "text": "天龙股份：关于与四川翠融企业管理有限责任公司签署股权挂牌转让意向协议书进展暨完成工商变更登记的公告 - Moomoo",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVJteTlrX1pwTXhvZVJDanI5V0s4ZmdERjhJOHR1TjIzYTR6U2hxazBVX0tlYTI3ak9VaUlSQTdDM1JiQVN5WEdyQk9uTUpkSnJVaGhVaFJ1aVpLTUVXYUt2Szh4blVYaGdZRTZhWUFQdDZpTElueEVmMXc3aFEwUDk4VnBZeG83enoxZDJHbkdsX2ItUEY2SG5NZVZndWtzREt1NEItSTJYUU9m?oc=5"
         }
       ]
     }
