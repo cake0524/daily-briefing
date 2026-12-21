@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月20日",
+  "publishDate": "2026年12月21日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "2026年大五座新能源SUV三车横评：小鹏MONA L05、深蓝S07、零跑C…",
+      "title": "中国首列锂电池通用集装箱专列开行 - 新浪财经_金融信息服务商",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "Deepfakes: When proving the truth becom…",
+      "title": "The courage to speak out and defend hum…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "08:30",
-          "title": "2026年大五座新能源SUV三车横评：小鹏MONA L05、深蓝S07、零跑C11谁更懂年轻家庭 - 手机新浪网",
-          "summary": "2026年大五座新能源SUV三车横评：小鹏MONA L05、深蓝S07、零跑C11谁更懂年轻家庭 手机新浪网",
+          "time": "10:03",
+          "title": "中国首列锂电池通用集装箱专列开行 - 新浪财经_金融信息服务商",
+          "summary": "中国首列锂电池通用集装箱专列开行 新浪财经_金融信息服务商",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNVN6SDgxY2ltSXhJdFVEeG14eTNmYUNCXzN4VnR2cG00eEtjSXRqN3d5c2ZTYk41aHRQRTFkZkJyakRyNU5ZYlNleURnUEt1M2ZFMkluQUx4bVhKS1Rv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdDBaaFZUZEpwc1JQZjZoZlR4bk9keE5tUjdLUUFEWW5zbWdRQXh0ekJPWDBhdzVRWENUSTB1OFYzMVd1NkY2c0pORDB0NWY5UUNkMW9jNmpycmJfRHJqbElxUUM1cFhmZG9VZ05HVl9oa1pMMU1lRG1lQ3RrUUo1a3o2ZUhQTHNfc2RrYU5GY09ndF9Mbzh4aGxqSU1DQ1FyN0MtMHI2UjFTb2hiNkNaR0prVUdUVUN2bm9ZVklrSG5EUHpQenpCUnlMZ0hXdUtVenZ6RzJ3?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "08:26",
-          "title": "750万千瓦指标只投产60万 华润新能源的海风账本先卡在现金流 - 同花顺",
-          "summary": "750万千瓦指标只投产60万 华润新能源的海风账本先卡在现金流 同花顺",
+          "time": "10:02",
+          "title": "新能源汽车将有-智驾险-,首批372款车型先行试点 - 汽车之家",
+          "summary": "新能源汽车将有-智驾险-,首批372款车型先行试点 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNMDVfSkV2aFRVUk5RRGxfbElkejBBazFwNHNrZ1hQbVJDOFlFSDdBVXdRb1Rkd1hVQldPTm1IY09MOWVQY2ZUQXczbVIxRkRsV3I0RkZ0SmNFSnpQQmNrcw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TVHhPY3ZuaV95V00yRHI2N3pTMXV1MzMxUFllWjl5YVRpX2pmcjUzOWJKZWRFUU1SamVmV1ZxZURncHgxRU5zdklqTDFNaXVMM2dhX1hhS3NobmktRDA3c3oxRUo2NnhRUk9V?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "新能源重卡渗透率逼近40%！宇通客车拟6.82亿元收购宇通商用车，能否挤进重卡头部阵营？ - 新浪财经",
+          "text": "低滚阻胎推荐怎么选？2026年5强实测，新能源续航多跑40公里+FAQ - 手机新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zbVRRa3JXdmM2d1NPT0lGeGV0bi14alNEdnNfck5wLXJzQzZ3cTlieHRURkJVSFFxeTEwMFpCR0pPSTk2dFVLeWI4OEw3bUtfZGo0Y2oyeG5OdmRsN1gyQUZWWmRjeTl1SDhFSkFBSW43Y1g3Z0NoUA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82amhMYnRSQjdWR1ZOMGRMTlRlVmZwUk5RbG4wcS1BWHN4NVZYdzdIdVFldzZPelZyUUpnVEYyNE1PTmtQZEJnSGM3MzhZRU9QcDhuM2VrSTRXVTBBa0xB?oc=5"
         },
         {
-          "text": "北方买新能源后悔？72.6%渗透率说明问题 - 汽车之家",
+          "text": "开局起步“十五五”丨绥化：做强新能源与生物质基地 稳步推进经济社会绿色转型 - 搜狐网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GbUpEdVhJM0VfSkg3V3FFaHFDTWhRaVR6MTZMZ1VKR1gtMTdkcXd1NXN1alM5cktQSmUwSlRXaVVqUjR5cEhEMnJPRmNYWENta2xrX0g0MmtHMDF1WWFlX3NYbklGQjRKQkVr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWk5tZHZudXVZSnFValhLZFFaQWpKOWNEMFJSVDcwVlgwbXhJV2NvYXFlZDZGX2FvdzZleWZ1RHVDc2xlb2l2Z2R2N3JDU1JEVVc0bHdfb0YyV0NYN0F1dS1KSk5LLXM1ODMtdGx5a1RfZWU2Q0RzRTBZclpJR2JPUnBCQWJwdml1?oc=5"
         },
         {
-          "text": "北方人买新能源车，一定会后悔？车主：肯定后悔，但和油车没关系 - 凤凰网",
+          "text": "柴达木新能源大基地配套煤电项目开工 为清洁能源外送添“稳定器” - 搜狐网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04QzNMUnJwbjZkbG5lWkVlOWlFU3hwRHo3SnR4eUtpQVVnM0JsVUZqRlQ0MW1jdG1jQjhadXVaY3FkR2o1TF9xdVB6Zng?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS1hpbGpWREVjRU5TaEhoLTh0S1BjWFBETGJ3SE9qU3pMajR0T3J0YXdsa0VLaXM4YXl1Y1Y4VkNLUUJtTnRyVHpDd0ZOdGF0N3FVSnRqZUR4b01OLUY2NTIwUGpzLVRxb1dVXzFHZXZsU0xWY3lLOXFNRU1xMkp1dkF4VE5xWHIzWEYxQw?oc=5"
         },
         {
-          "text": "4款近期合资新能源SUV横评：15万级到26.99万起，低配够用吗？+FAQ - 新浪网",
+          "text": "建成及在建锂电池产能超122GWh！枣庄加快建设中国新能源电池名城 - 碳索储能网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MOFdvYXM1S2FMaHBXeUdYcEtNOWFjTDE4Q0N2bVViQl9vRV9Oa2Q2Yk9NeHdvR3JiT3hzNzFSLWRRRF9jbHhNV3BWQUl2b1FhcUpjNjFhNmY3dDdwU0JoeW1WSUxhMDdVdlZQUTBBcmh6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50QVQ4UjZJQlc0T3hNakwtcmdpdWxDQ3hMcEpyUlVSYktoenRlRnJhRm1fSUswM0VuZ1hMVUV6TmpxUC15R3kxbGUxZFdoU00yYjVzVVVPRHlDaWdnUnh6aA?oc=5"
         }
       ]
     },
@@ -123,23 +123,28 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
+          "title": "The courage to speak out and defend human rights",
+          "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive societ…",
+          "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "20:00",
           "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
           "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "20:00",
-          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-          "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away fro…",
-          "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
         }
       ],
       "briefs": [
+        {
+          "text": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
+        },
         {
           "text": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
           "source": "United Nations News",
@@ -154,11 +159,6 @@ window.dailyBrief = {
           "text": "Guterres urges continued UN reform as he presents final UN80 progress report",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
-        },
-        {
-          "text": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
         }
       ]
     },
@@ -267,23 +267,28 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
+          "title": "The courage to speak out and defend human rights",
+          "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive societ…",
+          "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "20:00",
           "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
           "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "20:00",
-          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-          "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away fro…",
-          "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
         }
       ],
       "briefs": [
+        {
+          "text": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
+        },
         {
           "text": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
           "source": "UN News",
@@ -298,11 +303,6 @@ window.dailyBrief = {
           "text": "Guterres urges continued UN reform as he presents final UN80 progress report",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169031"
-        },
-        {
-          "text": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027"
         }
       ]
     },
@@ -314,24 +314,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:18",
-          "title": "证监会发公告禁潘廸生参与上市公司管理及证券交易3年｜即时新闻｜中港台｜on.cc东网 - on.cc東網",
-          "summary": "证监会发公告禁潘廸生参与上市公司管理及证券交易3年｜即时新闻｜中港台｜on.cc东网 on.cc東網",
+          "time": "03:59",
+          "title": "美心翼申（920833.BJ）新增一起对外投资，被投资公司为泰州金鼎企业管理有限公司_公司新闻 - 证券之星",
+          "summary": "美心翼申（920833.BJ）新增一起对外投资，被投资公司为泰州金鼎企业管理有限公司_公司新闻 证券之星",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVExjM0UtUUZxU0F2cXAzRW1WMWNlQlVmdUp5MjFKQVpZXzZNaEh1WDFVTk00NkhvLXIzSjJJN0JWdnJKcXVVa1BfeVRJTm1HWHhUVFUtY0tzVHJUQTJnTFJMeW5qVlNyQTNoWHFsTkdJVU55N3lmbk1kR3JOd3FwNXhHeUo4bF9SWGV4TEhmQ2xIRFJHSk14ZA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80dHVPYmxqMzBINkZ6S29nM1hLWjFxNTBVcXRwNTJTUzRWdmhrTFBtRXBVUDNJTWlnWHdwUFVFVTVNZGg2c3pJeFZfSzlGTmlISXk0cG9OX3lWQWZ5eFpNdnhqelg?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "02:53",
-          "title": "瑞凌股份等成立企业管理咨询公司 含AI相关业务 - TradingView",
-          "summary": "瑞凌股份等成立企业管理咨询公司 含AI相关业务 TradingView",
+          "time": "07:07",
+          "title": "刀百刀会——拆解老王的拼多多商业分析- 大东亚团结智库 - Howl.link",
+          "summary": "刀百刀会——拆解老王的拼多多商业分析- 大东亚团结智库 Howl.link",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02MzliVEtmYWRUZEJyclRpMWd1Z0JmSmdjWnpjNENVRW54d1ZMRlRPUVBwcWVCaEZkZllwVk92dWNBbWJQNDNoek5HUUlvb2N6ZWpPTmtabWhzVE1WRXgyRlB0VDBnVDNac3c?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CUHMzS2dLRjRiQklnUWowZ2dGRVlBeUxvOWxVTmdGYngzd1U5WTlPdThxeXlDUkllTzQ0?oc=5"
         }
       ],
       "briefs": [
+        {
+          "text": "黄群慧：使命导向企业理论与国有企业战略使命评价制度 | 『国情讲坛』实录 - 风闻",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NTFDWVFWMGJ3Vi0tUEt0c1NMVmU4c214Tkl6VVFwX0lOVWNWTVFrSDktdVpEMHZpcFd6VkFHZm13Q05zQ0VBR2d6ejJlZTBvSzdHX3lub2QwV3c?oc=5"
+        },
+        {
+          "text": "瑞凌股份等成立企业管理咨询公司 含AI相关业务 - TradingView",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02MzliVEtmYWRUZEJyclRpMWd1Z0JmSmdjWnpjNENVRW54d1ZMRlRPUVBwcWVCaEZkZllwVk92dWNBbWJQNDNoek5HUUlvb2N6ZWpPTmtabWhzVE1WRXgyRlB0VDBnVDNac3c?oc=5"
+        },
         {
           "text": "汇通能源（600605）股东西藏德锦企业管理有限责任公司质押85万股，占总股本0.41% - Sohu",
           "source": "Google News 企业管理",
@@ -341,16 +351,6 @@ window.dailyBrief = {
           "text": "晶方科技(603005):晶方科技控股子公司管理制度（2026年12月） - 中财网",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYlI4VHU4c1NGNVJqV25RZmZnMEdSWUtHVUtrNUNnb3ZoNFhyaThoaXlCVXF3cGd4Tmd0enhPLVVickxBVnhXRVhmWVduMTl0OTNHQ1J3?oc=5"
-        },
-        {
-          "text": "网传“大同市云冈区云通企业管理有限责任公司招聘公告”不实 - 凤凰网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vRERtNWhTZmRiUGVkVXlHU2tTZ1JuSmN4T25MekR5MVJ4anFiaWg0OUNoNGZfS1FiQmJyZHZiR2kxcmpKV3VfbGZOVEM?oc=5"
-        },
-        {
-          "text": "苏州警方：一男子造谣中际旭创公司管理层被行拘 - 京报网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAya0JIbG9tRzd1bjNfQXk3a0RrZF9xb3dsU0JZSkE5TEdoZHdTcXJ2UlV0Vjg1STROUEh5Q1AtVnd6RTJVaFhZN0cwSkptRE5XWXhtOGtZX1ozMkFqY3c?oc=5"
         }
       ]
     }
