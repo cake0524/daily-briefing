@@ -1,14 +1,14 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月21日",
+  "publishDate": "2026年12月22日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "中国首列锂电池通用集装箱专列开行 - 新浪财经_金融信息服务商",
+      "title": "40万级六座新能源SUV后排独立追剧怎么选？问界新M8、蔚来ES8、理想L9、…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "AI could spot early signs of Alzheimer’…",
+      "title": "A stunning breakthrough could transform…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "10:03",
-          "title": "中国首列锂电池通用集装箱专列开行 - 新浪财经_金融信息服务商",
-          "summary": "中国首列锂电池通用集装箱专列开行 新浪财经_金融信息服务商",
+          "time": "11:53",
+          "title": "40万级六座新能源SUV后排独立追剧怎么选？问界新M8、蔚来ES8、理想L9、乐道L90四车横评+FAQ - 手机新浪网",
+          "summary": "40万级六座新能源SUV后排独立追剧怎么选？问界新M8、蔚来ES8、理想L9、乐道L90四车横评+FAQ 手机新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdDBaaFZUZEpwc1JQZjZoZlR4bk9keE5tUjdLUUFEWW5zbWdRQXh0ekJPWDBhdzVRWENUSTB1OFYzMVd1NkY2c0pORDB0NWY5UUNkMW9jNmpycmJfRHJqbElxUUM1cFhmZG9VZ05HVl9oa1pMMU1lRG1lQ3RrUUo1a3o2ZUhQTHNfc2RrYU5GY09ndF9Mbzh4aGxqSU1DQ1FyN0MtMHI2UjFTb2hiNkNaR0prVUdUVUN2bm9ZVklrSG5EUHpQenpCUnlMZ0hXdUtVenZ6RzJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41bi1fRUtGTjlJY1ZZR0puX2NUb3FzNE5IRW1EU3Y5c1h6cXJRQ1ZGbU5ZZUtDZFpOb3ItZDBVM3EtWTdnZ2ItdjhtWHIwWG9xNEtTX3p1N0F1T0RBUDRR?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "10:02",
-          "title": "新能源汽车将有-智驾险-,首批372款车型先行试点 - 汽车之家",
-          "summary": "新能源汽车将有-智驾险-,首批372款车型先行试点 汽车之家",
+          "time": "11:38",
+          "title": "满载通勤270km纯电续航，高山8和GL8新能源怎么选？ - 汽车之家",
+          "summary": "满载通勤270km纯电续航，高山8和GL8新能源怎么选？ 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TVHhPY3ZuaV95V00yRHI2N3pTMXV1MzMxUFllWjl5YVRpX2pmcjUzOWJKZWRFUU1SamVmV1ZxZURncHgxRU5zdklqTDFNaXVMM2dhX1hhS3NobmktRDA3c3oxRUo2NnhRUk9V?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX2NMU1gwamZIbHlGTndTZWRlYmp6a1NFRkRNODBMalJod0NOQXZ5cXoxQWxidDQtZ1dsbGhGWUJna2xSNWdaWU5SSl9IMnZMbjJGUHROMmV5OVk?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "低滚阻胎推荐怎么选？2026年5强实测，新能源续航多跑40公里+FAQ - 手机新浪网",
+          "text": "15万级大五座SUV横评：小鹏MONA L05、零跑C11、深蓝S07、海狮06谁更全能？+FAQ - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82amhMYnRSQjdWR1ZOMGRMTlRlVmZwUk5RbG4wcS1BWHN4NVZYdzdIdVFldzZPelZyUUpnVEYyNE1PTmtQZEJnSGM3MzhZRU9QcDhuM2VrSTRXVTBBa0xB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nY3RRcF9xaUJnaUZDaEZYRDRNMVRvTS1TVHJ1d2xrdGt4M2ZFVkZVWW02YTViUmZwSlFFXzZXV2M3XzdoWTN4eUdkdVZDMjNVaG1BYUpxZmtDR3Y2ZWdHdUFneTBpUnB4M19hWi1qUWc3dw?oc=5"
         },
         {
-          "text": "开局起步“十五五”丨绥化：做强新能源与生物质基地 稳步推进经济社会绿色转型 - 搜狐网",
+          "text": "蔚来正与光谷洽谈新能源零部件制造基地项目 - 手机新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWk5tZHZudXVZSnFValhLZFFaQWpKOWNEMFJSVDcwVlgwbXhJV2NvYXFlZDZGX2FvdzZleWZ1RHVDc2xlb2l2Z2R2N3JDU1JEVVc0bHdfb0YyV0NYN0F1dS1KSk5LLXM1ODMtdGx5a1RfZWU2Q0RzRTBZclpJR2JPUnBCQWJwdml1?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oMVVxS0Nab29VVXRRaUVLTEdnMmREeUVNU3VlUHpYWkFOeFQtNHU5c25mbE5lU3RJcHNOWWRBQ01MUzk4SG5zWTUzNA?oc=5"
         },
         {
-          "text": "柴达木新能源大基地配套煤电项目开工 为清洁能源外送添“稳定器” - 搜狐网",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS1hpbGpWREVjRU5TaEhoLTh0S1BjWFBETGJ3SE9qU3pMajR0T3J0YXdsa0VLaXM4YXl1Y1Y4VkNLUUJtTnRyVHpDd0ZOdGF0N3FVSnRqZUR4b01OLUY2NTIwUGpzLVRxb1dVXzFHZXZsU0xWY3lLOXFNRU1xMkp1dkF4VE5xWHIzWEYxQw?oc=5"
+          "text": "太重聚力高端装备新突破 - https://www.zhshbao.com/",
+          "source": "Google News 工业投资",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CbWpOTUVKRGhfMnhlOGQxYWFQUklGU3N0czNjaHo0bVc0cUotUm5zakxPbDdReS1IU3RqV0hWXzNQaUdfblpzTk5xSkl6Uml3WU41SURlRk5CQm15OHc?oc=5"
         },
         {
-          "text": "建成及在建锂电池产能超122GWh！枣庄加快建设中国新能源电池名城 - 碳索储能网",
+          "text": "锐胜M8新能源二手值得买吗？3个维度说清空间/价格/质保+FAQ - 手机新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50QVQ4UjZJQlc0T3hNakwtcmdpdWxDQ3hMcEpyUlVSYktoenRlRnJhRm1fSUswM0VuZ1hMVUV6TmpxUC15R3kxbGUxZFdoU00yYjVzVVVPRHlDaWdnUnh6aA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MT0FQcmVlZzdKWVM4d2VLWm1MTnVPWnVCS0w4VERpSkpKd2lsYnZ4M0RMVGs2OFAxOUw2N0pMUkhIY3EtUG9UU3NMWThqdlFpb0dSd0ZmdkVqZ3owQ1Aw?oc=5"
         }
       ]
     },
@@ -74,43 +74,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "20:53",
-          "title": "AI could spot early signs of Alzheimer’s in under a minute",
-          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzhei…",
+          "time": "10:44",
+          "title": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
+          "summary": "Scientists have developed a real-time holographic communication system that captures and reproduces actual li…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm"
         },
         {
           "priority": "重点看点 02",
-          "time": "18:47",
-          "title": "Your voice may reveal how fast your brain and body are aging",
-          "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging,…",
+          "time": "22:54",
+          "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+          "summary": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swappin…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm"
         }
       ],
       "briefs": [
         {
-          "text": "A clever physics trick could capture the sunlight that solar panels miss",
+          "text": "AI can predict your risk of death from just one photo of your face",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm"
         },
         {
-          "text": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+          "text": "A 72-year-old invention could unlock more powerful quantum computers",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm"
         },
         {
-          "text": "AI could help prevent rheumatoid arthritis before the pain begins",
+          "text": "AI could spot early signs of Alzheimer’s in under a minute",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
         },
         {
-          "text": "Scientists give robots glowing skin that lights up with every move",
+          "text": "Your voice may reveal how fast your brain and body are aging",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "19:30",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments…",
+          "time": "03:26",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in you…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/human-oversight-of-ai-research"
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
         },
         {
           "priority": "重点看点 02",
-          "time": "16:00",
-          "title": "How we built Intelligent UI in ChatGPT",
-          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client ru…",
+          "time": "22:00",
+          "title": "Introducing OpenAI Voyager",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabil…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+          "url": "https://openai.com/index/voyager"
         }
       ],
       "briefs": [
         {
-          "text": "Introducing GPT-Live-1.2 with full-duplex video",
+          "text": "GPT-Ada helps physicists make progress on decades-old problems",
           "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+          "url": "https://openai.com/index/gpt-ada-physics"
         },
         {
-          "text": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "text": "The next generation of game development",
           "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+          "url": "https://openai.com/index/next-generation-game-development"
         },
         {
-          "text": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
           "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/qodo"
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
         },
         {
-          "text": "Market beyond your means",
+          "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
           "source": "OpenAI",
-          "url": "https://openai.com/index/market-beyond-your-means"
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
         }
       ]
     },
@@ -218,43 +218,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "07:39",
-          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-          "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional p…",
+          "time": "02:37",
+          "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+          "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS vol…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/"
+          "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/"
         },
         {
           "priority": "重点看点 02",
-          "time": "07:20",
-          "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-          "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier…",
+          "time": "00:00",
+          "title": "The Top 6 Tech Policy Stories of 2026",
+          "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to exp…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/"
+          "source": "IEEE Spectrum Semiconductors",
+          "url": "https://spectrum.ieee.org/top-tech-policy-news-2026"
         }
       ],
       "briefs": [
         {
-          "text": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/"
+          "text": "China’s Memory-Chip Makers Will Take on the World in 2027",
+          "source": "IEEE Spectrum Semiconductors",
+          "url": "https://spectrum.ieee.org/chinese-memory-industry"
         },
         {
-          "text": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Desig…",
+          "text": "Five Levels of Agentic AI Autonomy (eBook)",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/"
+          "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/"
         },
         {
-          "text": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (Ge…",
+          "text": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/"
+          "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/"
         },
         {
-          "text": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+          "text": "Agentic Coverage Closure",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/"
+          "url": "https://semiengineering.com/agentic-coverage-closure/"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "03:59",
-          "title": "美心翼申（920833.BJ）新增一起对外投资，被投资公司为泰州金鼎企业管理有限公司_公司新闻 - 证券之星",
-          "summary": "美心翼申（920833.BJ）新增一起对外投资，被投资公司为泰州金鼎企业管理有限公司_公司新闻 证券之星",
+          "time": "07:41",
+          "title": "●泰安瑞泉置业有限公司管理人遗失临时 - 新浪财经_金融信息服务商",
+          "summary": "●泰安瑞泉置业有限公司管理人遗失临时 新浪财经_金融信息服务商",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80dHVPYmxqMzBINkZ6S29nM1hLWjFxNTBVcXRwNTJTUzRWdmhrTFBtRXBVUDNJTWlnWHdwUFVFVTVNZGg2c3pJeFZfSzlGTmlISXk0cG9OX3lWQWZ5eFpNdnhqelg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLUFhOWI5Z3F5MUw0ZkFud3h1NzZuQzZlYkc0eGN0R2hMYWFKUlh3ZG1aUVJDMmotV29ySE1YQ1BpT2JQNW4zY3dkRzllcGdvSzFUZ19TN1g3MTBZakx2ZEw3ZGktajRTOEJUU0RSNnNiN2ZwcUpyZURnTVVMVlNqMjA3aGJHX3FRYnVZOUhndmF6R2J2X2ZSWFdKM3Bjc3FLR0IxWTJXS056NS1EcFF5MkgwZWRUajliV18ydFpuMU9qd2hFMVVOUjQ1b0lBaG1FWlFlTjNxM1N4YXVPbnJjcXJLdl9hUFozaHZyN3pjZW1LVERhX1pXUEhOTWZaUHNNR3Z1UThUVDQwbEhhcUE?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "07:07",
-          "title": "刀百刀会——拆解老王的拼多多商业分析- 大东亚团结智库 - Howl.link",
-          "summary": "刀百刀会——拆解老王的拼多多商业分析- 大东亚团结智库 Howl.link",
+          "time": "19:08",
+          "title": "Stratex任命新任首席执行官，并调整公司战略。 - Mining Review Africa",
+          "summary": "Stratex任命新任首席执行官，并调整公司战略。 Mining Review Africa",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CUHMzS2dLRjRiQklnUWowZ2dGRVlBeUxvOWxVTmdGYngzd1U5WTlPdThxeXlDUkllTzQ0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05ZV9sMmNOalFVV3FfaGhfRG5SQVVmZ25DU0JoNjlxLVUwY05vM2h2YnFxQmNmWGE3Mm1WT2Ezd1BCUEwwaTIxWG9KYzJvQ3RJYVh2ZlpwRnVsT2hiVWQ3SVAtd3JFNkJyNnlXS244eFhFVWQ2eVJOZTUyZVrSAYQBQVVfeXFMT0NkQm51NkpTbjgwVzZMbFpRbjhqVGV0N3N1VmphcUlwSGJ0Nk5wSW9hUExZZDJLbnFIaFVsNXY2Mnh0RGdncDhZeWo0X004Y1ZCTlZEREowQnVDMUtVRV9JcjBFVEFmckZvMHRkTVExdWRhcjRhcjdFTkNzQWVtTGIzekhn?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "黄群慧：使命导向企业理论与国有企业战略使命评价制度 | 『国情讲坛』实录 - 风闻",
+          "text": "金煤科技（600844）股东内蒙古金睿泓吉企业管理有限责任公司质押2500万股，占总股本2.46% - 搜狐网",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnRxRDlkRGpwR09sWHhNY3dJTDgtUWdSUzR5OHpxdjI0ZEVONTZ5ZzlFYVJwZHJSejZrYUsyQUFPbC1vVjN2d3Fld0hCaTc5clktS19mRWJHVWhuQnZRd3Fpb1c4cnN4RjBUTHJ3T1hQRlQyaVhkRVlfeGpzTW5RWFB6TjcyQVVU?oc=5"
+        },
+        {
+          "text": "40 亿RWA龙头企业管理层撕逼，爱买游艇的77岁老太太想当CEO - BlockBeats",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zT2JpYS1sNjIxRFJYcWJxXzR2cU1lUnYtRHotYkdNSDlDZXdUNjNIRllrU1prejRYQzMwWUQ1cUcya2VZZ3JlRF9VSVJqTVdwQm5V?oc=5"
+        },
+        {
+          "text": "大联大：以供应链韧性与生态协同，共拓机器人产业新局 - 新浪财经",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NTFDWVFWMGJ3Vi0tUEt0c1NMVmU4c214Tkl6VVFwX0lOVWNWTVFrSDktdVpEMHZpcFd6VkFHZm13Q05zQ0VBR2d6ejJlZTBvSzdHX3lub2QwV3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISUJtQjNyaWR2Yzd3MWl2WnBDSEhyTjZrQ3F1ckZuTTBGM2gwd3ZXUmRuX1AtSDZXOE9kMXBveEpRNHA0VnNibnU0OUhmdWM5NTR5cG1LejFFalEtWXg2OHl3M01ybHJNcGpVOHpqTE00S1lqYVM2MUhCMnBWRGc?oc=5"
         },
         {
-          "text": "瑞凌股份等成立企业管理咨询公司 含AI相关业务 - TradingView",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02MzliVEtmYWRUZEJyclRpMWd1Z0JmSmdjWnpjNENVRW54d1ZMRlRPUVBwcWVCaEZkZllwVk92dWNBbWJQNDNoek5HUUlvb2N6ZWpPTmtabWhzVE1WRXgyRlB0VDBnVDNac3c?oc=5"
-        },
-        {
-          "text": "汇通能源（600605）股东西藏德锦企业管理有限责任公司质押85万股，占总股本0.41% - Sohu",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnd1RWFISFZFX1FUYVkwZUFGOHBVN0VRa1Y3SERwOWVkbnVJaE9kSDlkbDU0VDhyLWEwQ2dMcWdvWDkyNFR6MGZlQWhHdWRoRzE1V3hiTVlpQ2hHNHY4bXBCMWt6Y29OYnF1NzBFVlNSdGpCdVFiQjVoajBRM2JDZFVpM25TSjRZ?oc=5"
-        },
-        {
-          "text": "晶方科技(603005):晶方科技控股子公司管理制度（2026年12月） - 中财网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYlI4VHU4c1NGNVJqV25RZmZnMEdSWUtHVUtrNUNnb3ZoNFhyaThoaXlCVXF3cGd4Tmd0enhPLVVickxBVnhXRVhmWVduMTl0OTNHQ1J3?oc=5"
+          "text": "美国宾夕法尼亚州印第安纳大学商业分析专业中外合作办学硕士项目2026级开学典礼举行 - 北外新闻网",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtOG9KeE5EcFhTTW0tVjM1ejB2MFcxTjhlOUtJOFQyYUM4aGZweHZnN2RsSnk3R196YlBhNEdhbW9RYmt6c1JWYk5aX0NzV3JlbXc?oc=5"
         }
       ]
     }
