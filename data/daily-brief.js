@@ -1,14 +1,14 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月22日",
+  "publishDate": "2026年12月23日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "40万级六座新能源SUV后排独立追剧怎么选？问界新M8、蔚来ES8、理想L9、…",
+      "title": "政策解读《关于支持先进制造业高质量发展的若干措施的通知》 - 济南市人民政府",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "A stunning breakthrough could transform…",
+      "title": "This bacteria-powered computer gets mor…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:53",
-          "title": "40万级六座新能源SUV后排独立追剧怎么选？问界新M8、蔚来ES8、理想L9、乐道L90四车横评+FAQ - 手机新浪网",
-          "summary": "40万级六座新能源SUV后排独立追剧怎么选？问界新M8、蔚来ES8、理想L9、乐道L90四车横评+FAQ 手机新浪网",
+          "time": "11:18",
+          "title": "政策解读《关于支持先进制造业高质量发展的若干措施的通知》 - 济南市人民政府",
+          "summary": "政策解读《关于支持先进制造业高质量发展的若干措施的通知》 济南市人民政府",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41bi1fRUtGTjlJY1ZZR0puX2NUb3FzNE5IRW1EU3Y5c1h6cXJRQ1ZGbU5ZZUtDZFpOb3ItZDBVM3EtWTdnZ2ItdjhtWHIwWG9xNEtTX3p1N0F1T0RBUDRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0tqRko4SF9vUWxZaFBtdUlnZ1RNNVBiVEpFVGpZTTg0Q0V5OGtoWUtPRHVhejRNVjdTOGNDX2VHTXoyZ3VVVXRWa2oxVEttR2hXVDR6czRycFQ0WE0tZFJLS2ZrZExFZVFfdUh0eXNXaXBqb2t4S0RlNHl0M0FJMGJ1YnNsMERKWElVZnpCUmFRVjdCOGo2S2RsejBoSUpKXzV5Y2Q5VV9RRU8xWWhvZFoxTm01VFEx?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:38",
-          "title": "满载通勤270km纯电续航，高山8和GL8新能源怎么选？ - 汽车之家",
-          "summary": "满载通勤270km纯电续航，高山8和GL8新能源怎么选？ 汽车之家",
+          "time": "11:17",
+          "title": "前11月北京汽车产量达124.9万辆新能源车占近六成_中新社_北京分社 - 北京新闻",
+          "summary": "前11月北京汽车产量达124.9万辆新能源车占近六成_中新社_北京分社 北京新闻",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX2NMU1gwamZIbHlGTndTZWRlYmp6a1NFRkRNODBMalJod0NOQXZ5cXoxQWxidDQtZ1dsbGhGWUJna2xSNWdaWU5SSl9IMnZMbjJGUHROMmV5OVk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oRXFPZ1B0Vkt4Wk1wX1ZoZGNjTzgxOUJzNlVwSGk0c2poNzJCeGUyYjktY05RWjFCVXhfa3pHLWFDSHIxM09KUDNxUDZHVjZHUEYwZk4tUzJ2dkx3TmtKeDNpUFdsWGFT?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "15万级大五座SUV横评：小鹏MONA L05、零跑C11、深蓝S07、海狮06谁更全能？+FAQ - 新浪网",
+          "text": "河北交投新能源绿色碳中和乡村振兴ABS拟发行15.39亿元 更新为已反馈 - 观点网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nY3RRcF9xaUJnaUZDaEZYRDRNMVRvTS1TVHJ1d2xrdGt4M2ZFVkZVWW02YTViUmZwSlFFXzZXV2M3XzdoWTN4eUdkdVZDMjNVaG1BYUpxZmtDR3Y2ZWdHdUFneTBpUnB4M19hWi1qUWc3dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLOERWbEFWSXdMT1pGTHgza3NZaGRtUk9iRGZ2VWk3X0RTakcxWHM4WG9uNHVSWDZSZ3FDMnhkVVQzVWZSSVN1N0k1dE9OQ0dTWndrWUEwdXd1Wk5LYU5fUEdR?oc=5"
         },
         {
-          "text": "蔚来正与光谷洽谈新能源零部件制造基地项目 - 手机新浪网",
+          "text": "谁在领跑？万亿GDP城市制造业竞速：合肥“狂飙”、京沪冲高 - 21财经",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oMVVxS0Nab29VVXRRaUVLTEdnMmREeUVNU3VlUHpYWkFOeFQtNHU5c25mbE5lU3RJcHNOWWRBQ01MUzk4SG5zWTUzNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeVBZTWs0YmxwbHhjYU1vVUk1aFNmRmtTZWctVUswM1FkUFFiZjVYZWxlS2xINGNZcGJ5WUg5NDlOclYtWTNYanExVDViRHlISnJZVXlmNHE1SEkzRlh0RmdSQmI0R1BBV2dqRzZhU0ZFdjJLc0NZdndubHlTYnZ3UWMtSG1GQ1V5TVdieg?oc=5"
         },
         {
-          "text": "太重聚力高端装备新突破 - https://www.zhshbao.com/",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CbWpOTUVKRGhfMnhlOGQxYWFQUklGU3N0czNjaHo0bVc0cUotUm5zakxPbDdReS1IU3RqV0hWXzNQaUdfblpzTk5xSkl6Uml3WU41SURlRk5CQm15OHc?oc=5"
+          "text": "新能源乘用车零售渗透率首次超70%，意味着什么？ - 国际金融报",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtWFR6UVJsWWxpMC1DeVZTLVdxa1RyWkRTUDFfV2ZhRUZKU3BRRkxqcE8zcm5iZ3d1bWJrNWlBQkVUZDRzbWxmendnVEdLVktFek1QZGFoTkN1OHV0clpMWVlKWQ?oc=5"
         },
         {
-          "text": "锐胜M8新能源二手值得买吗？3个维度说清空间/价格/质保+FAQ - 手机新浪网",
+          "text": "全家出行不将就：15万级三款大五座新能源SUV横向实测，MONA L05把空间舒适拉满 - 手机新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MT0FQcmVlZzdKWVM4d2VLWm1MTnVPWnVCS0w4VERpSkpKd2lsYnZ4M0RMVGs2OFAxOUw2N0pMUkhIY3EtUG9UU3NMWThqdlFpb0dSd0ZmdkVqZ3owQ1Aw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GTXcwMXNzOWM0WTA5UEIwa01qa3dfeHlGMXVhSkVVdGVpZFFvcHc1TmdTZ1FDZ2ktVENDVHNDRDRkMzVSdjBIaUNlRGJHbVI5ZUg2NV8yS18wVjQtdWQ0?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "11:47",
+          "title": "This bacteria-powered computer gets more powerful as it grows",
+          "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathema…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "10:44",
           "title": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
           "summary": "Scientists have developed a real-time holographic communication system that captures and reproduces actual li…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "22:54",
-          "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
-          "summary": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swappin…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "Just three simple food swaps could make your meals healthier and up to 34% chea…",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm"
+        },
         {
           "text": "AI can predict your risk of death from just one photo of your face",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "AI could spot early signs of Alzheimer’s in under a minute",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
-        },
-        {
-          "text": "Your voice may reveal how fast your brain and body are aging",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
         }
       ]
     },
@@ -170,43 +170,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "03:26",
-          "title": "Why biologists sense an AI reckoning ahead",
-          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in you…",
+          "time": "03:00",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved fin…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          "source": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
         },
         {
           "priority": "重点看点 02",
-          "time": "22:00",
-          "title": "Introducing OpenAI Voyager",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabil…",
+          "time": "20:00",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignme…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "OpenAI",
-          "url": "https://openai.com/index/voyager"
+          "url": "https://openai.com/index/openai-safety-cases-update"
         }
       ],
       "briefs": [
         {
-          "text": "GPT-Ada helps physicists make progress on decades-old problems",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/gpt-ada-physics"
+          "text": "AI in science: 5 existential questions, answered",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
         },
         {
-          "text": "The next generation of game development",
+          "text": "Opening an OpenAI Office in Canada",
           "source": "OpenAI",
-          "url": "https://openai.com/index/next-generation-game-development"
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada"
         },
         {
-          "text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "source": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+          "text": "Why biologists sense an AI reckoning ahead",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
         },
         {
-          "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "text": "Introducing OpenAI Voyager",
           "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+          "url": "https://openai.com/index/voyager"
         }
       ]
     },
@@ -218,43 +218,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "02:37",
-          "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
-          "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS vol…",
+          "time": "16:08",
+          "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+          "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inver…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/"
+          "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/"
         },
         {
           "priority": "重点看点 02",
-          "time": "00:00",
-          "title": "The Top 6 Tech Policy Stories of 2026",
-          "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to exp…",
+          "time": "16:05",
+          "title": "2026 In Review: Faster Design, Harder To Trust",
+          "summary": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verif…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
-          "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/top-tech-policy-news-2026"
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/"
         }
       ],
       "briefs": [
         {
-          "text": "China’s Memory-Chip Makers Will Take on the World in 2027",
-          "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/chinese-memory-industry"
+          "text": "A Link Is Not Architecture",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/a-link-is-not-architecture/"
         },
         {
-          "text": "Five Levels of Agentic AI Autonomy (eBook)",
+          "text": "Can AI Capture Chip Design Expertise?",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/"
+          "url": "https://semiengineering.com/can-ai-capture-chip-design-expertise/"
         },
         {
-          "text": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
+          "text": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/"
+          "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/"
         },
         {
-          "text": "Agentic Coverage Closure",
+          "text": "Designing Quieter Ships With Acoustic Simulation Software",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/agentic-coverage-closure/"
+          "url": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "07:41",
-          "title": "●泰安瑞泉置业有限公司管理人遗失临时 - 新浪财经_金融信息服务商",
-          "summary": "●泰安瑞泉置业有限公司管理人遗失临时 新浪财经_金融信息服务商",
+          "time": "20:02",
+          "title": "ST中迪(000609):中迪投资关于公司接受长沙嘉盛兴迪企业管理合伙企业（有限合伙）赠与现金的进展公告 - 中财网",
+          "summary": "ST中迪(000609):中迪投资关于公司接受长沙嘉盛兴迪企业管理合伙企业（有限合伙）赠与现金的进展公告 中财网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLUFhOWI5Z3F5MUw0ZkFud3h1NzZuQzZlYkc0eGN0R2hMYWFKUlh3ZG1aUVJDMmotV29ySE1YQ1BpT2JQNW4zY3dkRzllcGdvSzFUZ19TN1g3MTBZakx2ZEw3ZGktajRTOEJUU0RSNnNiN2ZwcUpyZURnTVVMVlNqMjA3aGJHX3FRYnVZOUhndmF6R2J2X2ZSWFdKM3Bjc3FLR0IxWTJXS056NS1EcFF5MkgwZWRUajliV18ydFpuMU9qd2hFMVVOUjQ1b0lBaG1FWlFlTjNxM1N4YXVPbnJjcXJLdl9hUFozaHZyN3pjZW1LVERhX1pXUEhOTWZaUHNNR3Z1UThUVDQwbEhhcUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhSmo1bU9PSVhTZEtPaW9ZZFcya0tqRXdPWjhTRG5IOTZHM1VfdVc3TWl6VE11dEhDYzhnalc4bGM5R0ZISzFCYnZMYzBfWVBlZ2Z6SmpR?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "19:08",
-          "title": "Stratex任命新任首席执行官，并调整公司战略。 - Mining Review Africa",
-          "summary": "Stratex任命新任首席执行官，并调整公司战略。 Mining Review Africa",
+          "time": "19:50",
+          "title": "海南诚一盛企业管理合伙企业增持中联重科(01157.HK)120万股 每股作价约5.4港元 - 搜狐网",
+          "summary": "海南诚一盛企业管理合伙企业增持中联重科(01157.HK)120万股 每股作价约5.4港元 搜狐网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05ZV9sMmNOalFVV3FfaGhfRG5SQVVmZ25DU0JoNjlxLVUwY05vM2h2YnFxQmNmWGE3Mm1WT2Ezd1BCUEwwaTIxWG9KYzJvQ3RJYVh2ZlpwRnVsT2hiVWQ3SVAtd3JFNkJyNnlXS244eFhFVWQ2eVJOZTUyZVrSAYQBQVVfeXFMT0NkQm51NkpTbjgwVzZMbFpRbjhqVGV0N3N1VmphcUlwSGJ0Nk5wSW9hUExZZDJLbnFIaFVsNXY2Mnh0RGdncDhZeWo0X004Y1ZCTlZEREowQnVDMUtVRV9JcjBFVEFmckZvMHRkTVExdWRhcjRhcjdFTkNzQWVtTGIzekhn?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEwzVHA2UXQ1N3pIOVQxM2R5NEY4T0tTRTdJT1kySnRWY2VMQUdwNHZ4ZTdmRVpHdnB6WUZPM0dIWmRxaEdUN0lpZWpDeDVaSms5MUlKbGVGVEkxX0xOcGRKTXBmX0F3Q0hTZDl4WUs0bzVFU1pOM1k4cjVENlU4RHFUa0VPbV9KWnExdQ?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "金煤科技（600844）股东内蒙古金睿泓吉企业管理有限责任公司质押2500万股，占总股本2.46% - 搜狐网",
+          "text": "海南诚一盛企业管理合伙企业增持中联重科(01157)120万股 每股作价约5.4港元-证券之星 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnRxRDlkRGpwR09sWHhNY3dJTDgtUWdSUzR5OHpxdjI0ZEVONTZ5ZzlFYVJwZHJSejZrYUsyQUFPbC1vVjN2d3Fld0hCaTc5clktS19mRWJHVWhuQnZRd3Fpb1c4cnN4RjBUTHJ3T1hQRlQyaVhkRVlfeGpzTW5RWFB6TjcyQVVU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhN1RyZE4yVmJkdGhDSHhYZmMyVjdqUWFFOElBUWRsX2c5Y0pXNXpVcUsxODNTaDQ2NkhZQktzZVhmdzNLaTBlOWJQT0hkX2dqbEt5QXpQMl9FTUFEckE?oc=5"
         },
         {
-          "text": "40 亿RWA龙头企业管理层撕逼，爱买游艇的77岁老太太想当CEO - BlockBeats",
+          "text": "紫燕食品（603057）股东上海沁屿川企业管理咨询合伙企业(有限合伙)质押2390万股，占总股本5.76% - 搜狐网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zT2JpYS1sNjIxRFJYcWJxXzR2cU1lUnYtRHotYkdNSDlDZXdUNjNIRllrU1prejRYQzMwWUQ1cUcya2VZZ3JlRF9VSVJqTVdwQm5V?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTVFdmZMeXhscDNWQmVidTRxaER1X0ZTN1JNdlN3TWVsd1pxcVJFVzl0MG52RmNSZ09JSHdGNDVUeTF5ZUduUVlKSkJpR05tMWFEZUdjaGpSZVpveFpwR281Z3d5SG5nNGswY2dGOU9GOXRVaXE4c2o2MXVXMm15U3R6aTZwZUVw?oc=5"
         },
         {
-          "text": "大联大：以供应链韧性与生态协同，共拓机器人产业新局 - 新浪财经",
+          "text": "用足“分公司战略”，今年来8家券商行动了，各有何考量？ - 财联社",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISUJtQjNyaWR2Yzd3MWl2WnBDSEhyTjZrQ3F1ckZuTTBGM2gwd3ZXUmRuX1AtSDZXOE9kMXBveEpRNHA0VnNibnU0OUhmdWM5NTR5cG1LejFFalEtWXg2OHl3M01ybHJNcGpVOHpqTE00S1lqYVM2MUhCMnBWRGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zUFFyZmIxTHp5cEJPSmZOZ19ySVB3X0ZQV3FXM3pUTkpKcUxjeFROUTE1UmZucmszU1R0U2pORGtIYldKUHVnVw?oc=5"
         },
         {
-          "text": "美国宾夕法尼亚州印第安纳大学商业分析专业中外合作办学硕士项目2026级开学典礼举行 - 北外新闻网",
+          "text": "MiniMax与华大九天、概伦电子等4家EDA企业战略合作 - 大河财立方",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtOG9KeE5EcFhTTW0tVjM1ejB2MFcxTjhlOUtJOFQyYUM4aGZweHZnN2RsSnk3R196YlBhNEdhbW9RYmt6c1JWYk5aX0NzV3JlbXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3dlNZVUU3aDNLQlBNZ1oxSVV0VWRDM294NG1zY19tQkdnQnp0dVBxdF9rNl9lTjVVUHR0eTEyd0g0OFZQTlFYekV4OTl6Si0zaWc?oc=5"
         }
       ]
     }
