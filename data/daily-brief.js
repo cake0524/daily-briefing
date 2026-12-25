@@ -1,14 +1,14 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月24日",
+  "publishDate": "2026年12月25日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "梅林关片区打造湾区国际数字经济创新港，龙华重大项目提速 - 搜狐网",
+      "title": "上海南港前11个月新能源车出口增97.6% - 汽车之家",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "This bacteria-powered computer gets mor…",
+      "title": "Just 5 minutes with AI changed nearly 1…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:03",
-          "title": "梅林关片区打造湾区国际数字经济创新港，龙华重大项目提速 - 搜狐网",
-          "summary": "梅林关片区打造湾区国际数字经济创新港，龙华重大项目提速 搜狐网",
+          "time": "11:02",
+          "title": "上海南港前11个月新能源车出口增97.6% - 汽车之家",
+          "summary": "上海南港前11个月新能源车出口增97.6% 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 工业投资",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSmxYczVzZTAxTV9kaWNJdFByWXB4Q2lTRXNZYmhTNF96N0pWNFpraTFOWlFLVzBoajdhX0Y3dHotZW1ycWVtTFhUZFZCcGFIVWNXT0xkR2JSMHpSZl9rdDNaVmx1V3hndUxsNVJLMTZsVVo5dDM1U2pDaXRFOUZZejVsZHEtTmRZ?oc=5"
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LTzNLLTFxMVJKUXVxNDh5LU8xTGJJTXhITzh1X09EdzJvSVJESFI1M2R6SThUWXY4RWE0RHcwLVhjUEpuS0J6T0dGRXotamFkN0tuNlBoZ0NBTHVDOTRESEh5UUJwWmp1aUIw?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:03",
-          "title": "朗高科技启动IPO发行深耕高性能永磁同步电机细分赛道地位突出 - 新浪网",
-          "summary": "朗高科技启动IPO发行深耕高性能永磁同步电机细分赛道地位突出 新浪网",
+          "time": "10:59",
+          "title": "新能源车险保费首破1900亿元 江淮召回尊界汽车 - 新浪网",
+          "summary": "新能源车险保费首破1900亿元 江淮召回尊界汽车 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52NUFWejlFSWNjWHAya3lJSzRncEdPLXhWTTc3bXdfeHlKZXV2NHVKNFZ3MW1FVklOdHBkUVZoM3RKRWR5dkpTaXV4NmlyTHhWM20wdVp2SVI1NjFpZFl4QjctQVRCSXVUanJzdHRoOGMwUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzVUNORG5iWVRPT0ktM0JwWVEyck1vWUhYODJOSk5GQ0xENGZiejV6ZnBCSU1wXzk0TW1XWHVkODk3WnJEOVhsNDZ0Y3ZwejhXUDl5bUZJQi1kUHdkeEYzNUE1U0otR0hTRFo4RGFRWVF5THc?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "中国重汽：12月22日接受机构调研，国金证券、开思基金等多家机构参与 - 新浪网",
+          "text": "大众丰田电车杀回牌桌，合资新能源的活法变了 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS043bndXU3lQS0tvUVJSWDZXX2d0dllGOFpQVTNodWpSem01Z20wMGxmemplelB5S1Z6ZmxsV3lwc2tXV0xBVWhaNFpsZExuYjF2MkQwR3VEcjU2MGpKaktJc2ZvendmMDZCdXduT0laenBwYWVqV2xVT0t0aHBkWTRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GaEtfT2Rib01kQjRlcXFqTDhkUDlLcG1kN2g4dFZsWDh4TjVDa2dpb1ZESXVYLWtsbEFGbHZnbnREVjl5V2tzNk5hMzBPRVNtSWJ0eXlrNjdCcnJIOFBnOW00em9jZndMM1hZ?oc=5"
         },
         {
-          "text": "穿越周期的制造业样本！美的集团：效率、结构与品牌 - 中华网财经",
+          "text": "奇瑞新能源回应网传事故图片 称系不实照片不排除AI造假 - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LbXo2NzRGaU9oV0M4WXN1NTdZeGFuZUc0cW9yT25ZUjQ0X0syTE1UVEIzc0lQWUljLUhfUTZtdDAxWk5VYUhHU0NaMUJmU1JyUkhENm9VdVJSVzR1SV9jRXlFQjFZdlpqMHVlbEV3WTAySzA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03enV4ZEJ0b2cyYndpVHpzM2J0eENCZjhBQUk4cnNVbU9GMVhJRXZzMzhmVzlZOU1VYjlXck1lOG9uYldzQnVqSzlkbDBpYUZrZ0t2aUVuTThicktqWXZkYWlzNTBmM0xINXk1YU1EUHJ6Zw?oc=5"
         },
         {
-          "text": "新能源板块随市调整，南方基金旗下新能源ETF南方(516160)跟踪标的指数昨日收跌1.53% - Jiemian.com",
+          "text": "从怀柔到京津冀！科学城4家中试平台入选三地制造业 “服务黄页” - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nYUNraHFXWDQ0Z0dLcU1MbGZEandELXZRcFhkR3Q2bUluZGdPZlYxUm4yODY4SUxWd0xoTDhIMEM2RTZSbi1XaVU5eko4OW85LUZSQ3Bn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ib2xtZ19BWEZfSE1yQ293NmpaTVU1SjYtekQxcUQ5bTFSa0g1X2tqWHlCTjcyYTlZeVNPcU1PVFhxYy1GYnBUaTkxeEIxczFnOUVwOE1wQXU5V3hDQ0QyWHpTWjVxSlNuOVpFQUZULTBLZw?oc=5"
         },
         {
-          "text": "全国新能源汽车制造与服务产教融合共同体2026年度工作会议在山东工程职业技术大学召开 - 中国教育在线",
+          "text": "大众汽车首次出口在华开发的新能源车型：ID. ERA 9X在越南上市 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zNlNvX2NiVEVtb3d6dHdWdWxLa0ZpZlRRZkVrUmVkQi1GdFkzOGJlZncwRkVZQVZGenpsbGlJeWZCLXkyak1CenNGZGdqdE9rV2NrWGJjTTdhakN5SmFPMnROdmFjbnB5V2hV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rcG4xTDBReUNQYmF2enk1cGNzQkZHSWdGRC1jeDJXT2Zyd1R3bk54Q1k5Ul9zdlViNjREMG92WWdteEJMQjRrSXFDQkU5dG05M1NsWVY2VlZJVlk?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "19:11",
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false b…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "11:47",
           "title": "This bacteria-powered computer gets more powerful as it grows",
           "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathema…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "10:44",
-          "title": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
-          "summary": "Scientists have developed a real-time holographic communication system that captures and reproduces actual li…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm"
+        },
         {
           "text": "Just three simple food swaps could make your meals healthier and up to 34% chea…",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "A 72-year-old invention could unlock more powerful quantum computers",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm"
-        },
-        {
-          "text": "AI could spot early signs of Alzheimer’s in under a minute",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
         }
       ]
     },
@@ -170,24 +170,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "18:00",
+          "title": "AI is giving people an extreme case of future shock",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City,…",
+          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "01:00",
           "title": "See the data behind our investigation of deaths at the border",
           "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology…",
           "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
           "source": "MIT Technology Review AI",
           "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "01:00",
-          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. T…",
-          "impact": "AI 相关更新更适合用来判断企业采用节奏、产品方向和组织落地障碍。",
-          "source": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
         }
       ],
       "briefs": [
+        {
+          "text": "Federal surveillance video could reveal the truth about border deaths. But loca…",
+          "source": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+        },
         {
           "text": "Animating worlds",
           "source": "OpenAI",
@@ -202,11 +207,6 @@ window.dailyBrief = {
           "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "source": "OpenAI",
           "url": "https://openai.com/index/chatgpt-financial-services-updates"
-        },
-        {
-          "text": "An update on OpenAI’s approach to safety cases",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/openai-safety-cases-update"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:00",
-          "title": "英杰电气：半导体、光伏及其他业务是公司战略发展的重点方向_公司新闻 - 证券之星",
-          "summary": "英杰电气：半导体、光伏及其他业务是公司战略发展的重点方向_公司新闻 证券之星",
+          "time": "18:42",
+          "title": "至纯科技（603690）股东上海尚纯汇企业管理合伙企业(有限合伙)质押500万股，占总股本1.31% - 搜狐网",
+          "summary": "至纯科技（603690）股东上海尚纯汇企业管理合伙企业(有限合伙)质押500万股，占总股本1.31% 搜狐网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hazRocHQ3Yk05NlJlR2NjWUFudWVOT2wyRTJpalZlMGRUeV9RZU1CU2RweE5JVjdHSURRVldiNU5YR0Q2MUNwTnFrUzU3dnFPSU00OVN3NzhWRDlLejNRYkx3?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnFPM3NZNWdMMHlKWE5fTWQ2RWRaRURNTVZfUzVnd0Njak1HbWc4WUNsa2kzcWIySDNSbnU0amE0aDB5MmJncFJ3d1hMUXUzU3J0Vm1pREQ2V1BkZ043WWk5a08zWDBtcGdZNi14WS1ZakRYWjBmZ21ScDlXRzdRdU14bHNYLUpm?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "23:48",
-          "title": "帝尔激光：公司管理层对公司长期发展充满信心 - 搜狐网",
-          "summary": "帝尔激光：公司管理层对公司长期发展充满信心 搜狐网",
+          "time": "17:46",
+          "title": "永升服务(01995.HK)完成收购沈阳卓裕企业管理100%股权 - 搜狐网",
+          "summary": "永升服务(01995.HK)完成收购沈阳卓裕企业管理100%股权 搜狐网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUtaR095T0NpSGNjLVh2QW5FM0RNV0VtMFpVMjRtd0FJOEFjVkJIZHBsdVl5RnB5djh1djFnNFFla25Sc1NUN3VkSzJtT0FPT2NjNTBXaXl3cVhzYnhyc3luNVdvNmJCRmtnWUxJY1ZubmNoRE0wZlYwMy1sSHlRZGR5Y1dRdm1B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWk93ZEQzc05DZWFPTFptY1pBQlg2NDM3LWdwU29IZXZuTzEyZTRONXBKUGU2bGVTWUhQaHVtWE1uMkFJdE5Xd0ZJZWJXeDM0WlM5UFZsYXFYZ1Y4YkF6Vi0yRnFrTzRMQjlVSlNLbGxQRDdQbFdFU2t5VUdZT1gtTEFBUl85T0RvMXl6NQ?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "画廊 台湾政治大学公共行政及企业管理教育中心 / 潘冀联合建筑师事务所 - 7 - ArchDaily",
+          "text": "从影子AI到智能体：Tenable如何帮助企业管理暴露风险​ - CSDN",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOQkIxRmRUUVlGMmFZV21yV1pQMGRNblpoQzFCaW11RlAyTDVueGc2Y2UzZ19ScFRQRXJ1Ujl5M0hPT1VXYXN4blZUUXpwMzVmamdoTjJoRnJ5bEhmdUFCVXl0QlBGRkdLblhHcU5DejhsdE5pT3puaXJReGlSS1dtWDdKTFFMRWxmWG1LbUNITGQycVpubWNvRG96dTVTcmFVZ1FUd0VUZHpLZ0pSckdmRUk5azB6R3Y3YWZQUE81Sk5KYXN2OEw4MWxTVXczc1MtX2o0TUxCdWliLVNyTTFFRm5kWkpzaVMtMndaZllmU3FnVmlXRG9xTFZtbnNsWmlmN29JcFhDbDd3dER6aWtYem5oOGhwbGNNbDRfRUZSdVZYS2JuS1BKQ25SWVJiTjJSeVUwc29xRFhLYXlCUWlEWGpwcnpMZTNWaFBTVWQ2VXZ2UFpYNV96YjB2SEVNVUJzb05nMlczOWEtOTVPYVVRRXlCYWI3U2hjOGVDYzkxTjh0WFA3T1JmTTU4eUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZGc3OVQ4UDc2OE9pbmVOSlpmSWNZaUdIYjhnbl9zWHBULTZKQThyNy1KTlNEWjZZTzNtUjFheGJKZFVXa2c1OTJyRjJrbnlCbHFiTmVfRVQ0UjNhdmc?oc=5"
         },
         {
-          "text": "2026年中国施工企业管理协会工程建设科学技术奖奖励决定 - 搜狐网",
+          "text": "信维通信：公司管理层高度重视市值情况_公司新闻 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlh1Q1V2WkM4Y2xTUnkyWjdELTNZUmsyaTRsemVIdmZmVmpfMTg3YUNQM1VVdGdyWWFMWW1LUXVKbkprSHNYUjlwbzMta29mRzl0eVJnNExJQWl2Y04wQ1pWNTBNYzh4SDZ1c2VzdGJqZWNFS2VPaF9Jb01mR2t5b29qU2dqS01uYVBCaA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HZWpfeVQ2cXV2Y0dVRm9ldk13d1NwSTA4UGJlSmNzemNodWdISnJYUEs3anJfM0ZhcnJUNHVwUlFVOWtvaHdpdzlWdmZhZ29XYk5kMHRRd0l1bGctc2l2THN3?oc=5"
         },
         {
-          "text": "香山股份：公司管理层拟继续挂牌转让艾菲科技100%股权 - 证券日报",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nNnEtVnhGakZPQlR1ZUNJUFVSSHpPX2lnMU9DbEE1eFc3QVBIcVppeE55aG9Mc2xjQzVvcmgtM0RxQjNxOVJrNEl1dnVOM0JETVJoUC1Vcnp1TlY5aVdYRVh1X3luR0tpM3dr?oc=5"
+          "text": "英杰电气：半导体、光伏及其他业务是公司战略发展的重点方向_公司新闻 - 证券之星",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hazRocHQ3Yk05NlJlR2NjWUFudWVOT2wyRTJpalZlMGRUeV9RZU1CU2RweE5JVjdHSURRVldiNU5YR0Q2MUNwTnFrUzU3dnFPSU00OVN3NzhWRDlLejNRYkx3?oc=5"
         },
         {
-          "text": "粤芯半导（301660）股东广州华盈企业管理有限公司质押5000万股，占总股本1.69% - 搜狐网",
+          "text": "帝尔激光：公司管理层对公司长期发展充满信心_公司新闻 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXdQNTVqaHFyWkNRMU9GZFVKcVJHdE0yRmdFYnh0YjNXVGpjUHJnLVRYa3Zrck1NaEdTQXc0TXJjR0t2NFN4QVV3RFNnYlpYNk5ZcHRUT0FfaGFqT01YdzhYRlZwalMzbksyYkdnZUk0QkJhREttYVdndkFRMVNLdnBuR2ViR09l?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rV0tIcFpRWFRGdzZZWmJWUllPV29tY2N3cUVVVkhSUkwzRkhGdUtXQVdobzF4YjRoVHE1SHZPTlg0aHdyTlFXaU1tb21TdndwNXk2UzJtN0VfZENhVGpGNmRR?oc=5"
         }
       ]
     }
