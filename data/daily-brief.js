@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月25日",
+  "publishDate": "2026年12月26日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "上海南港前11个月新能源车出口增97.6% - 汽车之家",
+      "title": "制造业管理咨询从进驻到成果：朗欧咨询驻厂辅导浙江凯奇集团精细化管理变革全纪实…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:02",
-          "title": "上海南港前11个月新能源车出口增97.6% - 汽车之家",
-          "summary": "上海南港前11个月新能源车出口增97.6% 汽车之家",
+          "time": "10:56",
+          "title": "制造业管理咨询从进驻到成果：朗欧咨询驻厂辅导浙江凯奇集团精细化管理变革全纪实 - 中华网",
+          "summary": "制造业管理咨询从进驻到成果：朗欧咨询驻厂辅导浙江凯奇集团精细化管理变革全纪实 中华网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LTzNLLTFxMVJKUXVxNDh5LU8xTGJJTXhITzh1X09EdzJvSVJESFI1M2R6SThUWXY4RWE0RHcwLVhjUEpuS0J6T0dGRXotamFkN0tuNlBoZ0NBTHVDOTRESEh5UUJwWmp1aUIw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlTGRJZW5Bd053MloyY2NyLTBublU5cUNOU196QlRlbG9zd1hUak1kWmNxN3NzN1BQQ05haC1fQ3BZaTdYQTFJaVd0cU51S1NFTFlIMFJGMDBJczJzQXM2QzBUTVlocnVIWFEwZA?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "10:59",
-          "title": "新能源车险保费首破1900亿元 江淮召回尊界汽车 - 新浪网",
-          "summary": "新能源车险保费首破1900亿元 江淮召回尊界汽车 新浪网",
+          "time": "10:56",
+          "title": "风行菱智新能源预售多少钱？小菱智/菱智大V限时7.98万起+3万补贴+FAQ - 新浪网",
+          "summary": "风行菱智新能源预售多少钱？小菱智/菱智大V限时7.98万起+3万补贴+FAQ 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzVUNORG5iWVRPT0ktM0JwWVEyck1vWUhYODJOSk5GQ0xENGZiejV6ZnBCSU1wXzk0TW1XWHVkODk3WnJEOVhsNDZ0Y3ZwejhXUDl5bUZJQi1kUHdkeEYzNUE1U0otR0hTRFo4RGFRWVF5THc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sSlZLY0sxQUhPNUp2eUlHNkF0MVktR0dZZFY1UU44Y3VXMjU1eE9sU3FmdDdxRnIxVndMNlZ4OGpDRGhmUlNJY2U2Zl9xczh5aVBBckdZWGt1Q1pLQ2N3?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "大众丰田电车杀回牌桌，合资新能源的活法变了 - 汽车之家",
+          "text": "预算十五万上下，四款大五座新能源SUV实测：全家出行谁把空间、舒适与续航都拿捏了 - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GaEtfT2Rib01kQjRlcXFqTDhkUDlLcG1kN2g4dFZsWDh4TjVDa2dpb1ZESXVYLWtsbEFGbHZnbnREVjl5V2tzNk5hMzBPRVNtSWJ0eXlrNjdCcnJIOFBnOW00em9jZndMM1hZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIQVE4N0lXQXV4NDNxcEJ4aXA3eEtnamJKQmtBQ2xZbGlnWUpBZWE3bS1xWVROcWQ2NUlsTnVETkpQVWQwNTZ6bUZHSjhMYVdSR1h3MnlwRkVkemlObmpZ?oc=5"
         },
         {
-          "text": "奇瑞新能源回应网传事故图片 称系不实照片不排除AI造假 - 新浪网",
+          "text": "【视频】高寒地区新能源车真能买？实测奕境X9 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03enV4ZEJ0b2cyYndpVHpzM2J0eENCZjhBQUk4cnNVbU9GMVhJRXZzMzhmVzlZOU1VYjlXck1lOG9uYldzQnVqSzlkbDBpYUZrZ0t2aUVuTThicktqWXZkYWlzNTBmM0xINXk1YU1EUHJ6Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KenN4MDhUSmxSa2NZRWpPSHJXVmZCRGhBU3FoX2V6V2RMVWJCdTQzaGxhbFcyMDFmRy1YM0c1VmRjcFM1UUVkS2JVdDhKVWNuektLM0sxaWJqREU?oc=5"
         },
         {
-          "text": "从怀柔到京津冀！科学城4家中试平台入选三地制造业 “服务黄页” - 新浪网",
+          "text": "好看又好开的城市新能源小车推荐 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ib2xtZ19BWEZfSE1yQ293NmpaTVU1SjYtekQxcUQ5bTFSa0g1X2tqWHlCTjcyYTlZeVNPcU1PVFhxYy1GYnBUaTkxeEIxczFnOUVwOE1wQXU5V3hDQ0QyWHpTWjVxSlNuOVpFQUZULTBLZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93NkprM3FQV3ZQZlZXcWNaSUtCeDc5UXI4R1lmckhYZnNsNGN2RHBaYUU0b0dhTGwweEFhMGpTX2M0MEc4YlgzeXJCd1ZOM25aUFFzU2NGaTNnQ1E?oc=5"
         },
         {
-          "text": "大众汽车首次出口在华开发的新能源车型：ID. ERA 9X在越南上市 - 汽车之家",
+          "text": "菱智新能源汽车落地多少钱？限时7.98万起+3万补贴，14个版本怎么选+FAQ - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rcG4xTDBReUNQYmF2enk1cGNzQkZHSWdGRC1jeDJXT2Zyd1R3bk54Q1k5Ul9zdlViNjREMG92WWdteEJMQjRrSXFDQkU5dG05M1NsWVY2VlZJVlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Cck5xcE1zc3Z1ZjhRY0hIbmt6NFc1WnVJSF94WHFMT2E0N0R5RWJmMWlMb1FaNkpjMnE0aGU3RFNCUXNxQmxXcktJQXlpVV9XTENBcnJTU3NxcWZVdVJB?oc=5"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "18:42",
-          "title": "至纯科技（603690）股东上海尚纯汇企业管理合伙企业(有限合伙)质押500万股，占总股本1.31% - 搜狐网",
-          "summary": "至纯科技（603690）股东上海尚纯汇企业管理合伙企业(有限合伙)质押500万股，占总股本1.31% 搜狐网",
+          "time": "07:02",
+          "title": "企业战略制定咨询：突破增长瓶颈的系统化路径与实战指南 - 沙利文中国官网",
+          "summary": "企业战略制定咨询：突破增长瓶颈的系统化路径与实战指南 沙利文中国官网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnFPM3NZNWdMMHlKWE5fTWQ2RWRaRURNTVZfUzVnd0Njak1HbWc4WUNsa2kzcWIySDNSbnU0amE0aDB5MmJncFJ3d1hMUXUzU3J0Vm1pREQ2V1BkZ043WWk5a08zWDBtcGdZNi14WS1ZakRYWjBmZ21ScDlXRzdRdU14bHNYLUpm?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mYkZIZFZGY1ZOcEJEMkxKZUlOTHhad2NqQUZmNk5TenF6M3E2UzRrLTNBdjNnbl9TWlM2NS1KM1JieWt0Umt5X1FiOGV5djdBanVWLUhoUEM2c0xPOG5QdHh1ZGc1N0ptb3U0TjVQVUpsMklCbG1rRF9qd1I?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "17:46",
-          "title": "永升服务(01995.HK)完成收购沈阳卓裕企业管理100%股权 - 搜狐网",
-          "summary": "永升服务(01995.HK)完成收购沈阳卓裕企业管理100%股权 搜狐网",
+          "time": "04:03",
+          "title": "美迪凯（688079.SH）新增一起对外投资，被投资公司为杭州美迪凯企业管理有限公司_公司新闻 - 证券之星",
+          "summary": "美迪凯（688079.SH）新增一起对外投资，被投资公司为杭州美迪凯企业管理有限公司_公司新闻 证券之星",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWk93ZEQzc05DZWFPTFptY1pBQlg2NDM3LWdwU29IZXZuTzEyZTRONXBKUGU2bGVTWUhQaHVtWE1uMkFJdE5Xd0ZJZWJXeDM0WlM5UFZsYXFYZ1Y4YkF6Vi0yRnFrTzRMQjlVSlNLbGxQRDdQbFdFU2t5VUdZT1gtTEFBUl85T0RvMXl6NQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QR2VxV0gtai1XeldsRFhDRkttTUgyQ2tPSHp5QTJWR3RsN3dGdTM3YzBoenJzcXRIRlB3c2VJRml5RDBpdFhSZ05SUE1GUlgyR0xnLS1RajBlSFpBemFrbENWTTM?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "从影子AI到智能体：Tenable如何帮助企业管理暴露风险​ - CSDN",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZGc3OVQ4UDc2OE9pbmVOSlpmSWNZaUdIYjhnbl9zWHBULTZKQThyNy1KTlNEWjZZTzNtUjFheGJKZFVXa2c1OTJyRjJrbnlCbHFiTmVfRVQ0UjNhdmc?oc=5"
-        },
-        {
-          "text": "信维通信：公司管理层高度重视市值情况_公司新闻 - 证券之星",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HZWpfeVQ2cXV2Y0dVRm9ldk13d1NwSTA4UGJlSmNzemNodWdISnJYUEs3anJfM0ZhcnJUNHVwUlFVOWtvaHdpdzlWdmZhZ29XYk5kMHRRd0l1bGctc2l2THN3?oc=5"
-        },
-        {
-          "text": "英杰电气：半导体、光伏及其他业务是公司战略发展的重点方向_公司新闻 - 证券之星",
+          "text": "太极股份：人工智能是公司战略转型的重要驱动力之一 - 搜狐网",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hazRocHQ3Yk05NlJlR2NjWUFudWVOT2wyRTJpalZlMGRUeV9RZU1CU2RweE5JVjdHSURRVldiNU5YR0Q2MUNwTnFrUzU3dnFPSU00OVN3NzhWRDlLejNRYkx3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVkEtM2pvMTJERHVXWkJReXNOVzhWWk42SWlubkVuUUlIQ3JrQllPYWx1VXJpZWhTTTFCcDVtUUlMT0pxejRBeHpHTm1pbWxkOUpnaXV5NFR0b296SDVCNW43VzlpbkZ1eFJ0N0lTMEFGU29QRHJfT0hiUTVwVVRaanBZbTkyd0o3NjIzZQ?oc=5"
         },
         {
-          "text": "帝尔激光：公司管理层对公司长期发展充满信心_公司新闻 - 证券之星",
+          "text": "兰剑智能：公司管理层始终聚焦主业经营 - 证券之星",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rV0tIcFpRWFRGdzZZWmJWUllPV29tY2N3cUVVVkhSUkwzRkhGdUtXQVdobzF4YjRoVHE1SHZPTlg0aHdyTlFXaU1tb21TdndwNXk2UzJtN0VfZENhVGpGNmRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81WDRNME5hUGhVN2pDS2NFcFJ6SnZTeGN2TnI1QTBnYllnRXBxdFpSYnVhTF83NVZOVEwyOGRXazV4WnhFUGFIV1NEQV9maVZGcERwNUpnVnlCYkx0R0piLQ?oc=5"
+        },
+        {
+          "text": "还在靠纸笔登记？长葛移动让企业管理从云端见实效｜数智在县 - 大河财立方",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sN2xoeF9FYUZfSjJnTzhuX1NEcU9CZHNUaFk4eC1tUF9ObGZ3RlNGd0hEWUxwWUk0ZlZDTkJMWmcxNW1FRWZXQk04MDV0ZXFBdEE?oc=5"
+        },
+        {
+          "text": "我校学子在第四届中国研究生企业管理创新大赛中荣获3项国家级奖项 - 厦门大学新闻网",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxRk84SzFZTVY2LThjNVZ0TzNKQ292Y2RMdDJBVFV0Z3hHUFR6eVpGSVdiZFZDS29YTlUzT0l6Y1d0NWl1V2FIT2tjUEZuUDM1WmlQTEkwcw?oc=5"
         }
       ]
     }
