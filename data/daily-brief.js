@@ -1,19 +1,19 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月28日",
+  "publishDate": "2026年12月29日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "2026年大五座新能源SUV三车横评：深蓝S07、零跑C11与小鹏MONA L…",
+      "title": "十五万预算买大五座新能源SUV，全家出行该看哪台？四车横评后答案清晰了 - 新…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "AI may have solved one of math’s greate…",
+      "title": "Scientists discover a strange form of m…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
       "topic": "国际局势",
-      "title": "Ecuador: El Niño-linked rains leave ove…",
+      "title": "Afghanistan faces deepening humanitaria…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "10:48",
-          "title": "2026年大五座新能源SUV三车横评：深蓝S07、零跑C11与小鹏MONA L05怎么选 - 新浪网",
-          "summary": "2026年大五座新能源SUV三车横评：深蓝S07、零跑C11与小鹏MONA L05怎么选 新浪网",
+          "time": "12:36",
+          "title": "十五万预算买大五座新能源SUV，全家出行该看哪台？四车横评后答案清晰了 - 新浪网",
+          "summary": "十五万预算买大五座新能源SUV，全家出行该看哪台？四车横评后答案清晰了 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aTVXS0s0bEhWbUZiTnl4QjRBOGNkNXJuRG1xWk1Dci11TVU1S2hZRmtNUS0zVEREbjVzZ25jWEZhbzdVTnFiNmlYSS1GWDUwc1c5VFlBeDFqYlNyYjlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00cV9zZXRnTnprQ2FPODhWWVZlYnV1RjFjaTZJQ25JV0Z0OVFjMFlWZENGdXl2WGdEVHRuRzgyZ3V4OTM2NFl2S3l0SWR4bExUR010S1J2WGlKWVBFYVpN?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "10:46",
-          "title": "【视频】好兄弟卖宝马换国产新能源？ - 汽车之家",
-          "summary": "【视频】好兄弟卖宝马换国产新能源？ 汽车之家",
+          "time": "12:36",
+          "title": "【视频】江铃集团新能源易至EV3 2021款小雷达智跑型 - 汽车之家",
+          "summary": "【视频】江铃集团新能源易至EV3 2021款小雷达智跑型 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSbFdocFduOUxwUEdYN29BYldQSTlabHhMMHVxeF90M1Z3RXFiTGVuRnRZd09pYjBPLUtqRmw2a0hDQVJhNXVIaFpEN1NzU0lwMWJWVjYxRmNsdHlGV2JSdldlSXdFWnp5MUtZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tZ3FqMXViS0NScS1aRm1IelZUZUs2X3dMSDNheEZYNWI1NUVrN2RrbE14Yy1uTHhYc1RWdi1paDQ0VEF3VkdRcElLS2ItUmpqa1BxU1o4MzB1ejA?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "14点按摩下放到15万档？小鹏MONA L05领衔3款新能源SUV怎么选+FAQ - 新浪网",
+          "text": "限时6.99万元起！新能源时代，全新艾瑞泽7值不值得买？ - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ybV9ESFJNRUtnUUhOUGNlZVZsQTZWZjJVZTZSeXhvTnhiSTExbzNsVktxOERwcjFqNGNUNkNqNERXb3JsSld2Y2VuUUt1Qy1nSVV3VXhuaTF4VGNxX01N?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53WEpTOXpEUWJ3V1NhOFBJRWdSN0g4Ym9mbWFROElrN1dRRG9KdXpidGZyUE1wQVFJWDBlSlhNNGZrYVR6VkhUTHJtMmNpQWxhQTZpVzNCMTAxQ2M?oc=5"
         },
         {
-          "text": "颜值与空间不再二选一，三款新能源SUV横评，小鹏MONA L05如何做到兼得？ - 新浪网",
+          "text": "反向出海！大众把中国研发的新能源车卖去越南 - 汽车之家",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdWYxdFkwdzFOclFMc0c3aHp6T0xadWdIVGR0aXg0SEZ0QWExSXplbEVBU19EM2ZISW9CZG5EaHNlOGxrc2s0VHozZWRybi1GWXdMM01XNnFpU1pKUzhr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04c05VWklPMVYxUVdZZ0ttRHlqWUlFN21YU0lSbkQ0YXV2S2x6Q3hYZGZTaUVVbENTRGNqTERSXzRVNWltZGJXWmlfLVQ3ZmRQY2JqVFpTakJSMHM?oc=5"
         },
         {
-          "text": "3款年轻又宽敞的大五座新能源SUV横评，谁把个性和实用都装下了 - 新浪网",
+          "text": "四款年轻大五座新能源SUV横评：小鹏MONA L05把颜值与2940mm轴距装进同一台车？ - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0NzVqMmFfelFuOEw4UVVDSjVYcmxIdjFJMk5mYUZKOVdFZElET25vcFRkV2tIdHhFbFFuc1hnSnJKVU5ZYUlMWDdKUG5CN25ubFp0NFVWQmZVUUxEYzZ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92NDFqMEVzTTJ5V0hSQzk3bElWcnI2RlROSFB1YUNscVlJakxFLXF6UEVkRGdHdzJXV1hmVWZYS0dRcFRrQV8xVWNqSkpWbEJBeG5vNExXRzNSUEU2d3hZ?oc=5"
         },
         {
-          "text": "颜值与空间不再二选一，四款年轻向新能源SUV横向实测，谁能装下青春又能打动审美 - 新浪网",
+          "text": "聚焦渠道政策与商机拆解！广东新能源企业将迎2027经销商年度峰会 - 中国日报网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zWWYwUnhTRjJYRlFFRF9sRXlCdEFRTjZ1a3RBdHM5c2lReUFabmRtT2xySGtxQ2dSUEVtWjVtOGM1cV9EUDFYVkl0WkFNVHdqcVFwS3JzZUJ6MExDRURz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WcUZmRmRzXzVtV2tDXzZHQ2JBVUZDVXNxRGdQQ0dldXBia3hqVDBfNGtyM0NsYVNhMWpOYzByeFktRndlQ08xNzREN2YtbEVvQlg3YWxRcjJTTGNQNXJub0g4M2tralJYZzVHaXA3dnJkMHlwOVI5S1R6Sko?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "09:38",
+          "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+          "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "01:47",
           "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
           "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match.…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "19:11",
-          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false b…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+        },
         {
           "text": "This bacteria-powered computer gets more powerful as it grows",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "Just three simple food swaps could make your meals healthier and up to 34% chea…",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm"
-        },
-        {
-          "text": "AI can predict your risk of death from just one photo of your face",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-          "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an o…",
+          "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+          "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Escalating violence forces thousands to flee in Sudan",
-          "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct thre…",
+          "title": "US military attack on Cuba violates international law says UN chief",
+          "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-Genera…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169076"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
         }
       ],
       "briefs": [
         {
-          "text": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+          "text": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169072"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
         },
         {
-          "text": "‘It is never the same work’: The field veterans behind the UN’s biggest emergen…",
+          "text": "UN envoy urges stronger protection for children caught in armed conflict",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169068"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
         },
         {
-          "text": "Christmas in Gaza: Wishes of peace and justice for all",
+          "text": "12 reasons to be optimistic about global health in 2027",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
         },
         {
-          "text": "Yemen: Women forced into roadside births amid funding cuts",
+          "text": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169056"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
         }
       ]
     },
@@ -218,43 +218,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "23:00",
-          "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-          "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads…",
+          "time": "06:41",
+          "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+          "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer D…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
-          "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/analog-ai-chips"
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/"
         },
         {
           "priority": "重点看点 02",
-          "time": "00:04",
-          "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-          "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s…",
+          "time": "06:32",
+          "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+          "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by res…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/"
+          "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/"
         }
       ],
       "briefs": [
         {
-          "text": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+          "text": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metro…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/"
+          "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/"
         },
         {
-          "text": "Chip Industry Technical Paper Roundup: Dec. 23",
+          "text": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/"
+          "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/"
         },
         {
-          "text": "Blog Review: Dec. 23",
+          "text": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/blog-review-dec-23-2/"
+          "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/"
         },
         {
-          "text": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+          "text": "Improving Coverage Closure In Functional Verification Using Reinforcement Learn…",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/"
+          "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-          "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an o…",
+          "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+          "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "Escalating violence forces thousands to flee in Sudan",
-          "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct thre…",
+          "title": "US military attack on Cuba violates international law says UN chief",
+          "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-Genera…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169076"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
         }
       ],
       "briefs": [
         {
-          "text": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+          "text": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169072"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
         },
         {
-          "text": "‘It is never the same work’: The field veterans behind the UN’s biggest emergen…",
+          "text": "UN envoy urges stronger protection for children caught in armed conflict",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169068"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
         },
         {
-          "text": "Christmas in Gaza: Wishes of peace and justice for all",
+          "text": "12 reasons to be optimistic about global health in 2027",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
         },
         {
-          "text": "Yemen: Women forced into roadside births amid funding cuts",
+          "text": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169056"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "07:54",
-          "title": "中信建投：茅台精细化运营优化代售，关注春节动销和龙头配置 - 东方财富",
-          "summary": "中信建投：茅台精细化运营优化代售，关注春节动销和龙头配置 东方财富",
+          "time": "00:04",
+          "title": "宁波中百：公司与杭州泽润昌企业管理合伙企业（有限合伙）签署债权转让协议书 - 东方财富",
+          "summary": "宁波中百：公司与杭州泽润昌企业管理合伙企业（有限合伙）签署债权转让协议书 东方财富",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56R1NHcjZEem1wbWhyeDBNU1BfREtZdlNHa09ON1NORXdiQzcwdm9TUXZSckcycXNuNkl0NFVtTTJGR2JrS1hrMERvZlZlTUQySEotRmpuNjlNZkFzRUxwTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmblFoWjRTWUMzajJuZG15QVFIeFQ3d3JvdEJ3U3RqUlVOcjBtZHBoeHo0NTNFNlRaUnhWSnpNSXNxbHJvVGtfdEx6akJ1bjRhS0VzSHlXd3JVVkQxSWRacl8weGZnZw?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "04:03",
-          "title": "晶科能源（688223.SH）新增一起对外投资，被投资公司为无锡市宸略企业管理合伙企业（有限合伙） - 证券之星",
-          "summary": "晶科能源（688223.SH）新增一起对外投资，被投资公司为无锡市宸略企业管理合伙企业（有限合伙） 证券之星",
+          "time": "22:02",
+          "title": "新筑股份(002480):战略管理制度(2026年12月） - 中财网",
+          "summary": "新筑股份(002480):战略管理制度(2026年12月） 中财网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lOUpWNFcxRi1mU1lOZWlsLUZ2M1JZRjFtQ0xsaWRNaW1pWUYtRkwwRFJIUWlpbHFnV2ZuR0tJMWpmVkhQT1g4M01wMnE5RVYycnI0NE5UdnlGbG1LVGZPaGNKUTQ?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UUjhJWHA4OHJkVmNDMkFTcC1LblFZb1JwQ1pFYWxlVUFZQTk3MER4VTItYzNtcWdKWUprVXowaWFCeUl0ckRocElyOUo3U05Qa1ZNM3JB?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "利君股份（002651.SZ）新增一起对外投资，被投资公司为青龙满族自治县汇谷企业管理合伙企业（有限合伙） - 证券之星",
+          "text": "西南证券：董事会审议通过《关于制定公司管理层人员2026年度考核方案的议案》等议案 - 东方财富",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82SDI5cVYtRHI5dHVoSTQzMVNmM3dNSzBKcWtGUG1EdXM1R0Z4Smk2LTJyYkJRTXczT2NqT1Q0SDZUVzFnSHcxRFFieU9mOWVGaTBJUFZDLXFMc09aTmhYbTZzMnM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fUVowV2JUVHp1bklrMWNzNUE0cUpUMVVyeEJLMzBYT1pqTlBpUmZJZ2V0UTdHazBDZUpVWVktTWdwU0FYcHg1amMxaVc3SGVkaVMtLVpZOHJiNUxPbDRObFFneHlpUQ?oc=5"
         },
         {
-          "text": "贵州大学斩获第四届中国研究生企业管理创新大赛总决赛5项一等奖 - 搜狐网",
+          "text": "冯仑退出上海领域基业企业管理公司 - 36Kr",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDVsVVhQY1lEUXRRME12VXhvOUVETXhaTXB4dG14T1lNaXN1MVUwM0JuUkxuZmsxYk9HODZheHZySEJhbE1kdW1ycGZOdTJIQzZLalBUa3FhRWZOMzRnZVZmM2xENkFaOXRNeUpQYXVCcTNhRW5PLS1FbWYtblhhY0I1YktfZ1pDYmhldw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xTzUxLWtXemQ0SDI5N1BYODFYSkYxd0IxWXluTzR1aWpkWWdkR0F1WUhHb2drSFY4d1BxaWlXXzZubk1ZSzlyZ20wZmNMT1lwdEExYXpUWHA0ZkwxMEE?oc=5"
         },
         {
-          "text": "企业战略制定咨询：突破增长瓶颈的系统化路径与实战指南 - 沙利文中国官网",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mYkZIZFZGY1ZOcEJEMkxKZUlOTHhad2NqQUZmNk5TenF6M3E2UzRrLTNBdjNnbl9TWlM2NS1KM1JieWt0Umt5X1FiOGV5djdBanVWLUhoUEM2c0xPOG5QdHh1ZGc1N0ptb3U0TjVQVUpsMklCbG1rRF9qd1I?oc=5"
+          "text": "冯仑退出上海领域基业企业管理公司 刘丹丹接任法定代表人 - 观点网",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3VVdPUEowdTdZVXFaMTc1NXFQWmd5X3VGcUpmWUh5NjlmaXdPNzM5V0R2eGdKaE5rOWxyc3Q5XzZrWE5ZU0pwZXdpOE1HZjNTZFU0NEg3VGF3MnZzYlhvZWdB?oc=5"
         },
         {
-          "text": "太极股份：人工智能是公司战略转型的重要驱动力之一 - 搜狐网",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVkEtM2pvMTJERHVXWkJReXNOVzhWWk42SWlubkVuUUlIQ3JrQllPYWx1VXJpZWhTTTFCcDVtUUlMT0pxejRBeHpHTm1pbWxkOUpnaXV5NFR0b296SDVCNW43VzlpbkZ1eFJ0N0lTMEFGU29QRHJfT0hiUTVwVVRaanBZbTkyd0o3NjIzZQ?oc=5"
+          "text": "中信建投：茅台精细化运营优化代售，关注春节动销和龙头配置 - 东方财富",
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxbFk5ODNXaFRpNWRsVjFfY3dlNFNxdXlMb2l0eHVVbU5Oempvb0tNVXRROXY5MkpZYVZGc195RnVtaXRqRkpQNnBXVkJJOEFNbXFGc0k5U2NVR2FhR3RwYVM5QWtsZw?oc=5"
         }
       ]
     }
