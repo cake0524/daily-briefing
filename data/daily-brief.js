@@ -1,14 +1,14 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月29日",
+  "publishDate": "2026年12月30日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "十五万预算买大五座新能源SUV，全家出行该看哪台？四车横评后答案清晰了 - 新…",
+      "title": "新能源霸榜，吉利博越L成燃油独苗 - 汽车之家",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "Scientists discover a strange form of m…",
+      "title": "The “impossible” LED breakthrough that…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "12:36",
-          "title": "十五万预算买大五座新能源SUV，全家出行该看哪台？四车横评后答案清晰了 - 新浪网",
-          "summary": "十五万预算买大五座新能源SUV，全家出行该看哪台？四车横评后答案清晰了 新浪网",
+          "time": "11:15",
+          "title": "新能源霸榜，吉利博越L成燃油独苗 - 汽车之家",
+          "summary": "新能源霸榜，吉利博越L成燃油独苗 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00cV9zZXRnTnprQ2FPODhWWVZlYnV1RjFjaTZJQ25JV0Z0OVFjMFlWZENGdXl2WGdEVHRuRzgyZ3V4OTM2NFl2S3l0SWR4bExUR010S1J2WGlKWVBFYVpN?oc=5"
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WGMweHVOSUdSQ3FqdXdpd1ZCVWVJSEJjc1lkV0UxZGVlS0daRk9KQzdUd0stTmZRRTJpMDlDOTFGZzF5SlVGMXdFNFltYnZkQUhuUHZFdGVkUmFlQnphNkRIN2ZHZlJRX0Jv?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "12:36",
-          "title": "【视频】江铃集团新能源易至EV3 2021款小雷达智跑型 - 汽车之家",
-          "summary": "【视频】江铃集团新能源易至EV3 2021款小雷达智跑型 汽车之家",
+          "time": "11:13",
+          "title": "中国扩大新能源车补贴 新购最高补1.3万元 - vct.news",
+          "summary": "中国扩大新能源车补贴 新购最高补1.3万元 vct.news",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tZ3FqMXViS0NScS1aRm1IelZUZUs2X3dMSDNheEZYNWI1NUVrN2RrbE14Yy1uTHhYc1RWdi1paDQ0VEF3VkdRcElLS2ItUmpqa1BxU1o4MzB1ejA?oc=5"
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnRiUnc5TjBGNVdFNjNJekNkejlkUFdFZGw4MWtHOGk4eWNEeVk4M1RWZDl1UW9xaDBCS3UwWVA1NkZxMHFMdElIUVJOMVR2RzJWSTVoUEJOWFNBTkpqVDFMRjRhVW5GT1ZlQnFxWlRLd2dJaUh0RWV3NE1FUmhyYzVib3Bpay13dEY3YWVXTkxBU2dWSkxpSXZiVGNYT0dpSF85VlQ3T0hnWmJrZ3JneHN3?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "限时6.99万元起！新能源时代，全新艾瑞泽7值不值得买？ - 汽车之家",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53WEpTOXpEUWJ3V1NhOFBJRWdSN0g4Ym9mbWFROElrN1dRRG9KdXpidGZyUE1wQVFJWDBlSlhNNGZrYVR6VkhUTHJtMmNpQWxhQTZpVzNCMTAxQ2M?oc=5"
+          "text": "燃油汽车与新能源汽车双模块并行 湖南汽车类技能竞赛推动成果转化 - 中国新闻网",
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwd2pWWkJTZ3ZNaVB4UW45YXIxdktWOW12ck9WbnpqZmZTZDM1cXZJMzdpS0g4Z1Y4VENUdUN4YnhveGZSM1B6a3dsVGY4bUtTQkdKWmxwUk1OcHRucGRlY0xMZjFtNWs3a1BOWGd5QQ?oc=5"
         },
         {
-          "text": "反向出海！大众把中国研发的新能源车卖去越南 - 汽车之家",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04c05VWklPMVYxUVdZZ0ttRHlqWUlFN21YU0lSbkQ0YXV2S2x6Q3hYZGZTaUVVbENTRGNqTERSXzRVNWltZGJXWmlfLVQ3ZmRQY2JqVFpTakJSMHM?oc=5"
+          "text": "里昂：2027年汽车以旧换新改为只补新能源车 予比亚迪股份(01211)“高度确信跑赢大市”评级 - 富途牛牛",
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWU4yTWlQNV9FWEFXMWluc0tFVGkxNC15b1owcm0zV2NKMmtIb2x2VTh1dno4alQ1U21OWG1VWG94dEl4a0pWbEFMT2FwdjgyYTl6VkJpWGJyUGlDR0c3MnJIdElFUU5GTXB5UmFoWlRVZ19YRXBrcGhlWDIxaThoUUM3aFA3MDhtbDdIcjQ2T1pDMjZOQ1dvTjJUZngzem8ySWc?oc=5"
         },
         {
-          "text": "四款年轻大五座新能源SUV横评：小鹏MONA L05把颜值与2940mm轴距装进同一台车？ - 新浪网",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92NDFqMEVzTTJ5V0hSQzk3bElWcnI2RlROSFB1YUNscVlJakxFLXF6UEVkRGdHdzJXV1hmVWZYS0dRcFRrQV8xVWNqSkpWbEJBeG5vNExXRzNSUEU2d3hZ?oc=5"
+          "text": "2027国补新规落地，家电停补、新能源车加码，普通人该怎么规划？｜商业微史记 - Jiemian.com",
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54cVk3U0J5Q2txcWdVWExvVDhCYnlLWWVwXzV0N2Y0NG82dEdXWXlZZFIzMWhXYkh5SDB3YVJSTEd2Tlh2NUxUUHI4czJhSXJ6bTZwWEhJVUpqbWFFcElaeA?oc=5"
         },
         {
-          "text": "聚焦渠道政策与商机拆解！广东新能源企业将迎2027经销商年度峰会 - 中国日报网",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WcUZmRmRzXzVtV2tDXzZHQ2JBVUZDVXNxRGdQQ0dldXBia3hqVDBfNGtyM0NsYVNhMWpOYzByeFktRndlQ08xNzREN2YtbEVvQlg3YWxRcjJTTGNQNXJub0g4M2tralJYZzVHaXA3dnJkMHlwOVI5S1R6Sko?oc=5"
+          "text": "买新能源成绝对主流：2026十大热销车仅1款燃油车上榜！ - 驱动之家",
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPcFlnLVZHNmNFaWJyd3ZTZTJVempzVTJKcWhrd2x1WG5ZbDgtSmVkX211VFRjV3B0UW0xOUN3cjFIcFNfVnY1SU93cTYxVndnOG1rUkgyb3Q?oc=5"
         }
       ]
     },
@@ -74,43 +74,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "09:38",
-          "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-          "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates…",
+          "time": "07:07",
+          "title": "The “impossible” LED breakthrough that could change everything",
+          "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electr…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
         },
         {
           "priority": "重点看点 02",
-          "time": "01:47",
-          "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-          "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match.…",
+          "time": "16:02",
+          "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+          "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agen…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
         }
       ],
       "briefs": [
         {
+          "text": "A simple trick could overcome one of the biggest barriers to the quantum intern…",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm"
+        },
+        {
+          "text": "Scientists discover a strange form of magnetism that exists in just one dimensi…",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm"
+        },
+        {
+          "text": "AI may have solved one of math’s greatest mysteries, but no human understands t…",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+        },
+        {
           "text": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
-        },
-        {
-          "text": "This bacteria-powered computer gets more powerful as it grows",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
-        },
-        {
-          "text": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm"
-        },
-        {
-          "text": "Just three simple food swaps could make your meals healthier and up to 34% chea…",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm"
         }
       ]
     },
@@ -218,24 +218,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "06:41",
-          "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
-          "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer D…",
+          "time": "07:09",
+          "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+          "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the lo…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
+          "source": "IEEE Spectrum Semiconductors",
+          "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "16:01",
+          "title": "Semiconductor Engineering’s Top Tech Videos",
+          "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s gr…",
+          "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/"
+        }
+      ],
+      "briefs": [
+        {
+          "text": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue…",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/"
         },
         {
-          "priority": "重点看点 02",
-          "time": "06:32",
-          "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
-          "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by res…",
-          "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
+          "text": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/"
-        }
-      ],
-      "briefs": [
+        },
         {
           "text": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metro…",
           "source": "Semiconductor Engineering",
@@ -245,16 +255,6 @@ window.dailyBrief = {
           "text": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/"
-        },
-        {
-          "text": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/"
-        },
-        {
-          "text": "Improving Coverage Closure In Functional Verification Using Reinforcement Learn…",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "00:04",
-          "title": "宁波中百：公司与杭州泽润昌企业管理合伙企业（有限合伙）签署债权转让协议书 - 东方财富",
-          "summary": "宁波中百：公司与杭州泽润昌企业管理合伙企业（有限合伙）签署债权转让协议书 东方财富",
+          "time": "22:22",
+          "title": "翠微股份(603123):翠微股份战略管理制度（2026年修订） - 中财网",
+          "summary": "翠微股份(603123):翠微股份战略管理制度（2026年修订） 中财网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmblFoWjRTWUMzajJuZG15QVFIeFQ3d3JvdEJ3U3RqUlVOcjBtZHBoeHo0NTNFNlRaUnhWSnpNSXNxbHJvVGtfdEx6akJ1bjRhS0VzSHlXd3JVVkQxSWRacl8weGZnZw?oc=5"
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHeElqckZPVE1UNmctUzhBZFZvVl9nUTBvaHFEMzJZMlBROVE5VGE3M3dDZzNzMkZ5QXRXT0ZjSHRyQ1d6RVZRcFlNeEJoaVBMNE9tTF9B?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "22:02",
-          "title": "新筑股份(002480):战略管理制度(2026年12月） - 中财网",
-          "summary": "新筑股份(002480):战略管理制度(2026年12月） 中财网",
+          "time": "21:26",
+          "title": "长阳科技(688299):宁波长阳科技股份有限公司战略与可持续发展委员会工作细则（2026年修订） - 中财网",
+          "summary": "长阳科技(688299):宁波长阳科技股份有限公司战略与可持续发展委员会工作细则（2026年修订） 中财网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UUjhJWHA4OHJkVmNDMkFTcC1LblFZb1JwQ1pFYWxlVUFZQTk3MER4VTItYzNtcWdKWUprVXowaWFCeUl0ckRocElyOUo3U05Qa1ZNM3JB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GdWlnU1M0dHF6RmNiU1gzeko3UEFPY3c1NWNucTE4N3ZkdVVFSW0xSlBRazVPVVR0SWl4ZUczREhXQ3RFUHl0eTZqcG9oYWEwZlhfRmZn?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "西南证券：董事会审议通过《关于制定公司管理层人员2026年度考核方案的议案》等议案 - 东方财富",
+          "text": "天溯计量(301449):控股子公司管理制度（2026年12月修订） - 中财网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fUVowV2JUVHp1bklrMWNzNUE0cUpUMVVyeEJLMzBYT1pqTlBpUmZJZ2V0UTdHazBDZUpVWVktTWdwU0FYcHg1amMxaVc3SGVkaVMtLVpZOHJiNUxPbDRObFFneHlpUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNlA5YUxxamZxX0s1aWcxQ0dtQkxEWEYxV294VmVXRlAwZl8yb2RjRlNWblppNHUzLUhrMmFtRUJoZk94NzVsTUdHd0hySWZvbEpfRFJ3?oc=5"
         },
         {
-          "text": "冯仑退出上海领域基业企业管理公司 - 36Kr",
+          "text": "十三化建3项成果获评2026年石油和化工企业管理创新推荐成果 - 中华网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xTzUxLWtXemQ0SDI5N1BYODFYSkYxd0IxWXluTzR1aWpkWWdkR0F1WUhHb2drSFY4d1BxaWlXXzZubk1ZSzlyZ20wZmNMT1lwdEExYXpUWHA0ZkwxMEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUXN6M0w0NV8zclpNOGpNQWtzRGM4NmJ2Ylh2emZaOUl0SW53YjF1Nk9ZcHNZVTk1UENyOHJEcG5QQnhoUUVyNnNoeDVvYlhPQ1Y0US1iSnQyaG9PbG1OTTZHcXQzNVNqeldyVQ?oc=5"
         },
         {
-          "text": "冯仑退出上海领域基业企业管理公司 刘丹丹接任法定代表人 - 观点网",
+          "text": "米村拌饭就“员工疑似被罚站”发布情况说明：公司管理层和当事店长已向该员工致歉，安排其带薪休息一周 - 搜狐网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3VVdPUEowdTdZVXFaMTc1NXFQWmd5X3VGcUpmWUh5NjlmaXdPNzM5V0R2eGdKaE5rOWxyc3Q5XzZrWE5ZU0pwZXdpOE1HZjNTZFU0NEg3VGF3MnZzYlhvZWdB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjZnREJRM3RhVjNGa0dDRnM3eC1uSFdtUmVBM1otWjJHZ2NZX3NkY1hqU2t0YWhHSVc3M3JhTWVySHFuSmM5VEgyZDZpMmhXVHB6MnJMSnF2ZlBsU3pnbk5xUFVwNzVYYmw2ejFoLWdoZE1WeDc2b2d3NGItZWNVY2ROb2NEQVVk?oc=5"
         },
         {
-          "text": "中信建投：茅台精细化运营优化代售，关注春节动销和龙头配置 - 东方财富",
+          "text": "5连跌停！“考公第一股”中公教育，股价只剩8毛3！公司管理层周末加班开会，已宣布回购计划 - 每日经济新闻",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxbFk5ODNXaFRpNWRsVjFfY3dlNFNxdXlMb2l0eHVVbU5Oempvb0tNVXRROXY5MkpZYVZGc195RnVtaXRqRkpQNnBXVkJJOEFNbXFGc0k5U2NVR2FhR3RwYVM5QWtsZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zUFlHQkY1VkNQa1VxU1pGZThoemt6N1hGWEtncmRGMlVHVkJ1MHBlSWg1UXVCbVV5UTJZWUQyQ1EwVlBCc3pRc05PTGpoWUloWC1fM0d4dk14Q2ZqWXJQbTRvWlBFdw?oc=5"
         }
       ]
     }
