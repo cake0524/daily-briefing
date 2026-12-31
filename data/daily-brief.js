@@ -1,19 +1,19 @@
 window.dailyBrief = {
-  "publishDate": "2026年12月30日",
+  "publishDate": "2026年12月31日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "新能源霸榜，吉利博越L成燃油独苗 - 汽车之家",
+      "title": "专访叶盛基：筑牢汽车质量可靠性根基 - 汽车之家",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
       "topic": "六大未来产业",
-      "title": "The “impossible” LED breakthrough that…",
+      "title": "Tiny magnetic whirlwinds reveal hidden…",
       "summary": "未来产业更需要同时关注科研突破、平台能力与产业化路径，而不只是概念热度。"
     },
     {
       "topic": "国际局势",
-      "title": "Afghanistan faces deepening humanitaria…",
+      "title": "Ebola outbreak surpasses 14,000 cases a…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:15",
-          "title": "新能源霸榜，吉利博越L成燃油独苗 - 汽车之家",
-          "summary": "新能源霸榜，吉利博越L成燃油独苗 汽车之家",
+          "time": "11:36",
+          "title": "专访叶盛基：筑牢汽车质量可靠性根基 - 汽车之家",
+          "summary": "专访叶盛基：筑牢汽车质量可靠性根基 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WGMweHVOSUdSQ3FqdXdpd1ZCVWVJSEJjc1lkV0UxZGVlS0daRk9KQzdUd0stTmZRRTJpMDlDOTFGZzF5SlVGMXdFNFltYnZkQUhuUHZFdGVkUmFlQnphNkRIN2ZHZlJRX0Jv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGRUZfbUdINm9fbUpfTmItTF95ZzVqY254SEtYZloyUHlYbm1wanR4MjJBcGNIVU53ZEdXOTVpMkZ1NXpHNjhkN0pnUmMyM29BNFFHVUZKV0ZiWFFZZWxfdGsza2lCemtBS2lF?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:13",
-          "title": "中国扩大新能源车补贴 新购最高补1.3万元 - vct.news",
-          "summary": "中国扩大新能源车补贴 新购最高补1.3万元 vct.news",
+          "time": "11:32",
+          "title": "一图看懂：2027年新能源机制电价竞价结果（12月） - 钢铁网",
+          "summary": "一图看懂：2027年新能源机制电价竞价结果（12月） 钢铁网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnRiUnc5TjBGNVdFNjNJekNkejlkUFdFZGw4MWtHOGk4eWNEeVk4M1RWZDl1UW9xaDBCS3UwWVA1NkZxMHFMdElIUVJOMVR2RzJWSTVoUEJOWFNBTkpqVDFMRjRhVW5GT1ZlQnFxWlRLd2dJaUh0RWV3NE1FUmhyYzVib3Bpay13dEY3YWVXTkxBU2dWSkxpSXZiVGNYT0dpSF85VlQ3T0hnWmJrZ3JneHN3?oc=5"
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10bmZlbndpRjRwczgxelRELWIxeUJROUQ0c1ItSHNjbVpwUDRxZnhSNjdnUTJLRTZYNGpXSDY0SHB3LTIxLTg2Qm5ueVhpVk5xUWNfY3NfYVlSd0JoRHJIVl8tTm5LcGs4?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "燃油汽车与新能源汽车双模块并行 湖南汽车类技能竞赛推动成果转化 - 中国新闻网",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwd2pWWkJTZ3ZNaVB4UW45YXIxdktWOW12ck9WbnpqZmZTZDM1cXZJMzdpS0g4Z1Y4VENUdUN4YnhveGZSM1B6a3dsVGY4bUtTQkdKWmxwUk1OcHRucGRlY0xMZjFtNWs3a1BOWGd5QQ?oc=5"
+          "text": "《大行》大摩：中国2027年刺激政策利好新能源车渗透 10万至20万人币价位汽车最受惠 - AASTOCKS.com",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CUHlzajNFTThxTjlTSWoxc2lVMkJQeUFqRUFBdUE1VjNrbGRoOURHRVJ3VEtYV05WMnhabjJPelJCOHF6b2puMEVlNkJUUWNXRjZyQldGUjRLVU9mSGZUQTFQX0VjNDRNWldFdm16VmY?oc=5"
         },
         {
-          "text": "里昂：2027年汽车以旧换新改为只补新能源车 予比亚迪股份(01211)“高度确信跑赢大市”评级 - 富途牛牛",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWU4yTWlQNV9FWEFXMWluc0tFVGkxNC15b1owcm0zV2NKMmtIb2x2VTh1dno4alQ1U21OWG1VWG94dEl4a0pWbEFMT2FwdjgyYTl6VkJpWGJyUGlDR0c3MnJIdElFUU5GTXB5UmFoWlRVZ19YRXBrcGhlWDIxaThoUUM3aFA3MDhtbDdIcjQ2T1pDMjZOQ1dvTjJUZngzem8ySWc?oc=5"
+          "text": "国家统计局：12月制造业PMI为49.5%，景气水平有所回升 港美股资讯 - www.hstong.com",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfaXdud2NYMFA1X2JtTTJneWpTY2t4U29qT3EzSk15bmdpRHFPOGJaQ1NhZm1mOXRYRDdtdm1ZclZNaWlTckpwQWgwUTZFTVh1NFFPczFLTC1KRWphMURDT0hn?oc=5"
         },
         {
-          "text": "2027国补新规落地，家电停补、新能源车加码，普通人该怎么规划？｜商业微史记 - Jiemian.com",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54cVk3U0J5Q2txcWdVWExvVDhCYnlLWWVwXzV0N2Y0NG82dEdXWXlZZFIzMWhXYkh5SDB3YVJSTEd2Tlh2NUxUUHI4czJhSXJ6bTZwWEhJVUpqbWFFcElaeA?oc=5"
+          "text": "瑞银：新能源汽车补贴较预期慷慨 利好比亚迪股份(01211)等大众市场车企 提供者 智通财经 - 英为财情 Investing.com",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hWTVWOHE5Q25JN3BJWlRDV2dJdTJCSXZKSWRDX0ZRRWdFM3VyOXE0amNSRmlPWlV4X3VlZG95aTBmT1NyQXRpc0pHX0RKX0dMdncyYVdsRmZaUlAyVEM0S2NOQnhJZFltRFJaS2VrU1A?oc=5"
         },
         {
-          "text": "买新能源成绝对主流：2026十大热销车仅1款燃油车上榜！ - 驱动之家",
-          "source": "Google News 产业政策",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPcFlnLVZHNmNFaWJyd3ZTZTJVempzVTJKcWhrd2x1WG5ZbDgtSmVkX211VFRjV3B0UW0xOUN3cjFIcFNfVnY1SU93cTYxVndnOG1rUkgyb3Q?oc=5"
+          "text": "每卖出3辆新车2辆是新能源 新能源车占比突破60% - 中华网",
+          "source": "Google News 制造业",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNi0zOEVJX2d1Qy1GTWNDU3pYWVdSVlRnV0ZGTUthNkNiNnYzdVVtNldYcmVlMWpkdGFBeXA5dXF5TmFOQWxON3pVMElHOUdhZVlZYnppeHRqeldQZ1UzUVhVb0c5YjNpMG8wMDhDWWI?oc=5"
         }
       ]
     },
@@ -74,24 +74,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "23:20",
+          "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+          "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devic…",
+          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "07:07",
           "title": "The “impossible” LED breakthrough that could change everything",
           "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electr…",
           "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "16:02",
-          "title": "Even a broken link can trigger a dangerous AI “meltdown”",
-          "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agen…",
-          "impact": "未来产业资讯更适合用于判断技术方向、平台能力和商业化成熟度的变化。",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
         }
       ],
       "briefs": [
+        {
+          "text": "Even a broken link can trigger a dangerous AI “meltdown”",
+          "source": "ScienceDaily Tech",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm"
+        },
         {
           "text": "A simple trick could overcome one of the biggest barriers to the quantum intern…",
           "source": "ScienceDaily Tech",
@@ -106,11 +111,6 @@ window.dailyBrief = {
           "text": "AI may have solved one of math’s greatest mysteries, but no human understands t…",
           "source": "ScienceDaily Tech",
           "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
-        },
-        {
-          "text": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-          "source": "ScienceDaily Tech",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
         }
       ]
     },
@@ -123,42 +123,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-          "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million…",
+          "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+          "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Demo…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169090"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "US military attack on Cuba violates international law says UN chief",
-          "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-Genera…",
+          "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+          "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169089"
         }
       ],
       "briefs": [
         {
-          "text": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+          "text": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169088"
         },
         {
-          "text": "UN envoy urges stronger protection for children caught in armed conflict",
+          "text": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-…",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087"
         },
         {
-          "text": "12 reasons to be optimistic about global health in 2027",
+          "text": "Sudan: WFP reaches fewer people as funding falls short",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
         },
         {
-          "text": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+          "text": "Security Council LIVE: US attack on Cuba",
           "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
         }
       ]
     },
@@ -218,24 +218,34 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "07:09",
-          "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
-          "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the lo…",
+          "time": "23:00",
+          "title": "11 Engineering Milestones to Expect in 2027",
+          "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two tes…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027"
         },
         {
           "priority": "重点看点 02",
           "time": "16:01",
-          "title": "Semiconductor Engineering’s Top Tech Videos",
-          "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s gr…",
+          "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+          "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/"
+          "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/"
         }
       ],
       "briefs": [
+        {
+          "text": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+          "source": "IEEE Spectrum Semiconductors",
+          "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+        },
+        {
+          "text": "Semiconductor Engineering’s Top Tech Videos",
+          "source": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/"
+        },
         {
           "text": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue…",
           "source": "Semiconductor Engineering",
@@ -245,16 +255,6 @@ window.dailyBrief = {
           "text": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/"
-        },
-        {
-          "text": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metro…",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/"
-        },
-        {
-          "text": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/"
         }
       ]
     },
@@ -267,42 +267,42 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
-          "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-          "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million…",
+          "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+          "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Demo…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169090"
         },
         {
           "priority": "重点看点 02",
           "time": "20:00",
-          "title": "US military attack on Cuba violates international law says UN chief",
-          "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-Genera…",
+          "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+          "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may…",
           "impact": "国际法相关更新通常会影响跨境合同、数据流动、贸易安排和合规流程。",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169089"
         }
       ],
       "briefs": [
         {
-          "text": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+          "text": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169088"
         },
         {
-          "text": "UN envoy urges stronger protection for children caught in armed conflict",
+          "text": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-…",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087"
         },
         {
-          "text": "12 reasons to be optimistic about global health in 2027",
+          "text": "Sudan: WFP reaches fewer people as funding falls short",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
         },
         {
-          "text": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+          "text": "Security Council LIVE: US attack on Cuba",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
         }
       ]
     },
@@ -314,43 +314,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "22:22",
-          "title": "翠微股份(603123):翠微股份战略管理制度（2026年修订） - 中财网",
-          "summary": "翠微股份(603123):翠微股份战略管理制度（2026年修订） 中财网",
+          "time": "09:30",
+          "title": "思泰克：公司管理团队将继续聚焦主业、稳健经营_公司新闻 - 证券之星",
+          "summary": "思泰克：公司管理团队将继续聚焦主业、稳健经营_公司新闻 证券之星",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHeElqckZPVE1UNmctUzhBZFZvVl9nUTBvaHFEMzJZMlBROVE5VGE3M3dDZzNzMkZ5QXRXT0ZjSHRyQ1d6RVZRcFlNeEJoaVBMNE9tTF9B?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03bHNTZXg0NzVOWVVZN0Yzd2V4X19UM2FkUkh5M3g2MWtHeVZlY05jOUZNOW5jVFVuRnR4OHQ0S3V2bXppUWdHZUxyeTJIeWtydXVjNjI0RlNRTVRXLWl1ZmJn?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "21:26",
-          "title": "长阳科技(688299):宁波长阳科技股份有限公司战略与可持续发展委员会工作细则（2026年修订） - 中财网",
-          "summary": "长阳科技(688299):宁波长阳科技股份有限公司战略与可持续发展委员会工作细则（2026年修订） 中财网",
+          "time": "03:23",
+          "title": "萨凡纳资源公司管理层重组 - Mining Review Africa",
+          "summary": "萨凡纳资源公司管理层重组 Mining Review Africa",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 商业分析",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GdWlnU1M0dHF6RmNiU1gzeko3UEFPY3c1NWNucTE4N3ZkdVVFSW0xSlBRazVPVVR0SWl4ZUczREhXQ3RFUHl0eTZqcG9oYWEwZlhfRmZn?oc=5"
+          "source": "Google News 企业管理",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZURZYnVGZFZGQUdQRldpYUtodFJIUWJaN2tuMDFYWjU1eTE4U0l3VE92bENSNTItLXRNaG12WnM2dVFwV19WZG5OUTVvU25IVUxMZlV5ZFNoUTN5bDRESTE4QjNQbktqSG5OSjVranJaMHlLeDBpaU5rMkc0WlVRVWF1R3BuSUhWcVZhLUFWZVpFT3pXU2hr0gGfAUFVX3lxTE1DRlFMR2xxT2ZUOXg2MTJXYlZpZ3k4OW51dW5WSnRUYVl3NHB6dFJPQVQ2YWN5SkpRSmhlaENnSTF6ZjNIT09vcF9qYlRNV25EdVV2MkstM2dTY2RFMkJvYXRUaTBKTlJ5UHBzWVlKX3JUNHVpbm1kOFpfMlpiUzMySllFUGlfMWh0VDNFbVUxN1YtNkNVRUpBQVdka2hROA?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "天溯计量(301449):控股子公司管理制度（2026年12月修订） - 中财网",
+          "text": "[收购]泰达股份(000652):收购上海康尊企业管理有限公司所属四家公司100%股权的进展公告 - 中财网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNlA5YUxxamZxX0s1aWcxQ0dtQkxEWEYxV294VmVXRlAwZl8yb2RjRlNWblppNHUzLUhrMmFtRUJoZk94NzVsTUdHd0hySWZvbEpfRFJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53cGs3X1JWMVZLVlhGZE1PdUNnUWRPSUFvanJURG1TMkYxdEE1b1l3dVhYNXBhSG5hZnFsdVI5eUxGRWZoZ0NrYnhvU0FDaDJQVXQycUd3?oc=5"
         },
         {
-          "text": "十三化建3项成果获评2026年石油和化工企业管理创新推荐成果 - 中华网",
+          "text": "神州细胞(688520):神州细胞关于持股5%以上股东权益变动触及1%刻度暨提前终止减持计划 - 中财网",
           "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxUXN6M0w0NV8zclpNOGpNQWtzRGM4NmJ2Ylh2emZaOUl0SW53YjF1Nk9ZcHNZVTk1UENyOHJEcG5QQnhoUUVyNnNoeDVvYlhPQ1Y0US1iSnQyaG9PbG1OTTZHcXQzNVNqeldyVQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mcC1QUkdJWkZJTHhJX1JNdFUtakIxaWRMTzQzRno2VUNTWjB2cVBiX3ExMXl2TW83d01fdXJJOC1zYkk2cnpfSE9YWnNwT2s4dGFJbmx3?oc=5"
         },
         {
-          "text": "米村拌饭就“员工疑似被罚站”发布情况说明：公司管理层和当事店长已向该员工致歉，安排其带薪休息一周 - 搜狐网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjZnREJRM3RhVjNGa0dDRnM3eC1uSFdtUmVBM1otWjJHZ2NZX3NkY1hqU2t0YWhHSVc3M3JhTWVySHFuSmM5VEgyZDZpMmhXVHB6MnJMSnF2ZlBsU3pnbk5xUFVwNzVYYmw2ejFoLWdoZE1WeDc2b2d3NGItZWNVY2ROb2NEQVVk?oc=5"
+          "text": "冰轮环境(000811.SZ)：公司战略投资安徽提尔液冷科技有限公司布局数据中心液冷二次侧_公司公告_每日必读 - 证券之星",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wQnBIMUxCQUZ5Y0NrWGxRcGxMcWJrbmU4R1VaZGJEWG53Y29TVDBtMUQ4c3RKamtEMXVRYXNfUm9sTkNWQ3A0bm9OcEFXc2xTZnBja0RfcXNDTmgwUEFSek1JMnIwZFI1QTZn?oc=5"
         },
         {
-          "text": "5连跌停！“考公第一股”中公教育，股价只剩8毛3！公司管理层周末加班开会，已宣布回购计划 - 每日经济新闻",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zUFlHQkY1VkNQa1VxU1pGZThoemt6N1hGWEtncmRGMlVHVkJ1MHBlSWg1UXVCbVV5UTJZWUQyQ1EwVlBCc3pRc05PTGpoWUloWC1fM0d4dk14Q2ZqWXJQbTRvWlBFdw?oc=5"
+          "text": "长阳科技(688299):宁波长阳科技股份有限公司战略与可持续发展委员会工作细则（2026年修订） - 中财网",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GdWlnU1M0dHF6RmNiU1gzeko3UEFPY3c1NWNucTE4N3ZkdVVFSW0xSlBRazVPVVR0SWl4ZUczREhXQ3RFUHl0eTZqcG9oYWEwZlhfRmZn?oc=5"
         }
       ]
     }
