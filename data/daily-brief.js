@@ -1,9 +1,9 @@
 window.dailyBrief = {
-  "publishDate": "2027年1月1日",
+  "publishDate": "2027年1月2日",
   "highlights": [
     {
       "topic": "六大支柱产业",
-      "title": "中国新能源车开进燃油车大本营，德国大众深陷生存危机 - 新浪网",
+      "title": "2027年国补大调整！ 新能源车三种买法，最高补2万！#民声百事通 #国补新政…",
       "summary": "制造升级、能源转型与地方投资政策仍是支柱产业最值得跟踪的主线。"
     },
     {
@@ -13,7 +13,7 @@ window.dailyBrief = {
     },
     {
       "topic": "国际局势",
-      "title": "World News in Brief: Escalating violenc…",
+      "title": "The tour guides who open the UN’s doors…",
       "summary": "国际局势的变化会持续传导到供应链、跨境贸易、航运成本与市场预期。"
     }
   ],
@@ -26,43 +26,43 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
-          "time": "11:33",
-          "title": "中国新能源车开进燃油车大本营，德国大众深陷生存危机 - 新浪网",
-          "summary": "中国新能源车开进燃油车大本营，德国大众深陷生存危机 新浪网",
+          "time": "11:15",
+          "title": "2027年国补大调整！ 新能源车三种买法，最高补2万！#民声百事通 #国补新政 #新能源汽车 #适老化改造 #消费补贴 - 新浪网",
+          "summary": "2027年国补大调整！ 新能源车三种买法，最高补2万！#民声百事通 #国补新政 #新能源汽车 #适老化改造 #消费补贴 新浪网",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYll5eU1LeFMyNGlTbDlGa2lST1pOTm9jYUVQbklyMlkxbXA3UUdfT2pzOWlyaUM1dEl0RVB2enI3UXhEZFQtWXdYMDhhcUdGbmRuQXJ6R1ozS0dzNS1NQjBheVNnQlF6d0RONzVfVUt4a3Nzb2JNRGlWS3pEN1ZYZA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WbHBwS1NQUXdnMm0wcVJxX1RMZGV0RGNLS2dTY3Z0eHBaVWhvdEw1TlZJRzkyNUpYeHA1R1NneE9TNDM4eWE5MldPbUdUMElIVllybjhoY0JyX0xWYmpNZDMyYXBCcEU5by03REExaUIyWXM?oc=5"
         },
         {
           "priority": "重点看点 02",
-          "time": "11:11",
-          "title": "【视频】28.58万起坦克400新能源，2027款升级值不值？ - 汽车之家",
-          "summary": "【视频】28.58万起坦克400新能源，2027款升级值不值？ 汽车之家",
+          "time": "11:07",
+          "title": "合资新能源破局样本：上汽大众用一年跑出属于自己的节奏 - 汽车之家",
+          "summary": "合资新能源破局样本：上汽大众用一年跑出属于自己的节奏 汽车之家",
           "impact": "支柱产业相关政策和项目动向会直接影响设备投资、产业链订单以及区域产业升级节奏。",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xR1VvVjdTSHQxSHZNZGNNaTZGMzVtTC04M0xiSmtSYWNhM291cU94d3ItOTlJQ2ROS0dxeDE0bWZNVmJoblBPeEZ0UkZYVTVxX2o5SFc4eTdQNEdYVkhULW9CZWFNRWVKTmJZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmRzA0b2ZoTlRCQjlpdzhQdTV4Q0d5Z2JqWHB6dnFTS2JndFhGUENabnZhNHZJOG01S2N2NDRZX2tJdmEyUlVXX1Rqbm5qYzhtYk95R2xyNnYyVFE?oc=5"
         }
       ],
       "briefs": [
         {
-          "text": "【视频】30万硬派SUV，坦克400新能源凭什么敢叫机甲风？ - 汽车之家",
+          "text": "吉利集团2026年销312万辆：新能源占63%，出口暴增157% - 太平洋汽车",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYWtRNlBScmFfU0lGMTRKaHRQSUFQX1dGaHp6YTZxNzNEYnZjMDJXRzRHZ1NFMkF4N0QtWVg5bXFsVF9yVkg2SUFRWU1adkdwUVk3bUp6TzJUM1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnaHR5N294MHl1dWpfbFJhc0U3WXA5Sldzd29rODViNnNGZUQwUUR3V2JxNElSV2twd1ZCQ1lvYjU2V1ExWDhsb0MycHBuT3FwRHA2ZGZTTkNwY3lWQnc?oc=5"
         },
         {
-          "text": "【视频】新能源奶爸车进入“越小理”时代，家越07连续两月销量破万 - 汽车之家",
+          "text": "法系车十几年前设计被称新能源车玩剩 - 新浪网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XWjdiOW12ZF95M1hJTm1fQmtoM0NZUlBBNXFCdnhKR3FZbk9KX2NWM0tMdEJVX2cyVkJOUFlpTW94eVV5WF9HNWFtd290bEVpSDBaOGU3MkdnclU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wakFoV0ZBcWFwM3NKYzNCcUZJcUwtRl9ya1RLU3RJcVNVQ2NQVlhWQ2J4SldNeXRaRDJkZHplNUl3OTAtZFNleTNyUEZ5b1ZoQ1V0T2pwZmxqVG1xUkJFcG91aTZVa09DcXROMGlKMUVoUQ?oc=5"
         },
         {
-          "text": "2027年中国车市价格预测：新能源向下 燃油车向上 - 汽车之家",
-          "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1McTZKOXdsclFHT1R5bEppTktUaUVxMW02bUV3bmUzTk1DNlhQMFBla2dTQnBhV2lJWTZoSE5xcUtTVW1IQ2RINlYxQWl3QXA3NThGRzRHaGhVVFVLVlo4YnlodzdPTUI5ZG13?oc=5"
+          "text": "上汽集团2026全年销售整车451.3万辆 - 凤凰网科技",
+          "source": "Google News 产业政策",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5NXJYa0tZZzVzcUFBUTAzSkNBSlBISExkRnpfRGlkNlFqR29URGpZWDdKaGtTSXE4ZkZ1dGtQd3E3WXFEZDZnVnZTU00?oc=5"
         },
         {
-          "text": "【视频】国产新能源卷配置，凯美瑞靠什么让家庭用户回头？ - 汽车之家",
+          "text": "拾级而上 上汽集团2026全年销售451.3万辆 同比实现正增长 - 观察者网",
           "source": "Google News 制造业",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wbFItaEowdl96TDJ5bWtPUHo0ampjRHFHVE9pZm1fMjFMWEs0Rk9KQUdHd1Z0dG95MFo5cXloUi12NjBlSzBaZ1NYakQ0LWk5ZDNVQmlvdzk1ZDQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HM0gxQUo2T3psVlM4NmpMYnlaLWdsMTYzWHVHeDVjbEJ1al8xUldEcGlidUNvMTV6cW9kY1pFOGFYYzJfYUVXZEE4dDgyOFRjSDl5WUJHTGhKU2hYR1k1ekl3?oc=5"
         }
       ]
     },
@@ -123,23 +123,28 @@ window.dailyBrief = {
         {
           "priority": "重点看点 01",
           "time": "20:00",
+          "title": "The tour guides who open the UN’s doors to the world",
+          "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Ma…",
+          "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2027/01/1169095"
+        },
+        {
+          "priority": "重点看点 02",
+          "time": "20:00",
           "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
           "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians…",
           "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169098"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "20:00",
-          "title": "Gaza and West Bank: Palestinians still facing death and violence",
-          "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violati…",
-          "impact": "国际局势相关资讯通常最直接影响跨境经营、供应链配置与风险预案安排。",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169096"
         }
       ],
       "briefs": [
+        {
+          "text": "Gaza and West Bank: Palestinians still facing death and violence",
+          "source": "United Nations News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169096"
+        },
         {
           "text": "Gaza farmers slowly return to damaged fields",
           "source": "United Nations News",
@@ -154,11 +159,6 @@ window.dailyBrief = {
           "text": "Refugee and migrant deaths at sea rise despite fewer crossings",
           "source": "United Nations News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169092"
-        },
-        {
-          "text": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staf…",
-          "source": "United Nations News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169091"
         }
       ]
     },
@@ -218,24 +218,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "22:00",
+          "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+          "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan…",
+          "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
+          "source": "IEEE Spectrum Semiconductors",
+          "url": "https://spectrum.ieee.org/rd-spending"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "16:01",
           "title": "Chip Industry Two Weeks In Review",
           "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global su…",
           "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "23:00",
-          "title": "11 Engineering Milestones to Expect in 2027",
-          "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two tes…",
-          "impact": "半导体新闻更适合用于判断产业链景气度、制造瓶颈和算力基础设施方向。",
-          "source": "IEEE Spectrum Semiconductors",
-          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027"
         }
       ],
       "briefs": [
+        {
+          "text": "11 Engineering Milestones to Expect in 2027",
+          "source": "IEEE Spectrum Semiconductors",
+          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027"
+        },
         {
           "text": "What This Year’s Special Reports Say About Where Chips Are Headed",
           "source": "Semiconductor Engineering",
@@ -250,11 +255,6 @@ window.dailyBrief = {
           "text": "Semiconductor Engineering’s Top Tech Videos",
           "source": "Semiconductor Engineering",
           "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/"
-        },
-        {
-          "text": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue…",
-          "source": "Semiconductor Engineering",
-          "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/"
         }
       ]
     },
@@ -314,24 +314,29 @@ window.dailyBrief = {
       "featured": [
         {
           "priority": "重点看点 01",
+          "time": "14:04",
+          "title": "可持续农业食品供应链韧性构建：多方法证据与未来研究议程 - 生物通",
+          "summary": "可持续农业食品供应链韧性构建：多方法证据与未来研究议程 生物通",
+          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRUxNQjVFMWNUVmN3YWhOWmdqNGRtT3o0TkdMZU12RGtkME5seUItWXdzOEJUcFNfdVZaRE5FLW9rVVBvTWhwQUhRZUhuaDZhNThHOUk5SkpFYlVfclZaTENQSVZNM19FZmkzXw?oc=5"
+        },
+        {
+          "priority": "重点看点 02",
           "time": "00:21",
           "title": "紫燕食品（603057）股东上海沁屿川企业管理咨询合伙企业(有限合伙)质押468.71万股，占总股本1.13% - 搜狐网",
           "summary": "紫燕食品（603057）股东上海沁屿川企业管理咨询合伙企业(有限合伙)质押468.71万股，占总股本1.13% 搜狐网",
           "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFhpZWZsZkUtQTl6dnJrQzh4ejR0c1VBbUpHeGZsVTdCcTFjMURuNTRlYWZEWW04SGJBQ0pncEE5OWxrY0FmeWtKbElpTW1sYTFQUnhaSVFUdUoyTk44RlBWTTJvdlV2ZG56ZG03NGZwXzYyTTdfcWY5TXJ2YkU5dEtSXzV6a3dK?oc=5"
-        },
-        {
-          "priority": "重点看点 02",
-          "time": "09:39",
-          "title": "李某等人内幕交易案 —— 国有企业管理人员内幕交易 - 搜狐网",
-          "summary": "李某等人内幕交易案 —— 国有企业管理人员内幕交易 搜狐网",
-          "impact": "商业分析板块适合帮助判断趋势变化如何真正进入经营决策和资源配置。",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGFQLUlUbENORVFoZTNKUDlQcUEtNHh2YXVaV3JWXzlucm51RDByWnZJYlJfd1NqLXAxMkEySUVhSEZ1TXRUUlpON0lKWTBYMlRLNklidDBVTXJvZWVpNE5SM3ZGTXhBQzBiLTRYRmZWRk9LSGNwNWRSMktlVzRNbWc2dmdqMmhQ?oc=5"
         }
       ],
       "briefs": [
+        {
+          "text": "人上人互联网岗位 - 虎扑体育网",
+          "source": "Google News 商业分析",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0dUVYZlJDd3NmLW1rZ2pBWEdsZmpqZVgwRVk1LUEzbnJQUEFPRS1OUFlUTkZzUG10dFdlVmpkLTByZEE1U0ZKVFlqcEZQRGsteWg1N0pkSjlqNU1VWDJTRw?oc=5"
+        },
         {
           "text": "思泰克：公司管理团队将继续聚焦主业、稳健经营_公司新闻 - 证券之星",
           "source": "Google News 企业管理",
@@ -346,11 +351,6 @@ window.dailyBrief = {
           "text": "萨凡纳资源公司管理层重组 - Mining Review Africa",
           "source": "Google News 企业管理",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZURZYnVGZFZGQUdQRldpYUtodFJIUWJaN2tuMDFYWjU1eTE4U0l3VE92bENSNTItLXRNaG12WnM2dVFwV19WZG5OUTVvU25IVUxMZlV5ZFNoUTN5bDRESTE4QjNQbktqSG5OSjVranJaMHlLeDBpaU5rMkc0WlVRVWF1R3BuSUhWcVZhLUFWZVpFT3pXU2hr0gGfAUFVX3lxTE1DRlFMR2xxT2ZUOXg2MTJXYlZpZ3k4OW51dW5WSnRUYVl3NHB6dFJPQVQ2YWN5SkpRSmhlaENnSTF6ZjNIT09vcF9qYlRNV25EdVV2MkstM2dTY2RFMkJvYXRUaTBKTlJ5UHBzWVlKX3JUNHVpbm1kOFpfMlpiUzMySllFUGlfMWh0VDNFbVUxN1YtNkNVRUpBQVdka2hROA?oc=5"
-        },
-        {
-          "text": "[收购]泰达股份(000652):收购上海康尊企业管理有限公司所属四家公司100%股权的进展公告 - 中财网",
-          "source": "Google News 企业管理",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53cGs3X1JWMVZLVlhGZE1PdUNnUWRPSUFvanJURG1TMkYxdEE1b1l3dVhYNXBhSG5hZnFsdVI5eUxGRWZoZ0NrYnhvU0FDaDJQVXQycUd3?oc=5"
         }
       ]
     }
